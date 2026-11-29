@@ -146,10 +146,10 @@
   "generated": "2026-11-29",
   "group": {
    "generated": "2026-11-29",
-   "hash": "76546987c5eac21e",
+   "hash": "c05b9c5b51d01c71",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Integrated Matrix Extension (IME). Its activity level is Active. Its Confluence space was last updated on 2026-11-23. Its mailing list last had a message on 2026-11-28. Its repository was last updated on 2026-11-13. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
+   "summary": "The specification is developed by the Integrated Matrix Extension (IME). Its activity level is Very Active. Its Confluence space was last updated on 2026-11-29. Its mailing list last had a message on 2026-11-28. Its repository was last updated on 2026-11-29. Very Active means its Confluence space, mailing list and repository were all updated within 15 days."
   },
   "hash": "ead757cd2c35154d",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -366,11 +366,11 @@
  "RVS-3923": {
   "generated": "2026-11-26",
   "group": {
-   "generated": "2026-11-28",
-   "hash": "103b1c21c9acb733",
+   "generated": "2026-11-29",
+   "hash": "1aaa7dea0f16a919",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Vector Matrix Extension (VME) TG. Its activity level is Low. Its Confluence space was last updated on 2026-07-01. Its mailing list last had a message on 2026-11-27. No repository update is recorded. Low means at least 1 of its Confluence space, mailing list and repository was updated within 60 days."
+   "summary": "The specification is developed by the Vector Matrix Extension (VME) TG. Its activity level is Low. Its Confluence space was last updated on 2026-07-01. Its mailing list last had a message on 2026-11-29. No repository update is recorded. Low means at least 1 of its Confluence space, mailing list and repository was updated within 60 days."
   },
   "hash": "05d6ecf7476a0029",
   "model": "qwen.qwen3-next-80b-a3b",
