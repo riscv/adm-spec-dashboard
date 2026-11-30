@@ -29,7 +29,7 @@
     "confluence": "group space: 7 pages edited by members",
     "discussion": "0 messages from 0 people naming Smidctrl, Ssidctrl, Smeihv, Sseihv, Smnip, Ssnip, Smijt, Ssijt",
     "github": "12 commits, 12 PRs by 2 people in riscv/riscv-fast-interrupt",
-    "jira": "1 comment from members",
+    "jira": "2 comments from members",
     "tests": "2 PRs by 1 person (riscv-unified-db 2)"
    }
   },
@@ -147,7 +147,7 @@
     "Ztt"
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 16 pages edited by members",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 18 pages edited by members",
     "discussion": "0 messages from 0 people naming Ztt",
     "github": "0 commits, 7 PRs by 4 people in riscv/riscv-attached-matrix-extension",
     "jira": "no approval step closed, no phase change, no member comment"
@@ -376,7 +376,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm",
-    "github": "629 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
+    "github": "630 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "1 approval step closed (Develop Specification)"
    }
   },
@@ -1277,7 +1277,7 @@
     "\"RISC-V Serial Debug Protocol\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 5 edits by 1 member; group space: 7 pages edited by members",
+    "confluence": "Ratification Plan: 6 edits by 1 member; group space: 7 pages edited by members",
     "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"",
     "github": "31 commits, 5 PRs by 3 people in riscv-non-isa/riscv-serial-debug-protocol",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time"
@@ -1327,7 +1327,7 @@
     "confluence": "group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming IOPMP, \"Input/Output Physical Memory Protection\"",
     "github": "119 commits, 45 PRs by 3 people in riscv-non-isa/riscv-iopmp",
-    "jira": "7 comments from members",
+    "jira": "10 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   }
