@@ -171,7 +171,7 @@
    ],
    "text": {
     "confluence": "group space: 0 pages edited by members",
-    "discussion": "0 messages from 0 people naming Sdsec; the group's list had 63 messages from 8 people",
+    "discussion": "0 messages from 0 people naming Sdsec; the group's list had 64 messages from 8 people",
     "github": "27 commits, 5 PRs by 2 people in riscv-non-isa/riscv-external-debug-security",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
@@ -182,22 +182,22 @@
    "level": "Active",
    "measured": "2026-12-01",
    "points": {
-    "confluence": 1,
+    "confluence": 2,
     "discussion": 1,
     "github": 2,
     "jira": 0,
     "meetings": null,
     "tests": 0
    },
-   "share": 50,
+   "share": 57,
    "terms": [
     "CoVE",
     "\"Confidential VM Extension\""
    ],
    "text": {
-    "confluence": "group space: 5 pages edited by members",
-    "discussion": "1 message from 1 person naming CoVE, \"Confidential VM Extension\" (tech-arch-review 1); the group's list had 10 messages from 2 people",
-    "github": "0 commits, 8 PRs by 3 people in riscv-non-isa/riscv-ap-tee",
+    "confluence": "group space: 6 pages edited by members",
+    "discussion": "1 message from 1 person naming CoVE, \"Confidential VM Extension\" (tech-arch-review 1); the group's list had 11 messages from 2 people",
+    "github": "1 commit, 8 PRs by 3 people in riscv-non-isa/riscv-ap-tee",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -376,7 +376,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 36 messages from 8 people",
-    "github": "624 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
+    "github": "626 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "1 approval step closed (Develop Specification)"
    }
   },
@@ -478,7 +478,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
-    "discussion": "2 messages from 2 people naming Smwid, Sswid, Smlwid, Smlwidlist, Smwiddeleg (security 2)",
+    "discussion": "5 messages from 2 people naming Smwid, Sswid, Smlwid, Smlwidlist, Smwiddeleg (security 3, tech-arch-review 1, tech-privileged 1)",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-worlds",
     "jira": "2 comments from members",
     "tests": "1 PR by 1 person (sail-riscv 1)"
@@ -836,7 +836,7 @@
    "text": {
     "confluence": "Ratification Plan: 2 edits by 1 member; group space: 4 pages edited by members",
     "discussion": "1 message from 1 person naming \"Event Trace\" (soc-infra 1); the group's list had 13 messages from 3 people",
-    "github": "60 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
+    "github": "64 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
     "jira": "4 approval steps closed (Develop Specification; Notify TSC and CSC; Governing Committee Approval (required); ...); phase changed 1 time; 1 comment from members"
    }
   },
@@ -1276,7 +1276,7 @@
     "\"RISC-V Serial Debug Protocol\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 6 edits by 1 member; group space: 8 pages edited by members",
+    "confluence": "Ratification Plan: 7 edits by 1 member; group space: 8 pages edited by members",
     "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"; the group's list had 28 messages from 4 people",
     "github": "31 commits, 5 PRs by 3 people in riscv-non-isa/riscv-serial-debug-protocol",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time"
@@ -1302,7 +1302,7 @@
     "confluence": "Ratification Plan: 2 edits by 1 member",
     "discussion": "2 messages from 1 person naming Zvbec (tech-privileged 1, tech-unprivileged 1)",
     "github": "1 commit by 1 person in riscv/riscv-zvbec",
-    "jira": "3 approval steps closed (Develop Specification Plan; Notify TSC of Fast-Track Approval; Initial Infrastructure Setup); phase changed 1 time; 1 comment from members"
+    "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 2 comments from members"
    }
   },
   "RVS-793": {
