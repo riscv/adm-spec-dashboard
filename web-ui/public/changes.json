@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01",
-  "from": "2026-11-24",
-  "to": "2026-12-01",
+  "generated": "2026-12-02",
+  "from": "2026-11-25",
+  "to": "2026-12-02",
   "changes": [
     {
       "spec": "RVS-1153",
@@ -27,23 +27,9 @@
     {
       "spec": "RVS-2770",
       "summary": "Performance Event Sampling",
-      "field": "status",
-      "from": "Specification Under Stabilization",
-      "to": "Specification in Freeze"
-    },
-    {
-      "spec": "RVS-2770",
-      "summary": "Performance Event Sampling",
       "field": "progress",
-      "from": "Exposed",
+      "from": "Late",
       "to": "On Track"
-    },
-    {
-      "spec": "RVS-2770",
-      "summary": "Performance Event Sampling",
-      "field": "next_approval_date",
-      "from": "2026-12-08",
-      "to": "2027-02-02"
     },
     {
       "spec": "RVS-3923",
