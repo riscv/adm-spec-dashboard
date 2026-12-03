@@ -60,7 +60,7 @@
   "summary": "The specification was cancelled."
  },
  "RVS-1345": {
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "group": {
    "generated": "2026-11-25",
    "hash": "546c3f62840f2a5d",
@@ -68,10 +68,10 @@
    "source": "ai",
    "summary": "The specification is developed by the SmMTT (Supervisor Domain Isolation) TG. Its activity level is Active. Its Confluence space was last updated on 2026-11-06. Its mailing list last had a message on 2026-11-24. Its repository was last updated on 2026-11-17. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "4975e8634f71be85",
+  "hash": "e92a091df476c0a5",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q1. It is 7 quarters behind the baseline 25Q2. On 2026-09-16, the projection moved from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-11-28. The projected dates were last set on 2026-11-03. ARC review: Approved. The last GitHub contribution was on 2026-12-01. In the last 90 days, GitHub had 27 commits, 11 PRs by 6 people in riscv/riscv-smmtt."
+  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q1. It is 7 quarters behind the baseline 25Q2. On 2026-09-16 the projection moved later, from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-11-28. The projected dates were last set on 2026-11-03. ARC review: Approved. The last GitHub contribution was on 2026-12-03. In the last 90 days, GitHub had 27 commits, 12 PRs by 6 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
   "generated": "2026-12-01",
@@ -350,11 +350,11 @@
   "summary": "The specification is in Freeze, following the fast-track process. This phase started on 2025-09-03. Development started on 2025-07-17. The projected ratification quarter is 27Q1. It is 3 quarters behind the baseline 26Q2. On 2026-10-07 the projection moved later, from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-12-31. The projected dates were last set on 2026-10-23. ARC review: Approved. The last GitHub contribution was on 2026-07-09. In the last 90 days, aswaterman/riscv-misc main/isa had no commits or PRs from members."
  },
  "RVS-3828": {
-  "generated": "2026-12-02",
-  "hash": "56feadff56529c32",
+  "generated": "2026-12-03",
+  "hash": "2ed6917cbfaf0cfe",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Ratification-Ready under the fast-track process. This phase started on 2026-09-28. Development started on 2025-08-26. The projected ratification quarter is 26Q4, which is 2 quarters behind the baseline 26Q2. On 2026-09-16, the projection moved earlier from 27Q1 to 26Q4. The next approval is TSC ratification, projected for 2026-12-02. The projected dates were last set on 2026-10-23. ARC review: Approved. Public review: Public Review Done. TSC approval: Approved. The last GitHub contribution was on 2026-11-26. In the last 90 days, GitHub had 8 commits by 1 person in riscv/zibi."
+  "summary": "The specification is in Publication under the fast-track process. This phase started on 2026-12-03. Development started on 2025-08-26. The projected ratification quarter is 26Q4, which is 2 quarters behind the baseline 26Q2. On 2026-09-16, the projection moved earlier from 27Q1 to 26Q4. The next approval is Board ratification, projected for 2026-12-03. The projected dates were last set on 2026-10-23. ARC review: Approved. Public review: Public Review Done. TSC approval: Approved. Board approval: Approved. The last GitHub contribution was on 2026-11-26. In the last 90 days, GitHub had 8 commits by 1 person in riscv/zibi."
  },
  "RVS-3896": {
   "generated": "2026-10-27",

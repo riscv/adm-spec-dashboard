@@ -100,7 +100,7 @@
    "text": {
     "confluence": "group space: 4 pages edited by members",
     "discussion": "3 messages from 2 people naming Smmtt (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 16 messages from 5 people",
-    "github": "27 commits, 11 PRs by 6 people in riscv/riscv-smmtt",
+    "github": "27 commits, 12 PRs by 6 people in riscv/riscv-smmtt",
     "jira": "1 approval step closed (ARC Review (required))",
     "tests": "2 PRs by 1 person (riscv-unified-db 2)"
    }
@@ -345,7 +345,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "0 messages from 0 people naming Zvknhk; the group's list had 22 messages from 3 people",
+    "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 22 messages from 3 people",
     "github": "16 commits, 6 PRs by 2 people in riscv/riscv-pqc",
     "jira": "2 approval steps closed (Technical Project Specification Stabilization Approval (requ; Internal Review (required))"
    }
@@ -596,7 +596,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 3 edits by 1 member; group space: 17 pages edited by members",
-    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 17 messages from 5 people",
+    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 18 messages from 5 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "3 approval steps closed (Notify TSC and CSC; Governing Committee Plan Review (required); Develop Specification Plan); phase changed 1 time"
    }
@@ -669,7 +669,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members",
     "discussion": "6 messages from 2 people naming Zibi (tech-arch-review 3, tech-privileged 1, tech-unprivileged 2)",
     "github": "8 commits by 1 person in riscv/zibi",
-    "jira": "13 approval steps closed (Ensure Compliance with RISC-V Specification Policies; Review Pending PRs; Raise Pull Request against the ISA main repository; ...); phase changed 1 time; 19 comments from members",
+    "jira": "15 approval steps closed (BoD Approval; Schedule BoD Review; Ensure Compliance with RISC-V Specification Policies; ...); phase changed 1 time; 19 comments from members",
     "tests": "2 PRs by 2 people (riscv-unified-db 1, sail-riscv 1)"
    }
   },
@@ -835,7 +835,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 1 edit by 1 member; group space: 4 pages edited by members",
-    "discussion": "1 message from 1 person naming \"Event Trace\" (soc-infra 1); the group's list had 13 messages from 3 people",
+    "discussion": "1 message from 1 person naming \"Event Trace\" (soc-infra 1); the group's list had 14 messages from 3 people",
     "github": "67 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
     "jira": "4 approval steps closed (Develop Specification; Notify TSC and CSC; Governing Committee Approval (required); ...); phase changed 1 time; 1 comment from members"
    }
