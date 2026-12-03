@@ -580,23 +580,23 @@
   },
   "RVS-3312": {
    "governing": "",
-   "level": "Active",
+   "level": "Very Active",
    "measured": "2026-12-03",
    "points": {
     "confluence": 2,
-    "discussion": 1,
+    "discussion": 2,
     "github": 1,
     "jira": 2,
     "meetings": null,
     "tests": null
    },
-   "share": 67,
+   "share": 83,
    "terms": [
     "\"RVM Profile\""
    ],
    "text": {
     "confluence": "Ratification Plan: 3 edits by 1 member; group space: 17 pages edited by members",
-    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 14 messages from 3 people",
+    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 17 messages from 5 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "3 approval steps closed (Notify TSC and CSC; Governing Committee Plan Review (required); Develop Specification Plan); phase changed 1 time"
    }
@@ -836,7 +836,7 @@
    "text": {
     "confluence": "Ratification Plan: 1 edit by 1 member; group space: 4 pages edited by members",
     "discussion": "1 message from 1 person naming \"Event Trace\" (soc-infra 1); the group's list had 13 messages from 3 people",
-    "github": "65 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
+    "github": "67 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
     "jira": "4 approval steps closed (Develop Specification; Notify TSC and CSC; Governing Committee Approval (required); ...); phase changed 1 time; 1 comment from members"
    }
   },
@@ -1207,8 +1207,8 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "0 messages from 0 people naming \"psABI\"; the group's list had 6 messages from 2 people",
-    "github": "40 commits, 49 PRs by 17 people in riscv-non-isa/riscv-elf-psabi-doc",
+    "discussion": "1 message from 1 person naming \"psABI\" (tech-arch-review 1); the group's list had 7 messages from 2 people",
+    "github": "42 commits, 50 PRs by 17 people in riscv-non-isa/riscv-elf-psabi-doc",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -1277,7 +1277,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 7 edits by 1 member; group space: 8 pages edited by members",
-    "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"; the group's list had 30 messages from 4 people",
+    "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"; the group's list had 32 messages from 4 people",
     "github": "32 commits, 6 PRs by 3 people in riscv-non-isa/riscv-serial-debug-protocol",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time"
    }
