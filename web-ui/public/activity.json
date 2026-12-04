@@ -337,9 +337,9 @@
     "github": 2,
     "jira": 2,
     "meetings": null,
-    "tests": null
+    "tests": 0
    },
-   "share": 67,
+   "share": 57,
    "terms": [
     "Zvknhk"
    ],
@@ -347,7 +347,8 @@
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 22 messages from 3 people",
     "github": "16 commits, 6 PRs by 2 people in riscv/riscv-pqc",
-    "jira": "2 approval steps closed (Technical Project Specification Stabilization Approval (requ; Internal Review (required))"
+    "jira": "2 approval steps closed (Technical Project Specification Stabilization Approval (requ; Internal Review (required)); phase changed 1 time",
+    "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   },
   "RVS-2362": {
@@ -837,25 +838,25 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
-    "discussion": "10 messages from 4 people naming Smcfiss, Smucfiss, Sspmpss, Smpmpind (tech-arch-review 1, tech-privileged 8, tech-unprivileged 1)",
-    "github": "4 commits by 3 people in riscv/riscv-isa-manual PR #3428",
+    "discussion": "11 messages from 4 people naming Smcfiss, Smucfiss, Sspmpss, Smpmpind (tech-arch-review 1, tech-privileged 9, tech-unprivileged 1)",
+    "github": "5 commits by 3 people in riscv/riscv-isa-manual PR #3428",
     "jira": "3 approval steps closed (Complete Documentation of New Instructions, State Changes, a; Technical Project Specification Stabilization Approval (requ; Internal Review (required)); phase changed 1 time; 5 comments from members",
     "tests": "1 PR by 1 person (riscv-unified-db 1)"
    }
   },
   "RVS-4344": {
    "governing": "Privileged ISA Committee (IC)",
-   "level": "Low",
+   "level": "Active",
    "measured": "2026-12-04",
    "points": {
     "confluence": null,
-    "discussion": 0,
+    "discussion": 1,
     "github": 1,
     "jira": 1,
     "meetings": null,
     "tests": null
    },
-   "share": 30,
+   "share": 50,
    "terms": [
     "Ssvspmp",
     "Ssvspmpen",
@@ -863,7 +864,7 @@
     "Sshspmpen"
    ],
    "text": {
-    "discussion": "0 messages from 0 people naming Ssvspmp, Ssvspmpen, Sshspmpdeleg, Sshspmpen",
+    "discussion": "1 message from 1 person naming Ssvspmp, Ssvspmpen, Sshspmpdeleg, Sshspmpen (tech-privileged 1)",
     "github": "9 commits by 1 person in riscv/riscv-spmp main/spmp-for-hyp",
     "jira": "1 approval step closed (Develop Specification)"
    }
@@ -1289,11 +1290,11 @@
     "confluence": 0,
     "discussion": 1,
     "github": 2,
-    "jira": 1,
+    "jira": 2,
     "meetings": null,
     "tests": 0
    },
-   "share": 50,
+   "share": 57,
    "terms": [
     "IOPMP",
     "\"Input/Output Physical Memory Protection\""
@@ -1302,7 +1303,7 @@
     "confluence": "group space: 0 pages edited by members",
     "discussion": "7 messages from 2 people naming IOPMP, \"Input/Output Physical Memory Protection\" (tech-arch-review 1, tech-privileged 3, tech-unprivileged 3); the group's list had 15 messages from 4 people",
     "github": "119 commits, 45 PRs by 3 people in riscv-non-isa/riscv-iopmp",
-    "jira": "11 comments from members",
+    "jira": "3 approval steps closed (Develop Tests; Develop Proof of Concept; Implement Simulator Support); 13 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   }
