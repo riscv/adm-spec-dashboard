@@ -6,23 +6,9 @@
     {
       "spec": "RVS-3828",
       "summary": "Branch with Immediate (Zibi)",
-      "field": "status",
-      "from": "Specification in Ratification-Ready",
-      "to": "Specification in Publication"
-    },
-    {
-      "spec": "RVS-3828",
-      "summary": "Branch with Immediate (Zibi)",
-      "field": "progress",
-      "from": "On Track",
-      "to": "Completed"
-    },
-    {
-      "spec": "RVS-3828",
-      "summary": "Branch with Immediate (Zibi)",
-      "field": "next_approval_date",
-      "from": "2026-12-02",
-      "to": "2026-12-03"
+      "field": "presence",
+      "from": "present",
+      "to": "absent"
     }
   ]
 }
