@@ -4,6 +4,27 @@
   "to": "2026-12-04",
   "changes": [
     {
+      "spec": "RVS-2360",
+      "summary": "Post-Quantum Cryptography (Keccak)",
+      "field": "status",
+      "from": "Specification Under Stabilization",
+      "to": "Specification in Freeze"
+    },
+    {
+      "spec": "RVS-2360",
+      "summary": "Post-Quantum Cryptography (Keccak)",
+      "field": "progress",
+      "from": "Exposed",
+      "to": "Not Set Yet"
+    },
+    {
+      "spec": "RVS-2360",
+      "summary": "Post-Quantum Cryptography (Keccak)",
+      "field": "next_approval_date",
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+    },
+    {
       "spec": "RVS-3828",
       "summary": "Branch with Immediate (Zibi)",
       "field": "presence",
