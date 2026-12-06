@@ -151,10 +151,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Integrated Matrix Extension (IME). Its activity level is Very Active. Its Confluence space was last updated on 2026-11-29. Its mailing list last had a message on 2026-12-05. Its repository was last updated on 2026-11-29. Very Active means its Confluence space, mailing list and repository were all updated within 15 days."
   },
-  "hash": "cb33c484bb442631",
+  "hash": "b52166fecdd52b2d",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2026-07-20. Development started on 2026-01-26. The projected ratification quarter is 27Q1. It is 2 quarters behind the baseline 26Q3. On 2026-09-16 the projection moved later, from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-12-31. The projected dates were last set on 2026-10-23. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-06. In the last 90 days, GitHub had 230 commits, 28 PRs by 4 people in riscv/integrated-matrix-extension."
+  "summary": "The specification is in Freeze. This phase started on 2026-07-20. Development started on 2026-01-26. The projected ratification quarter is 27Q1. It is 2 quarters behind the baseline 26Q3. On 2026-09-16 the projection moved later, from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-12-31. The projected dates were last set on 2026-10-23. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-06. In the last 90 days, GitHub had 230 commits, 29 PRs by 4 people in riscv/integrated-matrix-extension."
  },
  "RVS-1942": {
   "generated": "2026-11-19",
