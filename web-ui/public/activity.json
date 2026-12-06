@@ -248,7 +248,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 9 pages edited by members",
     "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 75 messages from 14 people",
-    "github": "230 commits, 28 PRs by 4 people in riscv/integrated-matrix-extension",
+    "github": "230 commits, 29 PRs by 4 people in riscv/integrated-matrix-extension",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -597,7 +597,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 3 edits by 1 member; group space: 17 pages edited by members",
-    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 20 messages from 5 people",
+    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 21 messages from 6 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "3 approval steps closed (Notify TSC and CSC; Governing Committee Plan Review (required); Develop Specification Plan); phase changed 1 time"
    }
