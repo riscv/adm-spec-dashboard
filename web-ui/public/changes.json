@@ -37,6 +37,20 @@
       "field": "presence",
       "from": "present",
       "to": "absent"
+    },
+    {
+      "spec": "RVS-4463",
+      "summary": "Optimization Directives",
+      "field": "status",
+      "from": "Specification Inception",
+      "to": "Specification in Planning"
+    },
+    {
+      "spec": "RVS-4708",
+      "summary": "Byte & Halfword LR/SC (Zabhlrsc)",
+      "field": "status",
+      "from": "Specification Inception",
+      "to": "Specification in Planning"
     }
   ]
 }

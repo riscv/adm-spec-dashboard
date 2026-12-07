@@ -12,9 +12,9 @@
     "github": 2,
     "jira": 1,
     "meetings": null,
-    "tests": 1
+    "tests": 2
    },
-   "share": 64,
+   "share": 71,
    "terms": [
     "Smidctrl",
     "Ssidctrl",
@@ -30,7 +30,7 @@
     "discussion": "0 messages from 0 people naming Smidctrl, Ssidctrl, Smeihv, Sseihv, Smnip, Ssnip, Smijt, Ssijt; the group's list had 8 messages from 1 person",
     "github": "11 commits, 11 PRs by 2 people in riscv/riscv-fast-interrupt",
     "jira": "1 approval step closed (Develop Architectural Compatibility Tests); 1 comment from members",
-    "tests": "2 PRs by 1 person (riscv-unified-db 2)"
+    "tests": "3 PRs by 2 people (riscv-unified-db 3)"
    }
   },
   "RVS-1135": {
@@ -286,9 +286,9 @@
     "github": 2,
     "jira": 1,
     "meetings": null,
-    "tests": 1
+    "tests": 2
    },
-   "share": 57,
+   "share": 64,
    "terms": [
     "Zvdot4a8i"
    ],
@@ -297,7 +297,7 @@
     "discussion": "3 messages from 2 people naming Zvdot4a8i (tech-unprivileged 3)",
     "github": "5 commits by 2 people in riscv/riscv-isa-manual PR #2576",
     "jira": "2 comments from members",
-    "tests": "2 PRs by 2 people (riscv-unified-db 1, sail-riscv 1)"
+    "tests": "4 PRs by 4 people (riscv-arch-test 2, riscv-unified-db 1, sail-riscv 1)"
    }
   },
   "RVS-2141": {
@@ -482,7 +482,7 @@
     "discussion": "5 messages from 2 people naming Smwid, Sswid, Smlwid, Smlwidlist, Smwiddeleg (security 3, tech-arch-review 1, tech-privileged 1)",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-worlds",
     "jira": "2 comments from members",
-    "tests": "1 PR by 1 person (sail-riscv 1)"
+    "tests": "2 PRs by 1 person (riscv-arch-test 1, sail-riscv 1)"
    }
   },
   "RVS-2948": {
@@ -510,7 +510,7 @@
   },
   "RVS-2977": {
    "governing": "Privileged ISA Committee (IC)",
-   "level": "Low",
+   "level": "Active",
    "measured": "2026-12-07",
    "points": {
     "confluence": null,
@@ -518,9 +518,9 @@
     "github": 2,
     "jira": 1,
     "meetings": null,
-    "tests": 0
+    "tests": 2
    },
-   "share": 42,
+   "share": 58,
    "terms": [
     "Svukte"
    ],
@@ -528,7 +528,7 @@
     "discussion": "0 messages from 0 people naming Svukte",
     "github": "1 commit by 3 people in riscv/riscv-isa-manual PR #1564",
     "jira": "1 approval step closed (Develop RISC-V Tests); 2 comments from members",
-    "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
+    "tests": "3 PRs by 2 people (riscv-arch-test 2, riscv-unified-db 1)"
    }
   },
   "RVS-3102": {
@@ -604,24 +604,24 @@
   },
   "RVS-3569": {
    "governing": "",
-   "level": "Stalled",
+   "level": "Low",
    "measured": "2026-12-07",
    "points": {
     "confluence": 0,
     "discussion": 0,
-    "github": 0,
+    "github": 1,
     "jira": 0,
     "meetings": null,
     "tests": null
    },
-   "share": 0,
+   "share": 17,
    "terms": [
     "\"Timing Fences\""
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Timing Fences\"; the group's list had 0 messages from 0 people",
-    "github": "0 commits by 0 people in riscv/riscv-timing-fences",
+    "github": "3 commits by 1 person in riscv-admin/timing-fences",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -671,7 +671,7 @@
     "discussion": "2 messages from 2 people naming Zvabd (tech-unprivileged 2)",
     "github": "0 commits, 1 PR by 1 person in riscv/integer-vector-absolute-difference",
     "jira": "3 approval steps closed (Ensure Compliance with RISC-V Specification Policies; Develop Architectural Compatibility Tests; Develop Support for GCC); 4 comments from members",
-    "tests": "4 PRs by 4 people (riscv-unified-db 3, sail-riscv 1)"
+    "tests": "7 PRs by 6 people (riscv-arch-test 3, riscv-unified-db 3, sail-riscv 1)"
    }
   },
   "RVS-3923": {
@@ -780,9 +780,9 @@
     "github": 2,
     "jira": 2,
     "meetings": null,
-    "tests": 1
+    "tests": 2
    },
-   "share": 64,
+   "share": 71,
    "terms": [
     "Zvzip"
    ],
@@ -791,7 +791,7 @@
     "discussion": "3 messages from 3 people naming Zvzip (tech-arch-review 2, tech-unprivileged 1)",
     "github": "2 commits by 3 people in riscv/riscv-isa-manual PR #3233",
     "jira": "1 approval step closed (Internal Review (required)); phase changed 1 time",
-    "tests": "2 PRs by 2 people (riscv-unified-db 2)"
+    "tests": "4 PRs by 4 people (riscv-arch-test 2, riscv-unified-db 2)"
    }
   },
   "RVS-4281": {
@@ -804,9 +804,9 @@
     "github": 2,
     "jira": 2,
     "meetings": null,
-    "tests": null
+    "tests": 1
    },
-   "share": 75,
+   "share": 71,
    "terms": [
     "\"Event Trace\""
    ],
@@ -814,7 +814,8 @@
     "confluence": "Ratification Plan: 1 edit by 1 member; group space: 4 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Event Trace\"; the group's list had 13 messages from 3 people",
     "github": "67 commits, 4 PRs by 2 people in riscv-non-isa/riscv-event-trace",
-    "jira": "4 approval steps closed (Develop Specification; Notify TSC and CSC; Governing Committee Approval (required); ...); phase changed 1 time; 1 comment from members"
+    "jira": "4 approval steps closed (Develop Specification; Notify TSC and CSC; Governing Committee Approval (required); ...); phase changed 1 time; 1 comment from members",
+    "tests": "1 PR by 1 person (riscv-arch-test 1)"
    }
   },
   "RVS-4335": {
@@ -871,23 +872,23 @@
   },
   "RVS-4463": {
    "governing": "Unprivileged ISA Committee (IC)",
-   "level": "Stalled",
+   "level": "Low",
    "measured": "2026-12-07",
    "points": {
     "confluence": null,
     "discussion": 0,
     "github": null,
-    "jira": 0,
+    "jira": 2,
     "meetings": null,
     "tests": null
    },
-   "share": 0,
+   "share": 33,
    "terms": [
     "\"Optimization Directives\""
    ],
    "text": {
     "discussion": "0 messages from 0 people naming \"Optimization Directives\"",
-    "jira": "no approval step closed, no phase change, no member comment"
+    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval); phase changed 1 time"
    }
   },
   "RVS-4572": {
@@ -937,24 +938,24 @@
   },
   "RVS-4708": {
    "governing": "Unprivileged ISA Committee (IC)",
-   "level": "Stalled",
+   "level": "Low",
    "measured": "2026-12-07",
    "points": {
     "confluence": null,
     "discussion": 0,
     "github": 0,
-    "jira": 0,
+    "jira": 2,
     "meetings": null,
     "tests": null
    },
-   "share": 0,
+   "share": 20,
    "terms": [
     "Zabhlrsc"
    ],
    "text": {
     "discussion": "0 messages from 0 people naming Zabhlrsc",
     "github": "0 commits by 0 people in riscv/riscv-isa-manual PR #3046",
-    "jira": "no approval step closed, no phase change, no member comment"
+    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval); phase changed 1 time"
    }
   },
   "RVS-4752": {
@@ -1036,9 +1037,9 @@
     "github": 1,
     "jira": 2,
     "meetings": null,
-    "tests": 0
+    "tests": 1
    },
-   "share": 57,
+   "share": 64,
    "terms": [
     "Zilx"
    ],
@@ -1047,7 +1048,7 @@
     "discussion": "8 messages from 4 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 6)",
     "github": "10 commits by 1 person in riscv/riscv-zilx",
     "jira": "8 approval steps closed (ARC Review (required); Develop Proof of Concept; Add Support into the Sail Golden Model; ...); phase changed 4 times; 8 comments from members",
-    "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
+    "tests": "2 PRs by 2 people (riscv-arch-test 2)"
    }
   },
   "RVS-5054": {
@@ -1232,7 +1233,7 @@
     "discussion": "0 messages from 0 people naming \"Long Instruction\"; the group's list had 7 messages from 3 people",
     "github": "12 commits by 1 person in riscv/riscv-long-instruction",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time",
-    "tests": "10 PRs by 4 people (riscv-unified-db 8, sail-riscv 2)"
+    "tests": "16 PRs by 9 people (riscv-arch-test 6, riscv-unified-db 8, sail-riscv 2)"
    }
   },
   "RVS-5524": {
