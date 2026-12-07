@@ -317,7 +317,7 @@
   "summary": "The specification is in Development. This phase started on 2026-11-18. The projected ratification quarter is 27Q3. It is 1 quarter behind the baseline 27Q2. The projection has not changed in the last 90 days. The next approval is Development complete, projected for 2027-01-24. The projected dates were last set on 2026-11-18. The last GitHub contribution was on 2026-11-20. In the last 90 days, GitHub had 0 commits and 1 PR by 1 person in riscv/riscv-rvm-profile."
  },
  "RVS-3569": {
-  "generated": "2026-10-27",
+  "generated": "2026-12-07",
   "group": {
    "generated": "2026-11-25",
    "hash": "081c99569dfed34c",
@@ -325,10 +325,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Timing Fences TG. Its activity level is Stalled. Its Confluence space was last updated on 2026-07-17. Its mailing list last had a message on 2026-03-30. No repository update is recorded. Stalled means none of its Confluence space, mailing list and repository was updated within 60 days."
   },
-  "hash": "3233e853d7ef29ed",
+  "hash": "62482b89f6ba80f0",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Development and started on 2026-08-04. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-03-07, and riscv/riscv-timing-fences had no commits or PRs from members in the last 90 days."
+  "summary": "The specification is in Development, which started on 2026-08-04. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-10-06, with 3 commits by 1 person in riscv-admin/timing-fences in the last 90 days."
  },
  "RVS-3623": {
   "generated": "2026-12-07",
@@ -446,11 +446,11 @@
   "summary": "The specification is in Development, following the fast-track process. This phase started on 2026-08-24. The projected ratification quarter is 27Q2. It matches the baseline 27Q2. The projection has not changed in the last 90 days. The next approval is Development complete, projected for 2026-11-25. The projected dates were last set on 2026-11-05. The last GitHub contribution was on 2026-10-26. In the last 90 days, GitHub had 9 commits by 1 person in riscv/riscv-spmp main/spmp-for-hyp."
  },
  "RVS-4463": {
-  "generated": "2026-10-19",
-  "hash": "dbb00d1c5c5ea340",
+  "generated": "2026-12-07",
+  "hash": "6d94e8313051b8cf",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Inception, following the fast-track process. This phase started on 2026-01-30. No projected ratification quarter is set yet."
+  "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-12-07. No projected ratification quarter is set yet."
  },
  "RVS-4549": {
   "generated": "2026-12-07",
@@ -473,11 +473,11 @@
   "summary": "The specification is in Inception. This phase started on 2026-03-27. No projected ratification quarter is set yet."
  },
  "RVS-4708": {
-  "generated": "2026-10-27",
-  "hash": "ad36f2a08bfe5443",
+  "generated": "2026-12-07",
+  "hash": "dd17e7b03984f0e1",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Inception, following the fast-track process. This phase started on 2026-05-07. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-07-08. In the last 90 days, riscv/riscv-isa-manual PR #3046 had no commits or PRs from members."
+  "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-12-07. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-07-08. In the last 90 days, riscv/riscv-isa-manual PR #3046 had no commits or PRs from members."
  },
  "RVS-4752": {
   "generated": "2026-10-27",
