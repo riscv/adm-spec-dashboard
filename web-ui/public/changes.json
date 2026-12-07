@@ -4,11 +4,207 @@
   "to": "2026-12-07",
   "changes": [
     {
+      "spec": "RVS-793",
+      "summary": "Input/Output Physical Memory Protection (IOPMP)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-793",
+      "summary": "Input/Output Physical Memory Protection (IOPMP)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-793",
+      "summary": "Input/Output Physical Memory Protection (IOPMP)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1017",
+      "summary": "Fast Interrupts (CLIC)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1017",
+      "summary": "Fast Interrupts (CLIC)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-1017",
+      "summary": "Fast Interrupts (CLIC)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
       "spec": "RVS-1135",
       "summary": "Packed SIMD (P)",
       "field": "next_approval_date",
       "from": "2026-12-12",
       "to": "2027-01-08"
+    },
+    {
+      "spec": "RVS-1153",
+      "summary": "Security Model",
+      "field": "next_approval_date",
+      "from": "2026-12-17",
+      "to": "2026-12-29"
+    },
+    {
+      "spec": "RVS-1345",
+      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1345",
+      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Watch"
+    },
+    {
+      "spec": "RVS-1345",
+      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "field": "next_approval_date",
+      "from": "2026-11-28",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1618",
+      "summary": "Confidential VM Extension (CoVE) with I/O",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1618",
+      "summary": "Confidential VM Extension (CoVE) with I/O",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Stalled"
+    },
+    {
+      "spec": "RVS-1618",
+      "summary": "Confidential VM Extension (CoVE) with I/O",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1792",
+      "summary": "External Debug Security (Sdsec)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1792",
+      "summary": "External Debug Security (Sdsec)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-1792",
+      "summary": "External Debug Security (Sdsec)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1906",
+      "summary": "Confidential VM Extension (CoVE)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1906",
+      "summary": "Confidential VM Extension (CoVE)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-1906",
+      "summary": "Confidential VM Extension (CoVE)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1915",
+      "summary": "Extra Vector Carry-Less/Crypto Extensions (Zvbc32e, Zvkgs)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1915",
+      "summary": "Extra Vector Carry-Less/Crypto Extensions (Zvbc32e, Zvkgs)",
+      "field": "progress",
+      "from": "Exposed",
+      "to": "Stalled"
+    },
+    {
+      "spec": "RVS-1915",
+      "summary": "Extra Vector Carry-Less/Crypto Extensions (Zvbc32e, Zvkgs)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-1930",
+      "summary": "Integrated Matrix Extension (IME)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-1930",
+      "summary": "Integrated Matrix Extension (IME)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-1930",
+      "summary": "Integrated Matrix Extension (IME)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-2141",
+      "summary": "CHERI",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-2141",
+      "summary": "CHERI",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-2141",
+      "summary": "CHERI",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
     },
     {
       "spec": "RVS-2360",
@@ -22,7 +218,7 @@
       "summary": "Post-Quantum Cryptography (Keccak)",
       "field": "progress",
       "from": "Exposed",
-      "to": "Not Set Yet"
+      "to": "On Track"
     },
     {
       "spec": "RVS-2360",
@@ -32,11 +228,193 @@
       "to": "2027-02-10"
     },
     {
+      "spec": "RVS-2770",
+      "summary": "Performance Event Sampling",
+      "field": "next_approval_date",
+      "from": "2027-02-02",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-2940",
+      "summary": "RISC-V Worlds (Smwid, Smlwid, Smlwidlist, Smwiddeleg, Sswid)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-2940",
+      "summary": "RISC-V Worlds (Smwid, Smlwid, Smlwidlist, Smwiddeleg, Sswid)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Watch"
+    },
+    {
+      "spec": "RVS-2940",
+      "summary": "RISC-V Worlds (Smwid, Smlwid, Smlwidlist, Smwiddeleg, Sswid)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-2948",
+      "summary": "PMP-based Memory Types Extension (Smpmpmt)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-2948",
+      "summary": "PMP-based Memory Types Extension (Smpmpmt)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-2948",
+      "summary": "PMP-based Memory Types Extension (Smpmpmt)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-2977",
+      "summary": "Address-Independent Fault Latency (Svukte)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-2977",
+      "summary": "Address-Independent Fault Latency (Svukte)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Watch"
+    },
+    {
+      "spec": "RVS-2977",
+      "summary": "Address-Independent Fault Latency (Svukte)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-3102",
+      "summary": "Trigger Delegation",
+      "field": "presence",
+      "from": "present",
+      "to": "absent"
+    },
+    {
+      "spec": "RVS-3748",
+      "summary": "BF16 & Minimal OFP8 Vector Compute (Zvfbfa, Zvfofp8min)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-3748",
+      "summary": "BF16 & Minimal OFP8 Vector Compute (Zvfbfa, Zvfofp8min)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Stalled"
+    },
+    {
+      "spec": "RVS-3748",
+      "summary": "BF16 & Minimal OFP8 Vector Compute (Zvfbfa, Zvfofp8min)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
       "spec": "RVS-3828",
       "summary": "Branch with Immediate (Zibi)",
       "field": "presence",
       "from": "present",
       "to": "absent"
+    },
+    {
+      "spec": "RVS-3896",
+      "summary": "Vector Integer Absolute Difference (Zvabd)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-3896",
+      "summary": "Vector Integer Absolute Difference (Zvabd)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-3896",
+      "summary": "Vector Integer Absolute Difference (Zvabd)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-3925",
+      "summary": "Dot-Product and Batched Dot-Product Extensions (Zvdota and Zvbdota)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-3925",
+      "summary": "Dot-Product and Batched Dot-Product Extensions (Zvdota and Zvbdota)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-3925",
+      "summary": "Dot-Product and Batched Dot-Product Extensions (Zvdota and Zvbdota)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-4161",
+      "summary": "Vector Unzip Instruction (Zvzip)",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-4161",
+      "summary": "Vector Unzip Instruction (Zvzip)",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-4161",
+      "summary": "Vector Unzip Instruction (Zvzip)",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
+      "spec": "RVS-4335",
+      "summary": "Shadow Stacks for M-mode, M+U & SPMP",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-4335",
+      "summary": "Shadow Stacks for M-mode, M+U & SPMP",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-4335",
+      "summary": "Shadow Stacks for M-mode, M+U & SPMP",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
     },
     {
       "spec": "RVS-4463",
@@ -46,11 +424,53 @@
       "to": "Specification in Planning"
     },
     {
+      "spec": "RVS-4572",
+      "summary": "RV Worlds H-extension",
+      "field": "projected_q",
+      "from": "27Q1",
+      "to": "27Q2"
+    },
+    {
+      "spec": "RVS-4572",
+      "summary": "RV Worlds H-extension",
+      "field": "progress",
+      "from": "On Track",
+      "to": "Exposed"
+    },
+    {
+      "spec": "RVS-4572",
+      "summary": "RV Worlds H-extension",
+      "field": "next_approval_date",
+      "from": "2026-12-31",
+      "to": "2027-02-14"
+    },
+    {
       "spec": "RVS-4708",
       "summary": "Byte & Halfword LR/SC (Zabhlrsc)",
       "field": "status",
       "from": "Specification Inception",
       "to": "Specification in Planning"
+    },
+    {
+      "spec": "RVS-5117",
+      "summary": "RV Worlds scalability extension",
+      "field": "presence",
+      "from": "present",
+      "to": "absent"
+    },
+    {
+      "spec": "RVS-5620",
+      "summary": "Transient-Execution Barriers (Ziteb)",
+      "field": "presence",
+      "from": "absent",
+      "to": "present"
+    },
+    {
+      "spec": "RVS-5621",
+      "summary": "Vector Floating-Point Complex Arithmetic (Zvfc)",
+      "field": "presence",
+      "from": "absent",
+      "to": "present"
     }
   ]
 }

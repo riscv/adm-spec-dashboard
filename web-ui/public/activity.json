@@ -77,7 +77,7 @@
     "confluence": "group space: 0 pages edited by members",
     "discussion": "2 messages from 1 person naming \"Security Model\" (tech-privileged 1, tech-unprivileged 1); the group's list had 4 messages from 2 people",
     "github": "15 commits, 8 PRs by 2 people in riscv/riscv-security-model",
-    "jira": "7 approval steps closed (Ensure Compliance with RISC-V Policies (required); ARC Review (required); List Code & Contributions; ...); 10 comments from members",
+    "jira": "8 approval steps closed (GitHub Structure; Ensure Compliance with RISC-V Policies (required); ARC Review (required); ...); 10 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   },
@@ -87,19 +87,19 @@
    "measured": "2026-12-07",
    "points": {
     "confluence": 1,
-    "discussion": 1,
+    "discussion": 2,
     "github": 2,
     "jira": 1,
     "meetings": null,
     "tests": 1
    },
-   "share": 64,
+   "share": 79,
    "terms": [
     "Smmtt"
    ],
    "text": {
     "confluence": "group space: 5 pages edited by members",
-    "discussion": "3 messages from 2 people naming Smmtt (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 16 messages from 4 people",
+    "discussion": "3 messages from 2 people naming Smmtt (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 17 messages from 5 people",
     "github": "25 commits, 11 PRs by 5 people in riscv/riscv-smmtt",
     "jira": "1 approval step closed (ARC Review (required))",
     "tests": "2 PRs by 1 person (riscv-unified-db 2)"
@@ -167,11 +167,15 @@
    },
    "share": 57,
    "terms": [
-    "Sdsec"
+    "Sdsec",
+    "Smtdeleg",
+    "Sstcfg",
+    "Sucsrind",
+    "Sutcfg"
    ],
    "text": {
     "confluence": "group space: 0 pages edited by members",
-    "discussion": "0 messages from 0 people naming Sdsec; the group's list had 60 messages from 8 people",
+    "discussion": "1 message from 1 person naming Sdsec, Smtdeleg, Sstcfg, Sucsrind, Sutcfg (tech-arch-review 1); the group's list had 60 messages from 8 people",
     "github": "27 commits, 5 PRs by 2 people in riscv-non-isa/riscv-external-debug-security",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
@@ -345,7 +349,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 21 messages from 3 people",
+    "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 22 messages from 3 people",
     "github": "16 commits, 6 PRs by 2 people in riscv/riscv-pqc",
     "jira": "9 approval steps closed (List Code & Contributions; Develop Proof of Concept; Add Support into the Sail Golden Model; ...); phase changed 1 time; 6 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
@@ -376,7 +380,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 31 messages from 7 people",
+    "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 32 messages from 7 people",
     "github": "582 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "no approval step closed, no phase change, no member comment"
    }
@@ -531,30 +535,6 @@
     "tests": "3 PRs by 2 people (riscv-arch-test 2, riscv-unified-db 1)"
    }
   },
-  "RVS-3102": {
-   "governing": "SOC Infrastructure (HC)",
-   "level": "Low",
-   "measured": "2026-12-07",
-   "points": {
-    "confluence": 0,
-    "discussion": 1,
-    "github": 0,
-    "jira": 0,
-    "meetings": null,
-    "tests": null
-   },
-   "share": 17,
-   "terms": [
-    "Smtdeleg",
-    "Sstcfg"
-   ],
-   "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members",
-    "discussion": "1 message from 1 person naming Smtdeleg, Sstcfg (tech-arch-review 1)",
-    "github": "0 commits by 0 people in riscv/ft-trigger-delegation",
-    "jira": "no approval step closed, no phase change, no member comment"
-   }
-  },
   "RVS-3131": {
    "governing": "",
    "level": "Stalled",
@@ -671,7 +651,7 @@
     "discussion": "2 messages from 2 people naming Zvabd (tech-unprivileged 2)",
     "github": "0 commits, 1 PR by 1 person in riscv/integer-vector-absolute-difference",
     "jira": "3 approval steps closed (Ensure Compliance with RISC-V Specification Policies; Develop Architectural Compatibility Tests; Develop Support for GCC); 4 comments from members",
-    "tests": "7 PRs by 6 people (riscv-arch-test 3, riscv-unified-db 3, sail-riscv 1)"
+    "tests": "8 PRs by 6 people (riscv-arch-test 4, riscv-unified-db 3, sail-riscv 1)"
    }
   },
   "RVS-3923": {
@@ -713,12 +693,12 @@
    },
    "share": 7,
    "terms": [
-    "Zvldot",
-    "Zvbot"
+    "Zvdota",
+    "Zvbdota"
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
-    "discussion": "0 messages from 0 people naming Zvldot, Zvbot",
+    "discussion": "0 messages from 0 people naming Zvdota, Zvbdota",
     "github": "0 commits by 0 people in aswaterman/riscv-misc main/isa/ldot-bdot/ldot-bdot.adoc",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "1 PR by 1 person (riscv-unified-db 1)"
@@ -1190,28 +1170,6 @@
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
-  "RVS-5117": {
-   "governing": "Security (HC)",
-   "level": "Low",
-   "measured": "2026-12-07",
-   "points": {
-    "confluence": null,
-    "discussion": 1,
-    "github": 1,
-    "jira": 0,
-    "meetings": null,
-    "tests": null
-   },
-   "share": 40,
-   "terms": [
-    "\"RV Worlds scalability extension\""
-   ],
-   "text": {
-    "discussion": "1 message from 1 person naming \"RV Worlds scalability extension\" (tech-arch-review 1)",
-    "github": "0 commits, 1 PR by 1 person in riscv/riscv-worlds",
-    "jira": "no approval step closed, no phase change, no member comment"
-   }
-  },
   "RVS-5139": {
    "governing": "",
    "level": "Active",
@@ -1281,6 +1239,50 @@
     "discussion": "3 messages from 2 people naming Zvbec (tech-privileged 1, tech-unprivileged 2)",
     "github": "1 commit by 1 person in riscv/riscv-zvbec",
     "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 2 comments from members"
+   }
+  },
+  "RVS-5620": {
+   "governing": "Unprivileged ISA Committee (IC)",
+   "level": "Active",
+   "measured": "2026-12-07",
+   "points": {
+    "confluence": null,
+    "discussion": 0,
+    "github": 2,
+    "jira": 2,
+    "meetings": null,
+    "tests": null
+   },
+   "share": 60,
+   "terms": [
+    "Ziteb"
+   ],
+   "text": {
+    "discussion": "0 messages from 0 people naming Ziteb",
+    "github": "3 commits by 4 people in riscv/riscv-isa-manual PR #3352",
+    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval); phase changed 1 time"
+   }
+  },
+  "RVS-5621": {
+   "governing": "Unprivileged ISA Committee (IC)",
+   "level": "Active",
+   "measured": "2026-12-07",
+   "points": {
+    "confluence": null,
+    "discussion": 1,
+    "github": 2,
+    "jira": 1,
+    "meetings": null,
+    "tests": null
+   },
+   "share": 70,
+   "terms": [
+    "Zvfc"
+   ],
+   "text": {
+    "discussion": "3 messages from 2 people naming Zvfc (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1)",
+    "github": "99 commits by 31 people in XUANTIE-RV/zvfx-proposal",
+    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval)"
    }
   },
   "RVS-793": {
