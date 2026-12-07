@@ -4,6 +4,13 @@
   "to": "2026-12-07",
   "changes": [
     {
+      "spec": "RVS-1135",
+      "summary": "Packed SIMD (P)",
+      "field": "next_approval_date",
+      "from": "2026-12-12",
+      "to": "2027-01-08"
+    },
+    {
       "spec": "RVS-2360",
       "summary": "Post-Quantum Cryptography (Keccak)",
       "field": "status",
@@ -22,7 +29,7 @@
       "summary": "Post-Quantum Cryptography (Keccak)",
       "field": "next_approval_date",
       "from": "2026-12-08",
-      "to": "2027-02-15"
+      "to": "2027-02-10"
     },
     {
       "spec": "RVS-3828",

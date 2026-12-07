@@ -14,7 +14,7 @@
   "summary": "The specification is in Freeze. This phase started on 2026-07-08. Development started on 2024-03-08. The projected ratification quarter is 27Q1. It is 9 quarters behind the baseline 24Q4. On 2026-09-16 the projection moved later, from 26Q4 to 27Q1. The next approval is Freeze approval, projected for 2026-12-31. The projected dates were last set on 2026-10-23. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-04. In the last 90 days, GitHub had 11 commits, 11 PRs by 2 people in riscv/riscv-fast-interrupt."
  },
  "RVS-1135": {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "group": {
    "generated": "2026-11-25",
    "hash": "f80429ce8df7666a",
@@ -22,10 +22,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Packed Single Instruction, Multiple Data (SIMD) - P TG. Its activity level is Active. Its Confluence space was last updated on 2026-09-11. Its mailing list last had a message on 2026-11-15. Its repository was last updated on 2026-11-22. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "b119371e4385fa87",
+  "hash": "3320896d26f91950",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Stabilization, which started on 2026-10-27. Development started on 2026-03-09. The projected ratification quarter is 27Q2, 2 quarters behind the baseline 26Q4. On 2026-10-19, the projection moved from 27Q1 to 27Q2. The next approval, Stabilization approval, is projected for 2026-12-12. The projected dates were last set on 2026-10-27. The last GitHub contribution was on 2026-11-22. In the last 90 days, GitHub had 22 commits and 21 PRs by 2 people in riscv/riscv-p-spec."
+  "summary": "The specification is in Stabilization. This phase started on 2026-10-27. Development started on 2026-03-09. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-10-19 the projection moved later, from 27Q1 to 27Q2. The next approval is Stabilization approval, projected for 2027-01-08. The projected dates were last set on 2026-12-07. The last GitHub contribution was on 2026-11-22. In the last 90 days, GitHub had 22 commits, 21 PRs by 2 people in riscv/riscv-p-spec."
  },
  "RVS-1145": {
   "generated": "2026-12-07",
@@ -199,10 +199,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Post-Quantum Cryptography (PQC) TG. Its activity level is Low. Its Confluence space was last updated on 2026-07-02. Its mailing list last had a message on 2026-11-30. Its repository was last updated on 2026-10-13. Low means at least 1 of its Confluence space, mailing list, or repository was updated within 60 days."
   },
-  "hash": "76b8334dc2d0a672",
+  "hash": "5e75fee9357a5619",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2026-12-04. Development started on 2026-03-05. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-10-23, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-10-23. ARC review: Not Started. The last GitHub contribution was on 2026-12-07. In the last 90 days, GitHub had 16 commits and 6 PRs by 2 people in riscv/riscv-pqc."
+  "summary": "The specification is in Freeze. This phase started on 2026-12-04. Development started on 2026-03-05. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-10-23 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-10. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-07. In the last 90 days, GitHub had 16 commits, 6 PRs by 2 people in riscv/riscv-pqc."
  },
  "RVS-2362": {
   "generated": "2026-12-07",
