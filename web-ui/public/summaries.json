@@ -60,7 +60,7 @@
   "summary": "The specification was cancelled."
  },
  "RVS-1345": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "group": {
    "generated": "2026-12-08",
    "hash": "ad5b1bc38cf752f1",
@@ -68,10 +68,10 @@
    "source": "ai",
    "summary": "The specification is developed by the SmMTT (Supervisor Domain Isolation) TG. Its activity level is Active. Its Confluence space was last updated on 2026-12-07. Its mailing list last had a message on 2026-12-07. Its repository was last updated on 2026-11-17. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "71a8b71c73b099b3",
+  "hash": "ea211c1f5f7cdbc2",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-07. In the last 90 days, GitHub had 25 commits, 11 PRs by 5 people in riscv/riscv-smmtt."
+  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-08. In the last 90 days, GitHub had 25 commits, 13 PRs by 5 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
   "generated": "2026-12-07",
@@ -91,10 +91,10 @@
   "generated": "2026-11-29",
   "group": {
    "generated": "2026-12-08",
-   "hash": "8eb7871c6d469e89",
+   "hash": "f35138770f88ade8",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Attached Matrix Extension (AME) TG. Its activity level is Active. Its Confluence space was last updated on 2026-11-30. Its mailing list last had a message on 2026-12-07. Its repository was last updated on 2026-08-16. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
+   "summary": "The specification is developed by the Attached Matrix Extension (AME) TG. Its activity level is Active. Its Confluence space was last updated on 2026-12-08. Its mailing list last had a message on 2026-12-07. Its repository was last updated on 2026-08-16. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
   "hash": "6489ae4bcebeaf12",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -179,11 +179,11 @@
  "RVS-2141": {
   "generated": "2026-12-08",
   "group": {
-   "generated": "2026-12-03",
-   "hash": "0a30a70c06f23dcf",
+   "generated": "2026-12-08",
+   "hash": "7acf9faa9875652c",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the CHERI TG. Its activity level is Very Active. Its Confluence space was last updated on 2026-11-24. Its mailing list last had a message on 2026-11-23. Its repository was last updated on 2026-12-02. Very Active means its Confluence space, mailing list and repository were all updated within 15 days."
+   "summary": "The specification is developed by the CHERI TG. Its activity level is Very Active. Its Confluence space was last updated on 2026-12-08. Its mailing list last had a message on 2026-11-23. Its repository was last updated on 2026-12-02. Very Active means its Confluence space, mailing list and repository were all updated within 15 days."
   },
   "hash": "2759ebe355d94ce2",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -304,11 +304,11 @@
  "RVS-3312": {
   "generated": "2026-11-20",
   "group": {
-   "generated": "2026-12-07",
-   "hash": "5f38f782dc893640",
+   "generated": "2026-12-08",
+   "hash": "ec202dac6fd2d6b9",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Its Confluence space was last updated on 2026-12-03. Its mailing list last had a message on 2026-12-06. No repository update is recorded. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
+   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Its Confluence space was last updated on 2026-12-03. Its mailing list last had a message on 2026-12-08. No repository update is recorded. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
   "hash": "82ce16de92470b72",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -319,10 +319,10 @@
   "generated": "2026-12-08",
   "group": {
    "generated": "2026-12-08",
-   "hash": "983e0a90903c7d4d",
+   "hash": "d985d1187395e749",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Timing Fences TG. Its activity level is Stalled. Its Confluence space was last updated on 2026-07-17. Its mailing list last had a message on 2026-03-30. Its repository was last updated on 2026-10-06. Stalled means none of its Confluence space, mailing list and repository was updated within 60 days."
+   "summary": "The specification is developed by the Timing Fences TG. Its activity level is Active. Its Confluence space was last updated on 2026-07-17. Its mailing list last had a message on 2026-03-30. Its repository was last updated on 2026-12-08. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
   "hash": "bca5243bdd800f9d",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -358,11 +358,11 @@
  "RVS-3923": {
   "generated": "2026-12-08",
   "group": {
-   "generated": "2026-12-04",
-   "hash": "807576bf25895eff",
+   "generated": "2026-12-08",
+   "hash": "f9d183acbb803222",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Vector Matrix Extension (VME) TG. Its activity level is Low. Its Confluence space was last updated on 2026-07-01. Its mailing list last had a message on 2026-12-04. No repository update is recorded. Low means at least 1 of its Confluence space, mailing list and repository was updated within 60 days."
+   "summary": "The specification is developed by the Vector Matrix Extension (VME) TG. Its activity level is Active. Its Confluence space was last updated on 2026-07-01. Its mailing list last had a message on 2026-12-04. Its repository was last updated on 2026-12-08. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
   "hash": "5ec66cf475b87295",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -662,11 +662,11 @@
  "RVS-793": {
   "generated": "2026-12-08",
   "group": {
-   "generated": "2026-11-30",
-   "hash": "192d6accd892463b",
+   "generated": "2026-12-08",
+   "hash": "3e38f4b79c2e27e9",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the I/O Physical Memory Protection Unit (IOPMP) TG. Its activity level is Active. Its Confluence space was last updated on 2025-05-14. Its mailing list last had a message on 2026-11-29. Its repository was last updated on 2026-11-27. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
+   "summary": "The specification is developed by the I/O Physical Memory Protection Unit (IOPMP) TG. Its activity level is Active. Its Confluence space was last updated on 2025-05-14. Its mailing list last had a message on 2026-11-29. Its repository was last updated on 2026-12-08. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
   "hash": "9cef30f4c26a743d",
   "model": "qwen.qwen3-next-80b-a3b",
