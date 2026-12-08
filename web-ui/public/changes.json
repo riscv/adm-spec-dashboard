@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
-  "from": "2026-11-30",
-  "to": "2026-12-07",
+  "generated": "2026-12-08",
+  "from": "2026-12-01",
+  "to": "2026-12-08",
   "changes": [
     {
       "spec": "RVS-793",
@@ -43,7 +43,7 @@
       "summary": "Fast Interrupts (CLIC)",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-1135",
@@ -61,21 +61,21 @@
     },
     {
       "spec": "RVS-1345",
-      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "summary": "Supervisor Domains Access Protection (Smsd, Smmpt)",
       "field": "projected_q",
       "from": "27Q1",
       "to": "27Q2"
     },
     {
       "spec": "RVS-1345",
-      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "summary": "Supervisor Domains Access Protection (Smsd, Smmpt)",
       "field": "progress",
       "from": "On Track",
       "to": "Watch"
     },
     {
       "spec": "RVS-1345",
-      "summary": "Supervisor Domains Access Protection (Smmtt)",
+      "summary": "Supervisor Domains Access Protection (Smsd, Smmpt)",
       "field": "next_approval_date",
       "from": "2026-11-28",
       "to": "2027-02-14"
@@ -120,7 +120,7 @@
       "summary": "External Debug Security (Sdsec)",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-1906",
@@ -183,7 +183,7 @@
       "summary": "Integrated Matrix Extension (IME)",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-2141",
@@ -204,7 +204,7 @@
       "summary": "CHERI",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-2360",
@@ -414,7 +414,7 @@
       "summary": "Shadow Stacks for M-mode, M+U & SPMP",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-4463",
@@ -442,7 +442,7 @@
       "summary": "RV Worlds H-extension",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2027-02-15"
     },
     {
       "spec": "RVS-4708",
@@ -450,6 +450,13 @@
       "field": "status",
       "from": "Specification Inception",
       "to": "Specification in Planning"
+    },
+    {
+      "spec": "RVS-4890",
+      "summary": "RISC-V Indexed Integer Load (Zilx)",
+      "field": "next_approval_date",
+      "from": "2027-01-11",
+      "to": "2027-01-04"
     },
     {
       "spec": "RVS-5117",
