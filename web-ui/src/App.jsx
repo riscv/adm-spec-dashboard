@@ -1087,6 +1087,16 @@ const ACTIVITY_LEVEL_HINTS = {
   Stalled: "No activity from any source in the last 90 days",
 };
 
+// The number of listed specs in a phase, shown small after the group label.
+function PhaseCount({ rows, phase }) {
+  const count = rows.filter((row) => row.currentPhase === phase).length;
+  return (
+    <span className="phase-count" title={`${count} listed specification${count === 1 ? "" : "s"} in this phase`}>
+      ({count})
+    </span>
+  );
+}
+
 function activityClass(level) {
   const known = { "very active": "ga-very-active", active: "ga-active", low: "ga-low", stalled: "ga-stalled" };
   return known[String(level || "").toLowerCase()] || "ga-other";
@@ -2237,18 +2247,20 @@ function App() {
               <th className="narrow-column phase-header ph-planning" rowSpan={2}>Planning</th>
               <th className="narrow-column phase-header ph-development" rowSpan={2}>Dev</th>
               <th className="narrow-column phase-header ph-stabilization" rowSpan={2}>Stabilization</th>
-              <th className="narrow-column freeze-group-header ph-freeze" colSpan={2}>Freeze</th>
+              <th className="narrow-column freeze-group-header ph-freeze" colSpan={2}>
+                Freeze <PhaseCount rows={displayRows} phase="Freeze" />
+              </th>
               <th
                 className="narrow-column ratready-group-header ratification-divider ph-ratification-ready"
                 colSpan={3}
               >
-                Ratification-Ready
+                Ratification-Ready <PhaseCount rows={displayRows} phase="Ratification-Ready" />
               </th>
               <th
-                className="narrow-column publication-group-header publication-header ph-publication"
+                className="narrow-column publication-group-header publication-header ph-publication publication-divider"
                 colSpan={2}
               >
-                Publication
+                Publication <PhaseCount rows={displayRows} phase="Specification in Publication" />
               </th>
               <th className="narrow-column status-group-header progress-divider" colSpan={2}>
                 Ratification Progress{" "}
@@ -2264,7 +2276,7 @@ function App() {
               </th>
               <th className="narrow-column ratready-subheader">TSC Approval</th>
               <th className="narrow-column ratready-subheader">Tasks</th>
-              <th className="narrow-column publication-subheader">BoD Approval</th>
+              <th className="narrow-column publication-subheader publication-divider">BoD Approval</th>
               <th className="narrow-column publication-subheader">Tasks</th>
               <th className="quarter-timeline-column status-subheader progress-divider">
                 <div className="quarter-timeline qt-legend">
@@ -2393,7 +2405,7 @@ function App() {
                       }
 
                       const bodCell = (
-                        <td className="text-center phase-cell ph-publication" key={`${row.summary}-bod-approval`}>
+                        <td className="text-center phase-cell ph-publication publication-divider" key={`${row.summary}-bod-approval`}>
                           <span
                             className={bodClass}
                             title={bodTitle}
