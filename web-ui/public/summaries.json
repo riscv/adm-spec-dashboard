@@ -68,10 +68,10 @@
    "source": "ai",
    "summary": "The specification is developed by the SmMTT (Supervisor Domain Isolation) TG. Its activity level is Active. Its Confluence space was last updated on 2026-12-07. Its mailing list last had a message on 2026-12-07. Its repository was last updated on 2026-11-17. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "ea211c1f5f7cdbc2",
+  "hash": "fed17aaf3f259466",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-08. In the last 90 days, GitHub had 25 commits, 13 PRs by 5 people in riscv/riscv-smmtt."
+  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-08. In the last 90 days, GitHub had 25 commits, 14 PRs by 5 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
   "generated": "2026-12-07",
@@ -185,10 +185,10 @@
    "source": "ai",
    "summary": "The specification is developed by the CHERI TG. Its activity level is Very Active. Its Confluence space was last updated on 2026-12-08. Its mailing list last had a message on 2026-11-23. Its repository was last updated on 2026-12-02. Very Active means its Confluence space, mailing list and repository were all updated within 15 days."
   },
-  "hash": "2759ebe355d94ce2",
+  "hash": "83c64ed18f45f03c",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-03-04. Development started on 2024-12-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-08. In the last 90 days, GitHub had 91 commits and 122 PRs by 4 people in riscv/riscv-cheri."
+  "summary": "The specification is in Freeze. This phase started on 2025-03-04. Development started on 2024-12-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-08. In the last 90 days, GitHub had 91 commits, 123 PRs by 4 people in riscv/riscv-cheri."
  },
  "RVS-2360": {
   "generated": "2026-12-08",
@@ -568,7 +568,7 @@
   "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-10-23. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-01. In the last 90 days, GitHub had 1 commit by 1 person in riscv-non-isa/riscv-cbqri."
  },
  "RVS-5086": {
-  "generated": "2026-12-03",
+  "generated": "2026-12-08",
   "group": {
    "generated": "2026-12-04",
    "hash": "745cd09a58557df9",
@@ -576,10 +576,10 @@
    "source": "ai",
    "summary": "The specification is developed by the psABI TG. Its activity level is Active. Its Confluence space was last updated on 2026-10-31. Its mailing list last had a message on 2026-12-03. Its repository was last updated on 2026-12-03. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "5dae666ae23592aa",
+  "hash": "7f4d537a2806e702",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-03. In the last 90 days, GitHub had 42 commits, 50 PRs by 17 people in riscv-non-isa/riscv-elf-psabi-doc."
+  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-03. In the last 90 days, GitHub had 42 commits and 51 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc."
  },
  "RVS-5117": {
   "generated": "2026-12-08",
