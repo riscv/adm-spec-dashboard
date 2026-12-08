@@ -1071,6 +1071,22 @@ const ACTIVITY_TITLE =
   "How active the specification was over the last 90 days, from Jira, GitHub, the mailing lists, " +
   "Confluence and the test repos. RVI staff and bots are left out. Click a dot for the breakdown.";
 
+// How the level is computed, shown on hover in the Quick filters menu and on
+// the Activity column header. Keep in step with the dialog's summary-meta text.
+const ACTIVITY_HOW =
+  "Measured over the last 90 days; RVI staff and bots are left out. " +
+  "Each source scores 0, 1 or 2: Jira, GitHub, Discussion (mailing lists), Confluence and Tests " +
+  "(test repos, expected from Freeze on). GitHub and Discussion count double, and a source the spec " +
+  "does not have is left out. The level is the share of the possible points: " +
+  "Very Active 80% or more, Active 50% or more, Low above 0, Stalled 0.";
+
+const ACTIVITY_LEVEL_HINTS = {
+  "Very Active": "80% or more of the possible points",
+  Active: "50% to 79% of the possible points",
+  Low: "Some activity, below 50% of the possible points",
+  Stalled: "No activity from any source in the last 90 days",
+};
+
 function activityClass(level) {
   const known = { "very active": "ga-very-active", active: "ga-active", low: "ga-low", stalled: "ga-stalled" };
   return known[String(level || "").toLowerCase()] || "ga-other";
@@ -1474,7 +1490,8 @@ const QUICK_FILTERS = [
     id: `activity-${level.toLowerCase().replace(" ", "-")}`,
     group: "Activity",
     label: level,
-    title: `Activity level over the last 90 days: ${level}`,
+    title: `${level}: ${ACTIVITY_LEVEL_HINTS[level]}.\n\n${ACTIVITY_HOW}`,
+    dot: activityClass(level),
     test: (row, { activity }) => String(activity.specs[specKeyOf(row)]?.level || "").toLowerCase() === level.toLowerCase(),
   })),
 ];
@@ -2151,7 +2168,17 @@ function App() {
                 {() =>
                   QUICK_FILTER_GROUPS.map((group) => (
                     <div key={group} className="menu-group">
-                      <div className="menu-heading">{group}</div>
+                      <div
+                        className="menu-heading"
+                        title={group === "Activity" ? ACTIVITY_HOW : undefined}
+                      >
+                        {group}
+                        {group === "Activity" && (
+                          <span className="menu-heading-info" aria-label={ACTIVITY_HOW}>
+                            {"\u24d8"}
+                          </span>
+                        )}
+                      </div>
                       {QUICK_FILTERS.filter((filter) => filter.group === group).map((filter) => (
                         <label key={filter.id} className="menu-item menu-check" title={filter.title}>
                           <input
@@ -2159,6 +2186,9 @@ function App() {
                             checked={quickFilters.includes(filter.id)}
                             onChange={() => toggleQuickFilter(filter.id)}
                           />
+                          {filter.dot && (
+                            <span className={`activity-dot activity-dot-legend ${filter.dot}`} aria-hidden="true" />
+                          )}
                           {filter.label}
                         </label>
                       ))}
@@ -2245,7 +2275,7 @@ function App() {
                   ))}
                 </div>
               </th>
-              <th className="activity-column status-subheader" title={ACTIVITY_TITLE}>
+              <th className="activity-column status-subheader" title={`${ACTIVITY_TITLE}\n\n${ACTIVITY_HOW}`}>
                 Activity
               </th>
             </tr>

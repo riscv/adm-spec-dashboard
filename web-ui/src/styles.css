@@ -1209,6 +1209,9 @@ a:hover {
 .activity-dot.ga-active { border-color: var(--act-blue); background: var(--act-blue); }
 .activity-dot.ga-low { border-color: var(--act-yellow); background: var(--act-yellow); }
 .activity-dot.ga-stalled { border-color: var(--act-red); background: var(--act-red); }
+/* The same dot as a legend in the Quick filters menu: not clickable. */
+.activity-dot.activity-dot-legend { width: 10px; height: 10px; cursor: default; pointer-events: none; }
+.activity-dot.activity-dot-legend:hover { box-shadow: none; }
 .activity-chip {
   display: inline-block;
   padding: 2px 9px;
@@ -2192,6 +2195,9 @@ button.activity-chip:hover { background: var(--surface-muted); }
   text-transform: uppercase;
   color: var(--muted);
 }
+
+.menu-heading[title] { cursor: help; }
+.menu-heading-info { margin-left: 4px; font-weight: 400; text-transform: none; }
 
 .menu-check input {
   margin: 0;
