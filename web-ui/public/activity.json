@@ -331,9 +331,9 @@
     "Zabhlrsc"
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 6 pages edited by members",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 8 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 11 messages from 4 people",
-    "github": "91 commits, 121 PRs by 4 people in riscv/riscv-cheri",
+    "github": "91 commits, 122 PRs by 4 people in riscv/riscv-cheri",
     "jira": "1 approval step closed (List Code & Contributions)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -586,7 +586,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 3 edits by 1 member; group space: 17 pages edited by members",
-    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 21 messages from 6 people",
+    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 24 messages from 6 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "3 approval steps closed (Notify TSC and CSC; Governing Committee Plan Review (required); Develop Specification Plan); phase changed 1 time"
    }
@@ -610,7 +610,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Timing Fences\"; the group's list had 0 messages from 0 people",
-    "github": "3 commits by 1 person in riscv-admin/timing-fences",
+    "github": "4 commits by 1 person in riscv-admin/timing-fences",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -660,7 +660,7 @@
     "discussion": "2 messages from 2 people naming Zvabd (tech-unprivileged 2)",
     "github": "6 commits by 1 person in riscv/riscv-isa-manual PR #3279",
     "jira": "3 approval steps closed (Ensure Compliance with RISC-V Specification Policies; Develop Architectural Compatibility Tests; Develop Support for GCC); 4 comments from members",
-    "tests": "8 PRs by 6 people (riscv-arch-test 4, riscv-unified-db 3, sail-riscv 1)"
+    "tests": "9 PRs by 7 people (riscv-arch-test 5, riscv-unified-db 3, sail-riscv 1)"
    }
   },
   "RVS-3923": {
@@ -1041,8 +1041,8 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
     "discussion": "8 messages from 4 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 6)",
-    "github": "10 commits by 1 person in riscv/riscv-zilx",
-    "jira": "8 approval steps closed (ARC Review (required); Develop Proof of Concept; Add Support into the Sail Golden Model; ...); phase changed 2 times; 8 comments from members",
+    "github": "12 commits by 1 person in riscv/riscv-zilx",
+    "jira": "8 approval steps closed (ARC Review (required); Develop Proof of Concept; Add Support into the Sail Golden Model; ...); phase changed 2 times; 10 comments from members",
     "tests": "2 PRs by 2 people (riscv-arch-test 2)"
    }
   },
