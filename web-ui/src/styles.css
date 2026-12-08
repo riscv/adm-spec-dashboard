@@ -834,6 +834,19 @@ a:hover {
   border-left: 2px solid var(--berkeley-blue);
 }
 
+/* Ratification-Ready -> Publication: a soft grey rule. */
+.spec-table .publication-divider {
+  border-left: 1px solid var(--border-strong);
+}
+
+/* "(3)" after a phase group label: how many listed specs are in it. */
+.spec-table .phase-count {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 2px;
+}
+
 .spec-table .progress-divider {
   border-left: 2px solid var(--border-strong);
 }
