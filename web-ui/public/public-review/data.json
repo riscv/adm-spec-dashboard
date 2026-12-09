@@ -1,0 +1,1705 @@
+{
+ "updated": "2026-12-09T23:12:19Z",
+ "reviews": [
+  {
+   "key": "RVS-462",
+   "spec": "RVS-438",
+   "summary": "Advanced Interrupt Architecture (AIA)",
+   "spec_status": "Specification Ratified",
+   "status": "Done",
+   "done": true,
+   "opened": "2023-05-29",
+   "due": "2023-06-28",
+   "closed": "2023-05-29",
+   "github": "https://github.com/riscv/riscv-aia",
+   "repo": "riscv/riscv-aia",
+   "issues": "https://github.com/riscv/riscv-aia/issues",
+   "releases": "https://github.com/riscv/riscv-aia/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-aia/releases/download/1.0-RC4/riscv-interrupts-1.0-RC4.pdf",
+    "name": "riscv-interrupts-1.0-RC4.pdf",
+    "tag": "1.0-RC4",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Advanced%20Interrupt%20Architecture%20%28AIA%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Advanced%20Interrupt%20Architecture%20%28AIA%29%22"
+   }
+  },
+  {
+   "key": "RVS-503",
+   "spec": "RVS-479",
+   "summary": "IOMMU",
+   "spec_status": "Specification Ratified",
+   "status": "Done",
+   "done": true,
+   "opened": "2023-05-30",
+   "due": "2023-06-29",
+   "closed": "2023-05-30",
+   "github": "https://github.com/riscv-non-isa/riscv-iommu",
+   "repo": "riscv-non-isa/riscv-iommu",
+   "issues": "https://github.com/riscv-non-isa/riscv-iommu/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-iommu/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.0/riscv-iommu.pdf",
+    "name": "riscv-iommu.pdf",
+    "tag": "v1.0.0",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20IOMMU",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22IOMMU%22"
+   }
+  },
+  {
+   "key": "RVS-585",
+   "spec": "RVS-560",
+   "summary": "Efficient Trace (e-Trace)",
+   "spec_status": "Specification Ratified",
+   "status": "Done",
+   "done": true,
+   "opened": "2023-05-31",
+   "due": "2022-03-11",
+   "closed": "2022-03-11",
+   "github": "https://github.com/riscv-non-isa/riscv-trace-spec",
+   "repo": "riscv-non-isa/riscv-trace-spec",
+   "issues": "https://github.com/riscv-non-isa/riscv-trace-spec/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-trace-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.0rc2/riscv-trace-spec.pdf",
+    "name": "riscv-trace-spec.pdf",
+    "tag": "v2.0rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Efficient%20Trace%20%28e-Trace%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Efficient%20Trace%20%28e-Trace%29%22"
+   }
+  },
+  {
+   "key": "RVS-761",
+   "spec": "RVS-715",
+   "summary": "Zv* - Vector Crypto",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-06-16",
+   "due": "2023-07-24",
+   "closed": "2023-07-23",
+   "github": "https://github.com/riscv/riscv-crypto",
+   "repo": "riscv/riscv-crypto",
+   "issues": "https://github.com/riscv/riscv-crypto/issues",
+   "releases": "https://github.com/riscv/riscv-crypto/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-crypto/releases/download/v20230620/riscv-crypto-spec-vector.pdf",
+    "name": "riscv-crypto-spec-vector.pdf",
+    "tag": "v20230620",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Zv%2A%20-%20Vector%20Crypto",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Zv%2A%20-%20Vector%20Crypto%22"
+   }
+  },
+  {
+   "key": "RVS-855",
+   "spec": "RVS-829",
+   "summary": "Zfa - Additional Scalar FP",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-06-23",
+   "due": "2023-07-26",
+   "closed": "2023-06-26",
+   "github": "https://github.com/riscv/riscv-isa-manual",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-1239329-2023-05-23",
+    "name": "3 PDFs",
+    "tag": "riscv-isa-release-1239329-2023-05-23",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Zfa%20-%20Additional%20Scalar%20FP",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Zfa%20-%20Additional%20Scalar%20FP%22"
+   }
+  },
+  {
+   "key": "RVS-897",
+   "spec": "RVS-871",
+   "summary": "Vector IEEE FP16",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-06-26",
+   "due": "2023-07-26",
+   "closed": "2023-06-29",
+   "github": "https://github.com/riscv/riscv-v-spec",
+   "repo": "riscv/riscv-v-spec",
+   "issues": "https://github.com/riscv/riscv-v-spec/issues",
+   "releases": "https://github.com/riscv/riscv-v-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-v-spec/releases/download/zvfh/zvfh-public-review-complete.pdf",
+    "name": "zvfh-public-review-complete.pdf",
+    "tag": "zvfh",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Vector%20IEEE%20FP16",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Vector%20IEEE%20FP16%22"
+   }
+  },
+  {
+   "key": "RVS-957",
+   "spec": "RVS-931",
+   "summary": "Conditional Ops",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-06-29",
+   "due": "2023-07-29",
+   "closed": "2023-05-21",
+   "github": "https://github.com/riscv/riscv-zicond",
+   "repo": "riscv/riscv-zicond",
+   "issues": "https://github.com/riscv/riscv-zicond/issues",
+   "releases": "https://github.com/riscv/riscv-zicond/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-zicond/releases/download/v1.0-rc2/riscv-zicond-v1.0-rc2.pdf",
+    "name": "riscv-zicond-v1.0-rc2.pdf",
+    "tag": "v1.0-rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Conditional%20Ops",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Conditional%20Ops%22"
+   }
+  },
+  {
+   "key": "RVS-1268",
+   "spec": "RVS-803",
+   "summary": "Counter Mode Filtering (Smcntrpmf)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-08-02",
+   "due": "2023-08-31",
+   "closed": "2023-09-08",
+   "github": "https://github.com/riscv/riscv-smcntrpmf",
+   "repo": "riscv/riscv-smcntrpmf",
+   "issues": "https://github.com/riscv/riscv-smcntrpmf/issues",
+   "releases": "https://github.com/riscv/riscv-smcntrpmf/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-smcntrpmf/releases/download/v1.0_rc4-frozen/riscv-smcntrpmf-v1.0_rc4.pdf",
+    "name": "riscv-smcntrpmf-v1.0_rc4.pdf",
+    "tag": "v1.0_rc4-frozen",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Counter%20Mode%20Filtering%20%28Smcntrpmf%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Counter%20Mode%20Filtering%20%28Smcntrpmf%29%22"
+   }
+  },
+  {
+   "key": "RVS-1475",
+   "spec": "RVS-1019",
+   "summary": "Svadu - Hardware Updating of PTE A/D Bits",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-08-29",
+   "due": "2023-09-28",
+   "closed": "2023-10-02",
+   "github": "https://github.com/riscv/riscv-svadu",
+   "repo": "riscv/riscv-svadu",
+   "issues": "https://github.com/riscv/riscv-svadu/issues",
+   "releases": "https://github.com/riscv/riscv-svadu/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-svadu/releases/download/v1.0-rc1/riscv-svadu.pdf",
+    "name": "riscv-svadu.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Svadu%20-%20Hardware%20Updating%20of%20PTE%20A/D%20Bits",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Svadu%20-%20Hardware%20Updating%20of%20PTE%20A/D%20Bits%22"
+   }
+  },
+  {
+   "key": "RVS-1540",
+   "spec": "RVS-680",
+   "summary": "Zacas - Atomic Compare-and-Swap (CAS)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-09-08",
+   "due": "2023-10-08",
+   "closed": "2023-10-09",
+   "github": "https://github.com/riscv/riscv-zacas",
+   "repo": "riscv/riscv-zacas",
+   "issues": "https://github.com/riscv/riscv-zacas/issues",
+   "releases": "https://github.com/riscv/riscv-zacas/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-zacas/releases/download/v1.0-rc4/riscv-zacas.pdf",
+    "name": "riscv-zacas.pdf",
+    "tag": "v1.0-rc4",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Zacas%20-%20Atomic%20Compare-and-Swap%20%28CAS%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Zacas%20-%20Atomic%20Compare-and-Swap%20%28CAS%29%22"
+   }
+  },
+  {
+   "key": "RVS-1659",
+   "spec": "RVS-1631",
+   "summary": "Zihintntl - Non-Temporal Locality Hints",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-10-02",
+   "due": "2023-11-01",
+   "closed": "2023-10-02",
+   "github": "https://github.com/riscv/riscv-isa-manual/blob/main/src/zihintntl.adoc",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-056b6ff-2023-10-02",
+    "name": "3 PDFs",
+    "tag": "riscv-isa-release-056b6ff-2023-10-02",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Zihintntl%20-%20Non-Temporal%20Locality%20Hints",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Zihintntl%20-%20Non-Temporal%20Locality%20Hints%22"
+   }
+  },
+  {
+   "key": "RVS-1715",
+   "spec": "RVS-1161",
+   "summary": "Supervisor Binary Interface 2.0",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-10-06",
+   "due": "2023-11-08",
+   "closed": "2023-11-08",
+   "github": "https://github.com/riscv-non-isa/riscv-sbi-doc",
+   "repo": "riscv-non-isa/riscv-sbi-doc",
+   "issues": "https://github.com/riscv-non-isa/riscv-sbi-doc/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-sbi-doc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-sbi-doc/releases/download/commit-fe4562532a9cc57e5743b6466946c5e5c98c73ca/riscv-sbi.pdf",
+    "name": "riscv-sbi.pdf",
+    "tag": "commit-fe4562532a9cc57e5743b6466946c5e5c98c73ca",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Supervisor%20Binary%20Interface%202.0",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Supervisor%20Binary%20Interface%202.0%22"
+   }
+  },
+  {
+   "key": "RVS-1732",
+   "spec": "RVS-653",
+   "summary": "ACPI Functional Fixed Hardware (FFH)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-10-06",
+   "due": "2023-11-08",
+   "closed": "2023-11-08",
+   "github": "https://github.com/riscv-non-isa/riscv-acpi-ffh",
+   "repo": "riscv-non-isa/riscv-acpi-ffh",
+   "issues": "https://github.com/riscv-non-isa/riscv-acpi-ffh/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-acpi-ffh/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-acpi-ffh/releases/download/v1.0.0-rc7/riscv-ffh.pdf",
+    "name": "riscv-ffh.pdf",
+    "tag": "v1.0.0-rc7",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20ACPI%20Functional%20Fixed%20Hardware%20%28FFH%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22ACPI%20Functional%20Fixed%20Hardware%20%28FFH%29%22"
+   }
+  },
+  {
+   "key": "RVS-1796",
+   "spec": "RVS-704",
+   "summary": "Brain Float 16 (BFloat16)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-10-25",
+   "due": "2023-12-16",
+   "closed": "2023-12-19",
+   "github": "https://github.com/riscv/riscv-bfloat16",
+   "repo": "riscv/riscv-bfloat16",
+   "issues": "https://github.com/riscv/riscv-bfloat16/issues",
+   "releases": "https://github.com/riscv/riscv-bfloat16/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-bfloat16/releases/download/20231027/riscv-bfloat16.pdf",
+    "name": "riscv-bfloat16.pdf",
+    "tag": "20231027",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Brain%20Float%2016%20%28BFloat16%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Brain%20Float%2016%20%28BFloat16%29%22"
+   }
+  },
+  {
+   "key": "RVS-1861",
+   "spec": "RVS-1250",
+   "summary": "Indirect Control and Status Register (CSR) Access",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-11-14",
+   "due": "2023-12-18",
+   "closed": "2023-12-19",
+   "github": "https://github.com//riscv/riscv-indirect-csr-access",
+   "repo": "riscv/riscv-indirect-csr-access",
+   "issues": "https://github.com/riscv/riscv-indirect-csr-access/issues",
+   "releases": "https://github.com/riscv/riscv-indirect-csr-access/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-indirect-csr-access/releases/download/v1.0.0-rc8frz/riscv-indirect-csr-access-v1.0.0-rc8frz.pdf",
+    "name": "riscv-indirect-csr-access-v1.0.0-rc8frz.pdf",
+    "tag": "v1.0.0-rc8frz",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Indirect%20Control%20and%20Status%20Register%20%28CSR%29%20Access",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Indirect%20Control%20and%20Status%20Register%20%28CSR%29%20Access%22"
+   }
+  },
+  {
+   "key": "RVS-1878",
+   "spec": "RVS-1603",
+   "summary": "May-Be-Operations",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2023-11-14",
+   "due": "2024-03-28",
+   "closed": "2024-02-07",
+   "github": "https://github.com/riscv/riscv-isa-manual/blob/main/src/zimop.adoc",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-056b6ff-2023-10-02",
+    "name": "3 PDFs",
+    "tag": "riscv-isa-release-056b6ff-2023-10-02",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20May-Be-Operations",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22May-Be-Operations%22"
+   }
+  },
+  {
+   "key": "RVS-2157",
+   "spec": "RVS-1005",
+   "summary": "Supervisor Counter Delegation",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-01-12",
+   "due": "2024-03-28",
+   "closed": "2024-02-19",
+   "github": "https://github.com/riscv/riscv-smcdeleg-ssccfg",
+   "repo": "riscv/riscv-smcdeleg-ssccfg",
+   "issues": "https://github.com/riscv/riscv-smcdeleg-ssccfg/issues",
+   "releases": "https://github.com/riscv/riscv-smcdeleg-ssccfg/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-smcdeleg-ssccfg/releases/download/v1.0.0-rc2/riscv-smcdeleg-ssccfg-v1.0.0_rc2.pdf",
+    "name": "riscv-smcdeleg-ssccfg-v1.0.0_rc2.pdf",
+    "tag": "v1.0.0-rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Supervisor%20Counter%20Delegation",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Supervisor%20Counter%20Delegation%22"
+   }
+  },
+  {
+   "key": "RVS-2174",
+   "spec": "RVS-981",
+   "summary": "Debug for Hardware Platforms",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-01-12",
+   "due": "2024-02-18",
+   "closed": "2024-02-19",
+   "github": "https://github.com/riscv/riscv-debug-spec/",
+   "repo": "riscv/riscv-debug-spec",
+   "issues": "https://github.com/riscv/riscv-debug-spec/issues",
+   "releases": "https://github.com/riscv/riscv-debug-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-debug-spec/releases/download/ar20231208/riscv-debug-stable.pdf",
+    "name": "riscv-debug-stable.pdf",
+    "tag": "ar20231208",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Debug%20for%20Hardware%20Platforms",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Debug%20for%20Hardware%20Platforms%22"
+   }
+  },
+  {
+   "key": "RVS-2295",
+   "spec": "RVS-1982",
+   "summary": "Capacity & Bandwidth QoS Register Interface (CBQRI)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-01-29",
+   "due": "2024-04-05",
+   "closed": "2024-04-08",
+   "github": "https://github.com/riscv-non-isa/riscv-cbqri",
+   "repo": "riscv-non-isa/riscv-cbqri",
+   "issues": "https://github.com/riscv-non-isa/riscv-cbqri/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-cbqri/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-cbqri/releases/download/v1.0-rc1/riscv-cbqri.pdf",
+    "name": "riscv-cbqri.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Capacity%20%26%20Bandwidth%20QoS%20Register%20Interface%20%28CBQRI%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Capacity%20%26%20Bandwidth%20QoS%20Register%20Interface%20%28CBQRI%29%22"
+   }
+  },
+  {
+   "key": "RVS-2312",
+   "spec": "RVS-753",
+   "summary": "Quality-of-Service (QoS) Identifiers",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-01-29",
+   "due": "2024-04-05",
+   "closed": "2024-04-08",
+   "github": "https://github.com/riscv/riscv-ssqosid",
+   "repo": "riscv/riscv-ssqosid",
+   "issues": "https://github.com/riscv/riscv-ssqosid/issues",
+   "releases": "https://github.com/riscv/riscv-ssqosid/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-ssqosid/releases/download/v1.0-rc1/riscv-ssqosid.pdf",
+    "name": "riscv-ssqosid.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Quality-of-Service%20%28QoS%29%20Identifiers",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Quality-of-Service%20%28QoS%29%20Identifiers%22"
+   }
+  },
+  {
+   "key": "RVS-2343",
+   "spec": "RVS-1685",
+   "summary": "Byte and Halfword Atomic Memory Operations",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-01-31",
+   "due": "2024-03-06",
+   "closed": "2024-03-07",
+   "github": "https://github.com/riscv/riscv-zabha",
+   "repo": "riscv/riscv-zabha",
+   "issues": "https://github.com/riscv/riscv-zabha/issues",
+   "releases": "https://github.com/riscv/riscv-zabha/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-zabha/releases/download/v1.0-rc3/riscv-zabha.pdf",
+    "name": "riscv-zabha.pdf",
+    "tag": "v1.0-rc3",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Byte%20and%20Halfword%20Atomic%20Memory%20Operations",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Byte%20and%20Halfword%20Atomic%20Memory%20Operations%22"
+   }
+  },
+  {
+   "key": "RVS-2377",
+   "spec": "RVS-2006",
+   "summary": "B Extension Components",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-02-21",
+   "due": "2024-03-22",
+   "closed": "2024-03-25",
+   "github": "https://github.com/riscv/riscv-b",
+   "repo": "riscv/riscv-b",
+   "issues": "https://github.com/riscv/riscv-b/issues",
+   "releases": "https://github.com/riscv/riscv-b/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-b/releases/download/v1.0-rc2/riscv-b.pdf",
+    "name": "riscv-b.pdf",
+    "tag": "v1.0-rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20B%20Extension%20Components",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22B%20Extension%20Components%22"
+   }
+  },
+  {
+   "key": "RVS-2394",
+   "spec": "RVS-1590",
+   "summary": "RAS Error Record Interface (RERI)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-02-26",
+   "due": "2024-03-29",
+   "closed": "2024-03-30",
+   "github": "https://github.com/riscv-non-isa/riscv-ras-eri",
+   "repo": "riscv-non-isa/riscv-ras-eri",
+   "issues": "https://github.com/riscv-non-isa/riscv-ras-eri/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-ras-eri/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-ras-eri/releases/download/v1.0-rc2/riscv-reri.pdf",
+    "name": "riscv-reri.pdf",
+    "tag": "v1.0-rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RAS%20Error%20Record%20Interface%20%28RERI%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RAS%20Error%20Record%20Interface%20%28RERI%29%22"
+   }
+  },
+  {
+   "key": "RVS-2411",
+   "spec": "RVS-1995",
+   "summary": "A Extension Components",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-02-26",
+   "due": "2024-03-27",
+   "closed": "2024-03-28",
+   "github": "https://github.com/riscv/riscv-zaamo-zalrsc",
+   "repo": "riscv/riscv-zaamo-zalrsc",
+   "issues": "https://github.com/riscv/riscv-zaamo-zalrsc/issues",
+   "releases": "https://github.com/riscv/riscv-zaamo-zalrsc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-zaamo-zalrsc/releases/download/v1.0-rc2/riscv-zaamo-zalrsc.pdf",
+    "name": "riscv-zaamo-zalrsc.pdf",
+    "tag": "v1.0-rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20A%20Extension%20Components",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22A%20Extension%20Components%22"
+   }
+  },
+  {
+   "key": "RVS-2428",
+   "spec": "RVS-1083",
+   "summary": "Resumable Non-maskable Interrupts",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-02-26",
+   "due": "2024-04-19",
+   "closed": "2024-04-23",
+   "github": "https://github.com/riscv/riscv-isa-manual/blob/dfe0bbe540021ed3637c3ef0d76f05c780974eb6/src/rnmi.adoc#L135",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-e53b98a-2024-02-29",
+    "name": "2 PDFs",
+    "tag": "riscv-isa-release-e53b98a-2024-02-29",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Resumable%20Non-maskable%20Interrupts",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Resumable%20Non-maskable%20Interrupts%22"
+   }
+  },
+  {
+   "key": "RVS-2452",
+   "spec": "RVS-1111",
+   "summary": "Pointer Masking (J)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-03-04",
+   "due": "2024-04-19",
+   "closed": "2024-04-23",
+   "github": "https://github.com/riscv/riscv-j-extension",
+   "repo": "riscv/riscv-j-extension",
+   "issues": "https://github.com/riscv/riscv-j-extension/issues",
+   "releases": "https://github.com/riscv/riscv-j-extension/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-j-extension/releases/download/pointer-masking-v1.0.0-rc1/pointer-masking-v1.0.0-rc1.pdf",
+    "name": "pointer-masking-v1.0.0-rc1.pdf",
+    "tag": "pointer-masking-v1.0.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Pointer%20Masking%20%28J%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Pointer%20Masking%20%28J%29%22"
+   }
+  },
+  {
+   "key": "RVS-2483",
+   "spec": "RVS-1984",
+   "summary": "Obviating Memory-Management Instructions after Marking PTEs Valid",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-03-08",
+   "due": "2024-05-08",
+   "closed": "2024-04-08",
+   "github": "https://github.com/riscv/riscv-svvptc",
+   "repo": "riscv/riscv-svvptc",
+   "issues": "https://github.com/riscv/riscv-svvptc/issues",
+   "releases": "https://github.com/riscv/riscv-svvptc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-svvptc/releases/download/v1.0-rc1/riscv-svvptc.pdf",
+    "name": "riscv-svvptc.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Obviating%20Memory-Management%20Instructions%20after%20Marking%20PTEs%20Valid",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Obviating%20Memory-Management%20Instructions%20after%20Marking%20PTEs%20Valid%22"
+   }
+  },
+  {
+   "key": "RVS-2538",
+   "spec": "RVS-1059",
+   "summary": "Shadow Stacks and Landing Pads",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-03-21",
+   "due": "2024-04-27",
+   "closed": "2024-04-27",
+   "github": "https://github.com/riscv/riscv-cfi",
+   "repo": "riscv/riscv-cfi",
+   "issues": "https://github.com/riscv/riscv-cfi/issues",
+   "releases": "https://github.com/riscv/riscv-cfi/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-cfi/releases/download/v1.0-rc1/riscv-cfi.pdf",
+    "name": "riscv-cfi.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Shadow%20Stacks%20and%20Landing%20Pads",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Shadow%20Stacks%20and%20Landing%20Pads%22"
+   }
+  },
+  {
+   "key": "RVS-2572",
+   "spec": "RVS-1933",
+   "summary": "E-Trace Encapsulation",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-04-04",
+   "due": "2024-05-10",
+   "closed": "2024-05-10",
+   "github": "https://github.com/riscv-non-isa/e-trace-encap",
+   "repo": "riscv-non-isa/e-trace-encap",
+   "issues": "https://github.com/riscv-non-isa/e-trace-encap/issues",
+   "releases": "https://github.com/riscv-non-isa/e-trace-encap/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-e-trace-encap/releases/download/v1.0.0-rc1/e-trace-encap.pdf",
+    "name": "e-trace-encap.pdf",
+    "tag": "v1.0.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20E-Trace%20Encapsulation",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22E-Trace%20Encapsulation%22"
+   }
+  },
+  {
+   "key": "RVS-2655",
+   "spec": "RVS-2291",
+   "summary": "Double Trap",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-05-01",
+   "due": "2024-05-31",
+   "closed": "2024-05-30",
+   "github": "https://github.com/riscv/riscv-double-trap",
+   "repo": "riscv/riscv-double-trap",
+   "issues": "https://github.com/riscv/riscv-double-trap/issues",
+   "releases": "https://github.com/riscv/riscv-double-trap/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-double-trap/releases/download/v1.0-rc1/riscv-double-trap.pdf",
+    "name": "riscv-double-trap.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Double%20Trap",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Double%20Trap%22"
+   }
+  },
+  {
+   "key": "RVS-2872",
+   "spec": "RVS-973",
+   "summary": "Control Transfer Records (CTR)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-07-16",
+   "due": "2024-08-22",
+   "closed": "2024-08-23",
+   "github": "https://github.com/riscv/riscv-control-transfer-records",
+   "repo": "riscv/riscv-control-transfer-records",
+   "issues": "https://github.com/riscv/riscv-control-transfer-records/issues",
+   "releases": "https://github.com/riscv/riscv-control-transfer-records/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-control-transfer-records/releases/download/v1.0.0_rc2/riscv-ctr-v1.0.0_rc2.pdf",
+    "name": "riscv-ctr-v1.0.0_rc2.pdf",
+    "tag": "v1.0.0_rc2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Control%20Transfer%20Records%20%28CTR%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Control%20Transfer%20Records%20%28CTR%29%22"
+   }
+  },
+  {
+   "key": "RVS-2890",
+   "spec": "RVS-2364",
+   "summary": "Privileged Specification 1.13",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-07-16",
+   "due": "2024-10-04",
+   "closed": "2024-10-02",
+   "github": "https://github.com/riscv/riscv-isa-manual",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-bc6a9b7-2024-07-23",
+    "name": "2 PDFs",
+    "tag": "riscv-isa-release-bc6a9b7-2024-07-23",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Privileged%20Specification%201.13",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Privileged%20Specification%201.13%22"
+   }
+  },
+  {
+   "key": "RVS-2959",
+   "spec": "RVS-1564",
+   "summary": "Nexus-based Trace (N-Trace)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-08-07",
+   "due": "2024-09-15",
+   "closed": "2024-09-17",
+   "github": "https://github.com/riscv-non-isa/tg-nexus-trace",
+   "repo": "riscv-non-isa/tg-nexus-trace",
+   "issues": "https://github.com/riscv-non-isa/tg-nexus-trace/issues",
+   "releases": "https://github.com/riscv-non-isa/tg-nexus-trace/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-nexus-trace/releases/tag/1.0_rc50_Frozen",
+    "name": "3 PDFs",
+    "tag": "1.0_rc50_Frozen",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Nexus-based%20Trace%20%28N-Trace%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Nexus-based%20Trace%20%28N-Trace%29%22"
+   }
+  },
+  {
+   "key": "RVS-3045",
+   "spec": "RVS-2710",
+   "summary": "RVB23",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-09-04",
+   "due": "2024-10-04",
+   "closed": "2024-10-07",
+   "github": "https://github.com/riscv/riscv-profiles",
+   "repo": "riscv/riscv-profiles",
+   "issues": "https://github.com/riscv/riscv-profiles/issues",
+   "releases": "https://github.com/riscv/riscv-profiles/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-profiles/releases/tag/rva23-rvb23-v0.6-public-review",
+    "name": "2 PDFs",
+    "tag": "rva23-rvb23-v0.6-public-review",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RVB23",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RVB23%22"
+   }
+  },
+  {
+   "key": "RVS-3063",
+   "spec": "RVS-2708",
+   "summary": "RVA23",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-09-04",
+   "due": "2024-10-04",
+   "closed": "2024-10-07",
+   "github": "https://github.com/riscv/riscv-profiles",
+   "repo": "riscv/riscv-profiles",
+   "issues": "https://github.com/riscv/riscv-profiles/issues",
+   "releases": "https://github.com/riscv/riscv-profiles/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-profiles/releases/tag/rva23-rvb23-v0.6-public-review",
+    "name": "2 PDFs",
+    "tag": "rva23-rvb23-v0.6-public-review",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RVA23",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RVA23%22"
+   }
+  },
+  {
+   "key": "RVS-3181",
+   "spec": "RVS-3000",
+   "summary": "RVV C Intrinsics",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-10-03",
+   "due": "2024-11-13",
+   "closed": "2024-11-14",
+   "github": "https://github.com/riscv-non-isa/rvv-intrinsic-doc",
+   "repo": "riscv-non-isa/rvv-intrinsic-doc",
+   "issues": "https://github.com/riscv-non-isa/rvv-intrinsic-doc/issues",
+   "releases": "https://github.com/riscv-non-isa/rvv-intrinsic-doc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-rvv-intrinsic-doc/releases/download/draft-20241007-7fc89c433b6244272d11e3c006bb77425fb4088f/v-intrinsic-spec.pdf",
+    "name": "v-intrinsic-spec.pdf",
+    "tag": "draft-20241007-7fc89c433b6244272d11e3c006bb77425fb4088f",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RVV%20C%20Intrinsics",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RVV%20C%20Intrinsics%22"
+   }
+  },
+  {
+   "key": "RVS-3200",
+   "spec": "RVS-2673",
+   "summary": "Semi-hosting",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-10-07",
+   "due": "2024-12-07",
+   "closed": "2024-11-07",
+   "github": "https://github.com/riscv-non-isa/riscv-semihosting",
+   "repo": "riscv-non-isa/riscv-semihosting",
+   "issues": "https://github.com/riscv-non-isa/riscv-semihosting/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-semihosting/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-semihosting/releases/download/1.0-rc1/riscv-semihosting.pdf",
+    "name": "riscv-semihosting.pdf",
+    "tag": "1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Semi-hosting",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Semi-hosting%22"
+   }
+  },
+  {
+   "key": "RVS-3219",
+   "spec": "RVS-1852",
+   "summary": "Server SOC",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-10-15",
+   "due": "2024-12-10",
+   "closed": "2024-12-17",
+   "github": "https://github.com/riscv-non-isa/server-soc/",
+   "repo": "riscv-non-isa/server-soc",
+   "issues": "https://github.com/riscv-non-isa/server-soc/issues",
+   "releases": "https://github.com/riscv-non-isa/server-soc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-server-soc/releases/tag/v1.0-rc1",
+    "name": "2 PDFs",
+    "tag": "v1.0-rc1",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Server%20SOC",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Server%20SOC%22"
+   }
+  },
+  {
+   "key": "RVS-3292",
+   "spec": "RVS-1948",
+   "summary": "Load/Store Pair for RV32",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2024-11-14",
+   "due": "2024-12-14",
+   "closed": "2024-12-14",
+   "github": "https://github.com/riscv/riscv-zilsd",
+   "repo": "riscv/riscv-zilsd",
+   "issues": "https://github.com/riscv/riscv-zilsd/issues",
+   "releases": "https://github.com/riscv/riscv-zilsd/releases",
+   "pdf": {
+    "url": "https://github.com/riscvarchive/riscv-zilsd/releases/download/v1.0-rc1/riscv-zilsd-v1.0-rc1.pdf",
+    "name": "riscv-zilsd-v1.0-rc1.pdf",
+    "tag": "v1.0-rc1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Load/Store%20Pair%20for%20RV32",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Load/Store%20Pair%20for%20RV32%22"
+   }
+  },
+  {
+   "key": "RVS-3445",
+   "spec": "RVS-2924",
+   "summary": "IO Mapping Table (RIMT)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-01-13",
+   "due": "2025-02-12",
+   "closed": "2025-02-17",
+   "github": "https://github.com/riscv-non-isa/riscv-acpi-rimt",
+   "repo": "riscv-non-isa/riscv-acpi-rimt",
+   "issues": "https://github.com/riscv-non-isa/riscv-acpi-rimt/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-acpi-rimt/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-acpi-rimt/releases/download/v1.0.0-rc5/rimt-spec.pdf",
+    "name": "rimt-spec.pdf",
+    "tag": "v1.0.0-rc5",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20IO%20Mapping%20Table%20%28RIMT%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22IO%20Mapping%20Table%20%28RIMT%29%22"
+   }
+  },
+  {
+   "key": "RVS-3678",
+   "spec": "RVS-1193",
+   "summary": "Boot & Runtime Services (BRS)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-03-18",
+   "due": "2025-07-18",
+   "closed": "2025-07-23",
+   "github": "https://github.com/riscv-non-isa/riscv-brs",
+   "repo": "riscv-non-isa/riscv-brs",
+   "issues": "https://github.com/riscv-non-isa/riscv-brs/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-brs/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-brs/releases/download/v0.8/riscv-brs-spec.pdf",
+    "name": "riscv-brs-spec.pdf",
+    "tag": "v0.8",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Boot%20%26%20Runtime%20Services%20%28BRS%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Boot%20%26%20Runtime%20Services%20%28BRS%29%22"
+   }
+  },
+  {
+   "key": "RVS-3708",
+   "spec": "RVS-2684",
+   "summary": "Non-leaf PTE Invalidation",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-03-24",
+   "due": "2025-04-23",
+   "closed": "2025-04-25",
+   "github": "https://github.com/riscv-non-isa/riscv-iommu/pull/464/commits",
+   "repo": "riscv-non-isa/riscv-iommu",
+   "issues": "https://github.com/riscv-non-isa/riscv-iommu/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-iommu/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.1/riscv-iommu.pdf",
+    "name": "riscv-iommu.pdf",
+    "tag": "v1.0.1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Non-leaf%20PTE%20Invalidation",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Non-leaf%20PTE%20Invalidation%22"
+   }
+  },
+  {
+   "key": "RVS-3728",
+   "spec": "RVS-2688",
+   "summary": "Address Range Invalidation",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-03-25",
+   "due": "2025-04-24",
+   "closed": "2025-04-21",
+   "github": "https://github.com/riscv-non-isa/riscv-iommu/pull/464/commits",
+   "repo": "riscv-non-isa/riscv-iommu",
+   "issues": "https://github.com/riscv-non-isa/riscv-iommu/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-iommu/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.1/riscv-iommu.pdf",
+    "name": "riscv-iommu.pdf",
+    "tag": "v1.0.1",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Address%20Range%20Invalidation",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Address%20Range%20Invalidation%22"
+   }
+  },
+  {
+   "key": "RVS-3802",
+   "spec": "RVS-1944",
+   "summary": "Platform Management Interface - RPMI (1.0)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-04-30",
+   "due": "2025-06-01",
+   "closed": "2025-06-03",
+   "github": "https://github.com/riscv-non-isa/riscv-rpmi",
+   "repo": "riscv-non-isa/riscv-rpmi",
+   "issues": "https://github.com/riscv-non-isa/riscv-rpmi/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-rpmi/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-rpmi/releases/download/v0.9/riscv-rpmi.pdf",
+    "name": "riscv-rpmi.pdf",
+    "tag": "v0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Platform%20Management%20Interface%20-%20RPMI%20%281.0%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Platform%20Management%20Interface%20-%20RPMI%20%281.0%29%22"
+   }
+  },
+  {
+   "key": "RVS-3832",
+   "spec": "RVS-2922",
+   "summary": "Supervisor Binary Interface 3.0",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-05-08",
+   "due": "2025-06-09",
+   "closed": "2025-06-09",
+   "github": "https://github.com/riscv-non-isa/riscv-sbi-doc",
+   "repo": "riscv-non-isa/riscv-sbi-doc",
+   "issues": "https://github.com/riscv-non-isa/riscv-sbi-doc/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-sbi-doc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-sbi-doc/releases/download/v3.0-rc7/riscv-sbi.pdf",
+    "name": "riscv-sbi.pdf",
+    "tag": "v3.0-rc7",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Supervisor%20Binary%20Interface%203.0",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Supervisor%20Binary%20Interface%203.0%22"
+   }
+  },
+  {
+   "key": "RVS-3961",
+   "spec": "RVS-3647",
+   "summary": "PTE Reserved-for-Software Bits 60-59",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-06-17",
+   "due": "2025-07-17",
+   "closed": "2025-07-22",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/1907",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-7beccc2-2025-06-20",
+    "name": "2 PDFs",
+    "tag": "riscv-isa-release-7beccc2-2025-06-20",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20PTE%20Reserved-for-Software%20Bits%2060-59",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22PTE%20Reserved-for-Software%20Bits%2060-59%22"
+   }
+  },
+  {
+   "key": "RVS-4029",
+   "spec": "RVS-1770",
+   "summary": "Load-Acquire/Store-Release (Zalasr)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2025-07-10",
+   "due": "2025-08-14",
+   "closed": "2025-09-08",
+   "github": "https://github.com/riscv/riscv-zalasr",
+   "repo": "riscv/riscv-zalasr",
+   "issues": "https://github.com/riscv/riscv-zalasr/issues",
+   "releases": "https://github.com/riscv/riscv-zalasr/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-zalasr/releases/download/v0.9/riscv-zalasr-0p9.pdf",
+    "name": "riscv-zalasr-0p9.pdf",
+    "tag": "v0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Load-Acquire/Store-Release%20%28Zalasr%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Load-Acquire/Store-Release%20%28Zalasr%29%22"
+   }
+  },
+  {
+   "key": "RVS-4492",
+   "spec": "RVS-1781",
+   "summary": "Server Platform",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-02-18",
+   "due": "2026-03-07",
+   "closed": "2026-03-11",
+   "github": "https://github.com/riscv-non-isa/riscv-server-platform",
+   "repo": "riscv-non-isa/riscv-server-platform",
+   "issues": "https://github.com/riscv-non-isa/riscv-server-platform/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-server-platform/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-server-platform/releases/download/v0.9/riscv-server-platform.pdf",
+    "name": "riscv-server-platform.pdf",
+    "tag": "v0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Server%20Platform",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Server%20Platform%22"
+   }
+  },
+  {
+   "key": "RVS-4513",
+   "spec": "RVS-3933",
+   "summary": "Instruction/Data Coherence & Consistency (Ziccid)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-03-02",
+   "due": "2026-04-01",
+   "closed": "2026-04-15",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/2598",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-7b18b89-2026-03-09",
+    "name": "2 PDFs",
+    "tag": "riscv-isa-release-7b18b89-2026-03-09",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Instruction/Data%20Coherence%20%26%20Consistency%20%28Ziccid%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Instruction/Data%20Coherence%20%26%20Consistency%20%28Ziccid%29%22"
+   }
+  },
+  {
+   "key": "RVS-4648",
+   "spec": "RVS-3826",
+   "summary": "RISC-V Quality of Service Controllers Table (RQSC)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-04-07",
+   "due": "2026-05-08",
+   "closed": "2026-05-11",
+   "github": "https://github.com/riscv-non-isa/riscv-rqsc",
+   "repo": "riscv-non-isa/riscv-rqsc",
+   "issues": "https://github.com/riscv-non-isa/riscv-rqsc/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-rqsc/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-rqsc/releases/download/0.9.2_Frozen_Release/riscv-rqsc-0p9p2-frozen.pdf",
+    "name": "riscv-rqsc-0p9p2-frozen.pdf",
+    "tag": "0.9.2_Frozen_Release",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RISC-V%20Quality%20of%20Service%20Controllers%20Table%20%28RQSC%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RISC-V%20Quality%20of%20Service%20Controllers%20Table%20%28RQSC%29%22"
+   }
+  },
+  {
+   "key": "RVS-4712",
+   "spec": "RVS-3561",
+   "summary": "RISC-V Hart Trace Interface (RHTI)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-05-15",
+   "due": "2026-07-15",
+   "closed": "2026-06-14",
+   "github": "https://github.com/riscv-non-isa/host-trace-interface",
+   "repo": "riscv-non-isa/host-trace-interface",
+   "issues": "https://github.com/riscv-non-isa/host-trace-interface/issues",
+   "releases": "https://github.com/riscv-non-isa/host-trace-interface/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-hart-trace-interface/releases/download/v0.9/hart-trace-interface.pdf",
+    "name": "hart-trace-interface.pdf",
+    "tag": "v0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RISC-V%20Hart%20Trace%20Interface%20%28RHTI%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RISC-V%20Hart%20Trace%20Interface%20%28RHTI%29%22"
+   }
+  },
+  {
+   "key": "RVS-4736",
+   "spec": "RVS-921",
+   "summary": "S-mode Physical Memory Protection (SPMP)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-05-22",
+   "due": "2026-06-21",
+   "closed": "2026-06-22",
+   "github": "https://github.com/riscv/riscv-spmp",
+   "repo": "riscv/riscv-spmp",
+   "issues": "https://github.com/riscv/riscv-spmp/issues",
+   "releases": "https://github.com/riscv/riscv-spmp/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-spmp/releases/tag/v0.8.18",
+    "name": "2 PDFs",
+    "tag": "v0.8.18",
+    "multiple": true
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20S-mode%20Physical%20Memory%20Protection%20%28SPMP%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22S-mode%20Physical%20Memory%20Protection%20%28SPMP%29%22"
+   }
+  },
+  {
+   "key": "RVS-4821",
+   "spec": "RVS-4171",
+   "summary": "RHTI trcstate Extension",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-06-29",
+   "due": "2026-07-29",
+   "closed": "2026-06-14",
+   "github": "https://github.com/riscv-non-isa/hart-trace-interface",
+   "repo": "riscv-non-isa/hart-trace-interface",
+   "issues": "https://github.com/riscv-non-isa/hart-trace-interface/issues",
+   "releases": "https://github.com/riscv-non-isa/hart-trace-interface/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-hart-trace-interface/releases/download/v0.9/hart-trace-interface.pdf",
+    "name": "hart-trace-interface.pdf",
+    "tag": "v0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RHTI%20trcstate%20Extension",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RHTI%20trcstate%20Extension%22"
+   }
+  },
+  {
+   "key": "RVS-4961",
+   "spec": "RVS-4600",
+   "summary": "Standard Support Packet extension to E-trace",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-07-30",
+   "due": "2026-08-27",
+   "closed": "2026-08-28",
+   "github": "https://github.com/riscv-non-isa/riscv-trace-spec/pull/276",
+   "repo": "riscv-non-isa/riscv-trace-spec",
+   "issues": "https://github.com/riscv-non-isa/riscv-trace-spec/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-trace-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trace-spec-asciidoc.pdf",
+    "name": "riscv-trace-spec-asciidoc.pdf",
+    "tag": "v2.05-0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Standard%20Support%20Packet%20extension%20to%20E-trace",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Standard%20Support%20Packet%20extension%20to%20E-trace%22"
+   }
+  },
+  {
+   "key": "RVS-4962",
+   "spec": "RVS-4454",
+   "summary": "Implicit Return (E-Trace 2.0)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-07-30",
+   "due": "2026-08-27",
+   "closed": "2026-08-28",
+   "github": "https://github.com/riscv-non-isa/riscv-trace-spec/pull/264",
+   "repo": "riscv-non-isa/riscv-trace-spec",
+   "issues": "https://github.com/riscv-non-isa/riscv-trace-spec/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-trace-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trace-spec-asciidoc.pdf",
+    "name": "riscv-trace-spec-asciidoc.pdf",
+    "tag": "v2.05-0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Implicit%20Return%20%28E-Trace%202.0%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Implicit%20Return%20%28E-Trace%202.0%29%22"
+   }
+  },
+  {
+   "key": "RVS-4963",
+   "spec": "RVS-4637",
+   "summary": "Data Trace of Multiple-Memory Access and Compare and Swap",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-07-30",
+   "due": "2026-08-27",
+   "closed": "2026-08-28",
+   "github": "https://github.com/riscv-non-isa/riscv-trace-spec/pull/269",
+   "repo": "riscv-non-isa/riscv-trace-spec",
+   "issues": "https://github.com/riscv-non-isa/riscv-trace-spec/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-trace-spec/releases",
+   "pdf": {
+    "url": "https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trace-spec-asciidoc.pdf",
+    "name": "riscv-trace-spec-asciidoc.pdf",
+    "tag": "v2.05-0.9",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Data%20Trace%20of%20Multiple-Memory%20Access%20and%20Compare%20and%20Swap",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Data%20Trace%20of%20Multiple-Memory%20Access%20and%20Compare%20and%20Swap%22"
+   }
+  },
+  {
+   "key": "RVS-5007",
+   "spec": "RVS-4184",
+   "summary": "RVB23.1",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-08-10",
+   "due": "2026-09-10",
+   "closed": "2026-09-10",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3298",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/download/riscv-isa-release-7fa630c-2026-08-14/riscv-spec.pdf",
+    "name": "riscv-spec.pdf",
+    "tag": "riscv-isa-release-7fa630c-2026-08-14",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RVB23.1",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RVB23.1%22"
+   }
+  },
+  {
+   "key": "RVS-5010",
+   "spec": "RVS-4180",
+   "summary": "RVA23.1",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-08-10",
+   "due": "2026-09-10",
+   "closed": "2026-09-10",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3298",
+   "repo": "riscv/riscv-isa-manual",
+   "issues": "https://github.com/riscv/riscv-isa-manual/issues",
+   "releases": "https://github.com/riscv/riscv-isa-manual/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-isa-manual/releases/download/riscv-isa-release-7fa630c-2026-08-14/riscv-spec.pdf",
+    "name": "riscv-spec.pdf",
+    "tag": "riscv-isa-release-7fa630c-2026-08-14",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20RVA23.1",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22RVA23.1%22"
+   }
+  },
+  {
+   "key": "RVS-5121",
+   "spec": "RVS-3828",
+   "summary": "Branch with Immediate (Zibi)",
+   "spec_status": "Specification Ratified",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-09-28",
+   "due": "2026-11-08",
+   "closed": "2026-11-09",
+   "github": "https://github.com/riscv/zibi",
+   "repo": "riscv/zibi",
+   "issues": "https://github.com/riscv/zibi/issues",
+   "releases": "https://github.com/riscv/zibi/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/zibi/releases/download/riscv-isa-release-4b9f90c-2026-09-17/riscv-spec.pdf",
+    "name": "riscv-spec.pdf",
+    "tag": "riscv-isa-release-4b9f90c-2026-09-17",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Branch%20with%20Immediate%20%28Zibi%29",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Branch%20with%20Immediate%20%28Zibi%29%22"
+   }
+  },
+  {
+   "key": "RVS-5170",
+   "spec": "RVS-1153",
+   "summary": "Security Model",
+   "spec_status": "Specification in Ratification-Ready",
+   "status": "Public Review Done",
+   "done": true,
+   "opened": "2026-10-14",
+   "due": "2026-11-25",
+   "closed": "2026-11-26",
+   "github": "https://github.com/riscv-non-isa/riscv-security-model",
+   "repo": "riscv-non-isa/riscv-security-model",
+   "issues": "https://github.com/riscv-non-isa/riscv-security-model/issues",
+   "releases": "https://github.com/riscv-non-isa/riscv-security-model/releases",
+   "pdf": {
+    "url": "https://github.com/riscv/riscv-security-model/releases/download/v0.9.2/riscv-platform-security-model-0-9-2.pdf",
+    "name": "riscv-platform-security-model-0-9-2.pdf",
+    "tag": "v0.9.2",
+    "multiple": false
+   },
+   "isa_dev": {
+    "comment": "mailto:isa-dev@groups.riscv.org?subject=Public%20review%20comment%3A%20Security%20Model",
+    "discussion": "https://groups.google.com/a/groups.riscv.org/g/isa-dev/search?q=%22Security%20Model%22"
+   }
+  }
+ ],
+ "upcoming": [
+  {
+   "spec": "RVS-4890",
+   "summary": "RISC-V Indexed Integer Load (Zilx)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-01-04",
+   "github": "https://github.com/riscv/riscv-zilx",
+   "group": ""
+  },
+  {
+   "spec": "RVS-3923",
+   "summary": "Vector Matrix Extension (VME)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-02",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/2997",
+   "group": "Vector Matrix Extension (VME) TG"
+  },
+  {
+   "spec": "RVS-2360",
+   "summary": "Post-Quantum Cryptography (Keccak)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-10",
+   "github": "https://github.com/riscv/riscv-pqc",
+   "group": "Post-Quantum Cryptography (PQC) TG"
+  },
+  {
+   "spec": "RVS-793",
+   "summary": "Input/Output Physical Memory Protection (IOPMP)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv-non-isa/riscv-iopmp",
+   "group": "I/O Physical Memory Protection Unit (IOPMP) TG"
+  },
+  {
+   "spec": "RVS-1345",
+   "summary": "Supervisor Domains Access Protection (Smsd, Smmpt)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-smmtt",
+   "group": "SmMTT (Supervisor Domain Isolation) TG"
+  },
+  {
+   "spec": "RVS-1618",
+   "summary": "Confidential VM Extension (CoVE) with I/O",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv-non-isa/riscv-ap-tee-io",
+   "group": "Application-Processor Trusted Execution Environment I/O (CoVE-IO) TG"
+  },
+  {
+   "spec": "RVS-1906",
+   "summary": "Confidential VM Extension (CoVE)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv-non-isa/riscv-ap-tee",
+   "group": "Application-Processor Trusted Execution Environment (CoVE) TG"
+  },
+  {
+   "spec": "RVS-1915",
+   "summary": "Extra Vector Carry-Less/Crypto Extensions (Zvbc32e, Zvkgs)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/2369",
+   "group": ""
+  },
+  {
+   "spec": "RVS-2770",
+   "summary": "Performance Event Sampling",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-performance-event-sampling",
+   "group": "Performance Event Sampling TG"
+  },
+  {
+   "spec": "RVS-2940",
+   "summary": "RISC-V Worlds (Smwid, Smlwid, Smlwidlist, Smwiddeleg, Sswid)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-worlds",
+   "group": ""
+  },
+  {
+   "spec": "RVS-2948",
+   "summary": "PMP-based Memory Types Extension (Smpmpmt)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3192",
+   "group": ""
+  },
+  {
+   "spec": "RVS-2977",
+   "summary": "Address-Independent Fault Latency (Svukte)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/1564",
+   "group": ""
+  },
+  {
+   "spec": "RVS-3748",
+   "summary": "BF16 & Minimal OFP8 Vector Compute (Zvfbfa, Zvfofp8min)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/2743",
+   "group": ""
+  },
+  {
+   "spec": "RVS-3896",
+   "summary": "Vector Integer Absolute Difference (Zvabd)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3279",
+   "group": ""
+  },
+  {
+   "spec": "RVS-3925",
+   "summary": "Dot-Product and Batched Dot-Product Extensions (Zvdota and Zvbdota)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/2618",
+   "group": ""
+  },
+  {
+   "spec": "RVS-4161",
+   "summary": "Vector Unzip Instruction (Zvzip)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3233",
+   "group": ""
+  },
+  {
+   "spec": "RVS-1017",
+   "summary": "Fast Interrupts (CLIC)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/riscv-fast-interrupt",
+   "group": "Fast Interrupts (CLIC) TG"
+  },
+  {
+   "spec": "RVS-1792",
+   "summary": "External Debug Security (Sdsec)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv-non-isa/riscv-external-debug-security",
+   "group": "External Debug Security TG"
+  },
+  {
+   "spec": "RVS-1930",
+   "summary": "Integrated Matrix Extension (IME)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/integrated-matrix-extension",
+   "group": "Integrated Matrix Extension (IME)"
+  },
+  {
+   "spec": "RVS-2141",
+   "summary": "CHERI",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/riscv-cheri",
+   "group": "CHERI TG"
+  },
+  {
+   "spec": "RVS-4335",
+   "summary": "Shadow Stacks for M-mode, M+U & SPMP",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3428",
+   "group": ""
+  },
+  {
+   "spec": "RVS-4572",
+   "summary": "RV Worlds H-extension",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/riscv-worlds/pull/19",
+   "group": ""
+  }
+ ]
+}

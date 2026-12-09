@@ -19,6 +19,14 @@ function Icon({ children, size = 16 }) {
   );
 }
 
+export function IconMessage() {
+  return (
+    <Icon>
+      <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z" />
+    </Icon>
+  );
+}
+
 export function IconCamera() {
   return (
     <Icon>

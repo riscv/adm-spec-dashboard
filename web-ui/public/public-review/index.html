@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Review · RISC-V Specification Dashboard</title>
+    <meta
+      name="description"
+      content="RISC-V specifications open for public review: read the draft, comment on isa-dev or GitHub, and follow every review by RSS or calendar."
+    />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <link rel="alternate" type="application/rss+xml" title="RISC-V Public Reviews" href="feed.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="app-header">
+        <div class="brand">
+          <a href="../" aria-label="RISC-V specification dashboard"
+            ><img class="title-logo" src="../riscv.png" alt="RISC-V"
+          /></a>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <div>
+            <h1>Public Review</h1>
+            <p class="app-subtitle">
+              Specifications open for community comment before ratification
+            </p>
+          </div>
+        </div>
+        <nav class="header-actions" aria-label="Follow the reviews">
+          <a class="btn" id="calendar-link" href="reviews.ics" title="Subscribe to every review window in your calendar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>
+            Calendar
+          </a>
+          <a class="btn" href="feed.xml" title="RSS feed: one item per review">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a1 1 0 1 0 0-.01M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /></svg>
+            RSS
+          </a>
+          <a class="btn" href="../" title="Every specification, from planning to ratification">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+            Specification Dashboard
+          </a>
+        </nav>
+      </header>
+
+      <section class="card how" aria-labelledby="how-title">
+        <h2 id="how-title" class="sr-only">How public review works</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Read the draft</strong>
+              <p>Each review links the PDF that is up for comment.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Comment</strong>
+              <p>
+                Post to the <a href="https://groups.google.com/a/groups.riscv.org/g/isa-dev">isa-dev</a>
+                mailing list, or open an issue on the specification's GitHub repository.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Before ratification</strong>
+              <p>The group answers every comment before the specification goes to ratification.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="open-title">
+        <div class="section-head">
+          <h2 id="open-title">Open now</h2>
+          <span class="count" id="open-count"></span>
+        </div>
+        <div id="open" class="open-list" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="upcoming-title">
+        <div class="section-head">
+          <h2 id="upcoming-title">Coming up</h2>
+          <span class="count" id="upcoming-count"></span>
+        </div>
+        <div class="card table-card">
+          <table class="table" id="upcoming">
+            <thead>
+              <tr>
+                <th scope="col">Specification</th>
+                <th scope="col">Current phase</th>
+                <th scope="col" class="links-col">Links</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+      <footer class="footer">
+        <p>
+          From RISC-V International's specification tracker, updated <span id="updated">…</span>.
+          Each PDF is the release of the specification's repository current when its review opened.
+        </p>
+        <p>
+          Follow: <a href="feed.xml">RSS</a> · <a href="reviews.ics">calendar (.ics)</a> ·
+          <a href="https://groups.google.com/a/groups.riscv.org/g/isa-dev">isa-dev archive</a>
+        </p>
+      </footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

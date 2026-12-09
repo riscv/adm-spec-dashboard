@@ -1,0 +1,809 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISC-V International//Public Reviews//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RISC-V Public Reviews
+X-WR-CALDESC:Public review windows of RISC-V specifications
+BEGIN:VEVENT
+UID:RVS-462@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230529
+DTEND;VALUE=DATE:20230629
+SUMMARY:Public review: Advanced Interrupt Architecture (AIA)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-aia/issues\nSpecification: https://github.com/riscv/risc
+ v-aia/releases/download/1.0-RC4/riscv-interrupts-1.0-RC4.pdf
+URL:https://github.com/riscv/riscv-aia/releases/download/1.0-RC4/riscv-inte
+ rrupts-1.0-RC4.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-503@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230630
+SUMMARY:Public review: IOMMU
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-iommu/issues\nSpecification: https://github.com/
+ riscv-non-isa/riscv-iommu/releases/download/v1.0.0/riscv-iommu.pdf
+URL:https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.0/r
+ iscv-iommu.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-585@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20220312
+SUMMARY:Public review: Efficient Trace (e-Trace)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-trace-spec/issues\nSpecification: https://github
+ .com/riscv-non-isa/riscv-trace-spec/releases/download/v2.0rc2/riscv-trace-
+ spec.pdf
+URL:https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.
+ 0rc2/riscv-trace-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-761@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230616
+DTEND;VALUE=DATE:20230725
+SUMMARY:Public review: Zv* - Vector Crypto
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-crypto/issues\nSpecification: https://github.com/riscv/r
+ iscv-crypto/releases/download/v20230620/riscv-crypto-spec-vector.pdf
+URL:https://github.com/riscv/riscv-crypto/releases/download/v20230620/riscv
+ -crypto-spec-vector.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-855@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230623
+DTEND;VALUE=DATE:20230727
+SUMMARY:Public review: Zfa - Additional Scalar FP
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-1239329-2023-05-23
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-1239329-2023-05-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-897@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230626
+DTEND;VALUE=DATE:20230727
+SUMMARY:Public review: Vector IEEE FP16
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-v-spec/issues\nSpecification: https://github.com/riscvar
+ chive/riscv-v-spec/releases/download/zvfh/zvfh-public-review-complete.pdf
+URL:https://github.com/riscvarchive/riscv-v-spec/releases/download/zvfh/zvf
+ h-public-review-complete.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-957@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230629
+DTEND;VALUE=DATE:20230730
+SUMMARY:Public review: Conditional Ops
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zicond/issues\nSpecification: https://github.com/riscvar
+ chive/riscv-zicond/releases/download/v1.0-rc2/riscv-zicond-v1.0-rc2.pdf
+URL:https://github.com/riscvarchive/riscv-zicond/releases/download/v1.0-rc2
+ /riscv-zicond-v1.0-rc2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1268@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230901
+SUMMARY:Public review: Counter Mode Filtering (Smcntrpmf)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-smcntrpmf/issues\nSpecification: https://github.com/risc
+ varchive/riscv-smcntrpmf/releases/download/v1.0_rc4-frozen/riscv-smcntrpmf
+ -v1.0_rc4.pdf
+URL:https://github.com/riscvarchive/riscv-smcntrpmf/releases/download/v1.0_
+ rc4-frozen/riscv-smcntrpmf-v1.0_rc4.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1475@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230929
+SUMMARY:Public review: Svadu - Hardware Updating of PTE A/D Bits
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-svadu/issues\nSpecification: https://github.com/riscvarc
+ hive/riscv-svadu/releases/download/v1.0-rc1/riscv-svadu.pdf
+URL:https://github.com/riscvarchive/riscv-svadu/releases/download/v1.0-rc1/
+ riscv-svadu.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1540@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20230908
+DTEND;VALUE=DATE:20231009
+SUMMARY:Public review: Zacas - Atomic Compare-and-Swap (CAS)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zacas/issues\nSpecification: https://github.com/riscvarc
+ hive/riscv-zacas/releases/download/v1.0-rc4/riscv-zacas.pdf
+URL:https://github.com/riscvarchive/riscv-zacas/releases/download/v1.0-rc4/
+ riscv-zacas.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1659@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231002
+DTEND;VALUE=DATE:20231102
+SUMMARY:Public review: Zihintntl - Non-Temporal Locality Hints
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-056b6ff-2023-10-02
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-056b6ff-2023-10-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1715@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231006
+DTEND;VALUE=DATE:20231109
+SUMMARY:Public review: Supervisor Binary Interface 2.0
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-sbi-doc/issues\nSpecification: https://github.co
+ m/riscv-non-isa/riscv-sbi-doc/releases/download/commit-fe4562532a9cc57e574
+ 3b6466946c5e5c98c73ca/riscv-sbi.pdf
+URL:https://github.com/riscv-non-isa/riscv-sbi-doc/releases/download/commit
+ -fe4562532a9cc57e5743b6466946c5e5c98c73ca/riscv-sbi.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1732@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231006
+DTEND;VALUE=DATE:20231109
+SUMMARY:Public review: ACPI Functional Fixed Hardware (FFH)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-acpi-ffh/issues\nSpecification: https://github.c
+ om/riscv-non-isa/riscv-acpi-ffh/releases/download/v1.0.0-rc7/riscv-ffh.pdf
+URL:https://github.com/riscv-non-isa/riscv-acpi-ffh/releases/download/v1.0.
+ 0-rc7/riscv-ffh.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1796@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231025
+DTEND;VALUE=DATE:20231217
+SUMMARY:Public review: Brain Float 16 (BFloat16)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-bfloat16/issues\nSpecification: https://github.com/riscv
+ /riscv-bfloat16/releases/download/20231027/riscv-bfloat16.pdf
+URL:https://github.com/riscv/riscv-bfloat16/releases/download/20231027/risc
+ v-bfloat16.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1861@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231114
+DTEND;VALUE=DATE:20231219
+SUMMARY:Public review: Indirect Control and Status Register (CSR) Access
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-indirect-csr-access/issues\nSpecification: https://githu
+ b.com/riscvarchive/riscv-indirect-csr-access/releases/download/v1.0.0-rc8f
+ rz/riscv-indirect-csr-access-v1.0.0-rc8frz.pdf
+URL:https://github.com/riscvarchive/riscv-indirect-csr-access/releases/down
+ load/v1.0.0-rc8frz/riscv-indirect-csr-access-v1.0.0-rc8frz.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-1878@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20231114
+DTEND;VALUE=DATE:20240329
+SUMMARY:Public review: May-Be-Operations
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-056b6ff-2023-10-02
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-056b6ff-2023-10-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2157@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240112
+DTEND;VALUE=DATE:20240329
+SUMMARY:Public review: Supervisor Counter Delegation
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-smcdeleg-ssccfg/issues\nSpecification: https://github.co
+ m/riscvarchive/riscv-smcdeleg-ssccfg/releases/download/v1.0.0-rc2/riscv-sm
+ cdeleg-ssccfg-v1.0.0_rc2.pdf
+URL:https://github.com/riscvarchive/riscv-smcdeleg-ssccfg/releases/download
+ /v1.0.0-rc2/riscv-smcdeleg-ssccfg-v1.0.0_rc2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2174@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240112
+DTEND;VALUE=DATE:20240219
+SUMMARY:Public review: Debug for Hardware Platforms
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-debug-spec/issues\nSpecification: https://github.com/ris
+ cv/riscv-debug-spec/releases/download/ar20231208/riscv-debug-stable.pdf
+URL:https://github.com/riscv/riscv-debug-spec/releases/download/ar20231208/
+ riscv-debug-stable.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2295@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240129
+DTEND;VALUE=DATE:20240406
+SUMMARY:Public review: Capacity & Bandwidth QoS Register Interface (CBQRI)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-cbqri/issues\nSpecification: https://github.com/
+ riscv-non-isa/riscv-cbqri/releases/download/v1.0-rc1/riscv-cbqri.pdf
+URL:https://github.com/riscv-non-isa/riscv-cbqri/releases/download/v1.0-rc1
+ /riscv-cbqri.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2312@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240129
+DTEND;VALUE=DATE:20240406
+SUMMARY:Public review: Quality-of-Service (QoS) Identifiers
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-ssqosid/issues\nSpecification: https://github.com/riscv/
+ riscv-ssqosid/releases/download/v1.0-rc1/riscv-ssqosid.pdf
+URL:https://github.com/riscv/riscv-ssqosid/releases/download/v1.0-rc1/riscv
+ -ssqosid.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2343@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240131
+DTEND;VALUE=DATE:20240307
+SUMMARY:Public review: Byte and Halfword Atomic Memory Operations
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zabha/issues\nSpecification: https://github.com/riscv/ri
+ scv-zabha/releases/download/v1.0-rc3/riscv-zabha.pdf
+URL:https://github.com/riscv/riscv-zabha/releases/download/v1.0-rc3/riscv-z
+ abha.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2377@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240323
+SUMMARY:Public review: B Extension Components
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-b/issues\nSpecification: https://github.com/riscv/riscv-
+ b/releases/download/v1.0-rc2/riscv-b.pdf
+URL:https://github.com/riscv/riscv-b/releases/download/v1.0-rc2/riscv-b.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2394@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240330
+SUMMARY:Public review: RAS Error Record Interface (RERI)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-ras-eri/issues\nSpecification: https://github.co
+ m/riscv-non-isa/riscv-ras-eri/releases/download/v1.0-rc2/riscv-reri.pdf
+URL:https://github.com/riscv-non-isa/riscv-ras-eri/releases/download/v1.0-r
+ c2/riscv-reri.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2411@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240328
+SUMMARY:Public review: A Extension Components
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zaamo-zalrsc/issues\nSpecification: https://github.com/r
+ iscv/riscv-zaamo-zalrsc/releases/download/v1.0-rc2/riscv-zaamo-zalrsc.pdf
+URL:https://github.com/riscv/riscv-zaamo-zalrsc/releases/download/v1.0-rc2/
+ riscv-zaamo-zalrsc.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2428@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240420
+SUMMARY:Public review: Resumable Non-maskable Interrupts
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-e53b98a-2024-02-29
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-e53b98a-2024-02-29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2452@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240304
+DTEND;VALUE=DATE:20240420
+SUMMARY:Public review: Pointer Masking (J)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-j-extension/issues\nSpecification: https://github.com/ri
+ scv/riscv-j-extension/releases/download/pointer-masking-v1.0.0-rc1/pointer
+ -masking-v1.0.0-rc1.pdf
+URL:https://github.com/riscv/riscv-j-extension/releases/download/pointer-ma
+ sking-v1.0.0-rc1/pointer-masking-v1.0.0-rc1.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2483@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240308
+DTEND;VALUE=DATE:20240509
+SUMMARY:Public review: Obviating Memory-Management Instructions after Marki
+ ng PTEs Valid
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-svvptc/issues\nSpecification: https://github.com/riscv/r
+ iscv-svvptc/releases/download/v1.0-rc1/riscv-svvptc.pdf
+URL:https://github.com/riscv/riscv-svvptc/releases/download/v1.0-rc1/riscv-
+ svvptc.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2538@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240321
+DTEND;VALUE=DATE:20240428
+SUMMARY:Public review: Shadow Stacks and Landing Pads
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-cfi/issues\nSpecification: https://github.com/riscv/risc
+ v-cfi/releases/download/v1.0-rc1/riscv-cfi.pdf
+URL:https://github.com/riscv/riscv-cfi/releases/download/v1.0-rc1/riscv-cfi
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2572@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240511
+SUMMARY:Public review: E-Trace Encapsulation
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/e-trace-encap/issues\nSpecification: https://github.co
+ m/riscv-non-isa/riscv-e-trace-encap/releases/download/v1.0.0-rc1/e-trace-e
+ ncap.pdf
+URL:https://github.com/riscv-non-isa/riscv-e-trace-encap/releases/download/
+ v1.0.0-rc1/e-trace-encap.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2655@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240601
+SUMMARY:Public review: Double Trap
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-double-trap/issues\nSpecification: https://github.com/ri
+ scv/riscv-double-trap/releases/download/v1.0-rc1/riscv-double-trap.pdf
+URL:https://github.com/riscv/riscv-double-trap/releases/download/v1.0-rc1/r
+ iscv-double-trap.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2872@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240716
+DTEND;VALUE=DATE:20240823
+SUMMARY:Public review: Control Transfer Records (CTR)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-control-transfer-records/issues\nSpecification: https://
+ github.com/riscv/riscv-control-transfer-records/releases/download/v1.0.0_r
+ c2/riscv-ctr-v1.0.0_rc2.pdf
+URL:https://github.com/riscv/riscv-control-transfer-records/releases/downlo
+ ad/v1.0.0_rc2/riscv-ctr-v1.0.0_rc2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2890@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240716
+DTEND;VALUE=DATE:20241005
+SUMMARY:Public review: Privileged Specification 1.13
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-bc6a9b7-2024-07-23
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-bc6a9b7-2024-07-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-2959@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240916
+SUMMARY:Public review: Nexus-based Trace (N-Trace)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/tg-nexus-trace/issues\nSpecification: https://github.c
+ om/riscv-non-isa/riscv-nexus-trace/releases/tag/1.0_rc50_Frozen
+URL:https://github.com/riscv-non-isa/riscv-nexus-trace/releases/tag/1.0_rc5
+ 0_Frozen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3045@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20241005
+SUMMARY:Public review: RVB23
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-profiles/issues\nSpecification: https://github.com/riscv
+ /riscv-profiles/releases/tag/rva23-rvb23-v0.6-public-review
+URL:https://github.com/riscv/riscv-profiles/releases/tag/rva23-rvb23-v0.6-p
+ ublic-review
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3063@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20241005
+SUMMARY:Public review: RVA23
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-profiles/issues\nSpecification: https://github.com/riscv
+ /riscv-profiles/releases/tag/rva23-rvb23-v0.6-public-review
+URL:https://github.com/riscv/riscv-profiles/releases/tag/rva23-rvb23-v0.6-p
+ ublic-review
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3181@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241114
+SUMMARY:Public review: RVV C Intrinsics
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/rvv-intrinsic-doc/issues\nSpecification: https://githu
+ b.com/riscv-non-isa/riscv-rvv-intrinsic-doc/releases/download/draft-202410
+ 07-7fc89c433b6244272d11e3c006bb77425fb4088f/v-intrinsic-spec.pdf
+URL:https://github.com/riscv-non-isa/riscv-rvv-intrinsic-doc/releases/downl
+ oad/draft-20241007-7fc89c433b6244272d11e3c006bb77425fb4088f/v-intrinsic-sp
+ ec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3200@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20241208
+SUMMARY:Public review: Semi-hosting
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-semihosting/issues\nSpecification: https://githu
+ b.com/riscv-non-isa/riscv-semihosting/releases/download/1.0-rc1/riscv-semi
+ hosting.pdf
+URL:https://github.com/riscv-non-isa/riscv-semihosting/releases/download/1.
+ 0-rc1/riscv-semihosting.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3219@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20241015
+DTEND;VALUE=DATE:20241211
+SUMMARY:Public review: Server SOC
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/server-soc/issues\nSpecification: https://github.com/r
+ iscv-non-isa/riscv-server-soc/releases/tag/v1.0-rc1
+URL:https://github.com/riscv-non-isa/riscv-server-soc/releases/tag/v1.0-rc1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3292@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20241114
+DTEND;VALUE=DATE:20241215
+SUMMARY:Public review: Load/Store Pair for RV32
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zilsd/issues\nSpecification: https://github.com/riscvarc
+ hive/riscv-zilsd/releases/download/v1.0-rc1/riscv-zilsd-v1.0-rc1.pdf
+URL:https://github.com/riscvarchive/riscv-zilsd/releases/download/v1.0-rc1/
+ riscv-zilsd-v1.0-rc1.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3445@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250213
+SUMMARY:Public review: IO Mapping Table (RIMT)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-acpi-rimt/issues\nSpecification: https://github.
+ com/riscv-non-isa/riscv-acpi-rimt/releases/download/v1.0.0-rc5/rimt-spec.p
+ df
+URL:https://github.com/riscv-non-isa/riscv-acpi-rimt/releases/download/v1.0
+ .0-rc5/rimt-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3678@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250318
+DTEND;VALUE=DATE:20250719
+SUMMARY:Public review: Boot & Runtime Services (BRS)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-brs/issues\nSpecification: https://github.com/ri
+ scv-non-isa/riscv-brs/releases/download/v0.8/riscv-brs-spec.pdf
+URL:https://github.com/riscv-non-isa/riscv-brs/releases/download/v0.8/riscv
+ -brs-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3708@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250324
+DTEND;VALUE=DATE:20250424
+SUMMARY:Public review: Non-leaf PTE Invalidation
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-iommu/issues\nSpecification: https://github.com/
+ riscv-non-isa/riscv-iommu/releases/download/v1.0.1/riscv-iommu.pdf
+URL:https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.1/r
+ iscv-iommu.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3728@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250325
+DTEND;VALUE=DATE:20250425
+SUMMARY:Public review: Address Range Invalidation
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-iommu/issues\nSpecification: https://github.com/
+ riscv-non-isa/riscv-iommu/releases/download/v1.0.1/riscv-iommu.pdf
+URL:https://github.com/riscv-non-isa/riscv-iommu/releases/download/v1.0.1/r
+ iscv-iommu.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3802@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20250602
+SUMMARY:Public review: Platform Management Interface - RPMI (1.0)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-rpmi/issues\nSpecification: https://github.com/r
+ iscv-non-isa/riscv-rpmi/releases/download/v0.9/riscv-rpmi.pdf
+URL:https://github.com/riscv-non-isa/riscv-rpmi/releases/download/v0.9/risc
+ v-rpmi.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3832@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20250610
+SUMMARY:Public review: Supervisor Binary Interface 3.0
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-sbi-doc/issues\nSpecification: https://github.co
+ m/riscv-non-isa/riscv-sbi-doc/releases/download/v3.0-rc7/riscv-sbi.pdf
+URL:https://github.com/riscv-non-isa/riscv-sbi-doc/releases/download/v3.0-r
+ c7/riscv-sbi.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-3961@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250718
+SUMMARY:Public review: PTE Reserved-for-Software Bits 60-59
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-7beccc2-2025-06-20
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-7beccc2-2025-06-20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4029@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250815
+SUMMARY:Public review: Load-Acquire/Store-Release (Zalasr)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-zalasr/issues\nSpecification: https://github.com/riscv/r
+ iscv-zalasr/releases/download/v0.9/riscv-zalasr-0p9.pdf
+URL:https://github.com/riscv/riscv-zalasr/releases/download/v0.9/riscv-zala
+ sr-0p9.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4492@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260308
+SUMMARY:Public review: Server Platform
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-server-platform/issues\nSpecification: https://g
+ ithub.com/riscv-non-isa/riscv-server-platform/releases/download/v0.9/riscv
+ -server-platform.pdf
+URL:https://github.com/riscv-non-isa/riscv-server-platform/releases/downloa
+ d/v0.9/riscv-server-platform.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4513@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260402
+SUMMARY:Public review: Instruction/Data Coherence & Consistency (Ziccid)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/tag/riscv-isa-release-7b18b89-2026-03-09
+URL:https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-releas
+ e-7b18b89-2026-03-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4648@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260509
+SUMMARY:Public review: RISC-V Quality of Service Controllers Table (RQSC)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-rqsc/issues\nSpecification: https://github.com/r
+ iscv-non-isa/riscv-rqsc/releases/download/0.9.2_Frozen_Release/riscv-rqsc-
+ 0p9p2-frozen.pdf
+URL:https://github.com/riscv-non-isa/riscv-rqsc/releases/download/0.9.2_Fro
+ zen_Release/riscv-rqsc-0p9p2-frozen.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4712@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260716
+SUMMARY:Public review: RISC-V Hart Trace Interface (RHTI)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/host-trace-interface/issues\nSpecification: https://gi
+ thub.com/riscv-non-isa/riscv-hart-trace-interface/releases/download/v0.9/h
+ art-trace-interface.pdf
+URL:https://github.com/riscv-non-isa/riscv-hart-trace-interface/releases/do
+ wnload/v0.9/hart-trace-interface.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4736@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260622
+SUMMARY:Public review: S-mode Physical Memory Protection (SPMP)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-spmp/issues\nSpecification: https://github.com/riscv/ris
+ cv-spmp/releases/tag/v0.8.18
+URL:https://github.com/riscv/riscv-spmp/releases/tag/v0.8.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4821@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260730
+SUMMARY:Public review: RHTI trcstate Extension
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/hart-trace-interface/issues\nSpecification: https://gi
+ thub.com/riscv-non-isa/riscv-hart-trace-interface/releases/download/v0.9/h
+ art-trace-interface.pdf
+URL:https://github.com/riscv-non-isa/riscv-hart-trace-interface/releases/do
+ wnload/v0.9/hart-trace-interface.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4961@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260828
+SUMMARY:Public review: Standard Support Packet extension to E-trace
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-trace-spec/issues\nSpecification: https://github
+ .com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trac
+ e-spec-asciidoc.pdf
+URL:https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.
+ 05-0.9/riscv-trace-spec-asciidoc.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4962@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260828
+SUMMARY:Public review: Implicit Return (E-Trace 2.0)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-trace-spec/issues\nSpecification: https://github
+ .com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trac
+ e-spec-asciidoc.pdf
+URL:https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.
+ 05-0.9/riscv-trace-spec-asciidoc.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-4963@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260828
+SUMMARY:Public review: Data Trace of Multiple-Memory Access and Compare and
+  Swap
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-trace-spec/issues\nSpecification: https://github
+ .com/riscv-non-isa/riscv-trace-spec/releases/download/v2.05-0.9/riscv-trac
+ e-spec-asciidoc.pdf
+URL:https://github.com/riscv-non-isa/riscv-trace-spec/releases/download/v2.
+ 05-0.9/riscv-trace-spec-asciidoc.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-5007@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260911
+SUMMARY:Public review: RVB23.1
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/download/riscv-isa-release-7fa630c-2026-08-14
+ /riscv-spec.pdf
+URL:https://github.com/riscv/riscv-isa-manual/releases/download/riscv-isa-r
+ elease-7fa630c-2026-08-14/riscv-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-5010@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260911
+SUMMARY:Public review: RVA23.1
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/riscv-isa-manual/issues\nSpecification: https://github.com/ris
+ cv/riscv-isa-manual/releases/download/riscv-isa-release-7fa630c-2026-08-14
+ /riscv-spec.pdf
+URL:https://github.com/riscv/riscv-isa-manual/releases/download/riscv-isa-r
+ elease-7fa630c-2026-08-14/riscv-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-5121@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261109
+SUMMARY:Public review: Branch with Immediate (Zibi)
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv/zibi/issues\nSpecification: https://github.com/riscv/zibi/rele
+ ases/download/riscv-isa-release-4b9f90c-2026-09-17/riscv-spec.pdf
+URL:https://github.com/riscv/zibi/releases/download/riscv-isa-release-4b9f9
+ 0c-2026-09-17/riscv-spec.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:RVS-5170@tech.riscv.org
+DTSTAMP:20261209T235036Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261126
+SUMMARY:Public review: Security Model
+DESCRIPTION:Comment on isa-dev@groups.riscv.org or on GitHub: https://githu
+ b.com/riscv-non-isa/riscv-security-model/issues\nSpecification: https://gi
+ thub.com/riscv/riscv-security-model/releases/download/v0.9.2/riscv-platfor
+ m-security-model-0-9-2.pdf
+URL:https://github.com/riscv/riscv-security-model/releases/download/v0.9.2/
+ riscv-platform-security-model-0-9-2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
