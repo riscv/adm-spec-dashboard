@@ -308,7 +308,7 @@
    "hash": "e54850b502eb70b6",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days, or the repository was updated."
+   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
   "hash": "82ce16de92470b72",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -579,7 +579,7 @@
   "hash": "df68d0fe581bd857",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-09. In the last 90 days, GitHub had 42 commits, 52 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc."
+  "summary": "The specification is in Planning and started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-09. In the last 90 days, GitHub had 42 commits and 52 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc."
  },
  "RVS-5117": {
   "generated": "2026-12-09",
