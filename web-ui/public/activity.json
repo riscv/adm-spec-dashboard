@@ -586,7 +586,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 3 edits by 1 member; group space: 18 pages edited by members",
-    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 27 messages from 6 people",
+    "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 29 messages from 7 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "4 approval steps closed (Notify TSC and CSC; Governing Committee Approval (required); Governing Committee Plan Review (required); ...); phase changed 1 time"
    }
@@ -961,19 +961,19 @@
     "confluence": 2,
     "discussion": 1,
     "github": 0,
-    "jira": 0,
+    "jira": 1,
     "meetings": null,
     "tests": null
    },
-   "share": 33,
+   "share": 42,
    "terms": [
     "\"Instrumentation Trace\""
    ],
    "text": {
     "confluence": "Ratification Plan: 1 edit by 1 member; group space: 6 pages edited by members",
-    "discussion": "0 messages from 0 people naming \"Instrumentation Trace\"; the group's list had 6 messages from 1 person",
+    "discussion": "0 messages from 0 people naming \"Instrumentation Trace\"; the group's list had 7 messages from 1 person",
     "github": "0 commits by 0 people in riscv-non-isa/riscv-instrumentation-trace",
-    "jira": "no approval step closed, no phase change, no member comment"
+    "jira": "1 comment from members"
    }
   },
   "RVS-4762": {
@@ -1181,7 +1181,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "1 message from 1 person naming \"psABI\" (tech-arch-review 1); the group's list had 7 messages from 2 people",
-    "github": "42 commits, 51 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc",
+    "github": "42 commits, 52 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -1235,23 +1235,23 @@
   },
   "RVS-5564": {
    "governing": "Unprivileged ISA Committee (IC)",
-   "level": "Active",
+   "level": "Very Active",
    "measured": "2026-12-09",
    "points": {
     "confluence": 2,
-    "discussion": 1,
+    "discussion": 2,
     "github": 1,
     "jira": 2,
     "meetings": null,
     "tests": null
    },
-   "share": 67,
+   "share": 83,
    "terms": [
     "Zvbec"
    ],
    "text": {
     "confluence": "Ratification Plan: 5 edits by 1 member",
-    "discussion": "4 messages from 2 people naming Zvbec (tech-arch-review 1, tech-privileged 1, tech-unprivileged 2)",
+    "discussion": "7 messages from 3 people naming Zvbec (tech-arch-review 4, tech-privileged 1, tech-unprivileged 2)",
     "github": "1 commit by 1 person in riscv/riscv-zvbec",
     "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 2 comments from members"
    }
