@@ -22,7 +22,13 @@ For local tests, the dev server will try to load `specs_20260107_182508.csv` fro
 If you deploy to a custom domain, set `BASE_URL=/` in the build or update `web-ui/vite.config.js`.
 
 ## Public reviews
-`get-specs-data.py` also writes `public-reviews.json`, copied to `web-ui/public/public-reviews.json`: one record per `[Ratification-Ready] - Public Review` subtask in RVS, ratified specs included, with the spec, its GitHub link, the subtask status, and the dates the review opened (subtask created), is due (Due date) and closed (Completion Date, else resolution). The CSV carries the same three dates for each spec's latest review (`Public Review Opened`, `Public Review Due`, `Public Review Closed`). It is the data for a public review page at tech.riscv.org/public-review.
+`get-specs-data.py` also writes `public-reviews.json`, copied to `web-ui/public/public-reviews.json`: one record per `[Ratification-Ready] - Public Review` subtask in RVS, ratified specs included, with the spec, its GitHub link, the subtask status, and the dates the review opened (subtask created), is due (Due date) and closed (Completion Date, else resolution). The CSV carries the same three dates for each spec's latest review (`Public Review Opened`, `Public Review Due`, `Public Review Closed`). It is the data for the dashboard's Public Review page.
+
+## Public Review page
+`web-ui/public/public-review/` is a second page of the dashboard, linked from its header and served at `public-review/` next to it (tech.riscv.org/development/public-review/). It shows the reviews open now, with a countdown and links to the PDF, isa-dev and GitHub, and the specifications coming up (Freeze and Ratification-Ready). `public-review.py`, run by the Daily Data Fetch workflow, writes its `data.json`, an RSS feed (`feed.xml`) and a calendar of every review window (`reviews.ics`). Each review's PDF is the spec repository's GitHub release that was current when the review opened; a release with several PDFs (riscv-isa-manual) is linked as a release. `?preview=open` shows the latest review as if it were open, to check the layout while none is.
+```bash
+GHTOKEN=... python public-review.py
+```
 
 ## History and weekly digest
 The `history` job of the Daily Data Fetch workflow stores one snapshot per spec per day (UTC) in the DynamoDB table `adm-spec-dashboard-history` (us-east-1; key `spec` + `date`, re-runs on the same day overwrite). Cancelled specs are skipped. An item with `spec = "_index"` lists the specs stored each day.

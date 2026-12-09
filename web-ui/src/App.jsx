@@ -3,6 +3,7 @@ import { toPng } from "html-to-image";
 import Papa from "papaparse";
 import {
   IconCamera,
+  IconMessage,
   IconChevronDown,
   IconDownload,
   IconExternal,
@@ -1985,6 +1986,14 @@ function App() {
           </div>
         </div>
         <div id="header" className="header-actions">
+          <a
+            className="btn"
+            href={`${assetBase}public-review/`}
+            title="Specifications open for public review, and the ones coming up"
+          >
+            <IconMessage />
+            Public Review
+          </a>
           <button id="save-button" type="button" className="btn" onClick={handleSaveImage}>
             <IconCamera />
             Save as Image

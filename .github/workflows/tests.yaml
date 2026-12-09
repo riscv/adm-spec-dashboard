@@ -5,6 +5,7 @@ on:
     paths:
       - ai-summaries.py
       - get-specs-data.py
+      - public-review.py
       - spec-activity.py
       - tests/**
       - .github/workflows/tests.yaml
@@ -13,6 +14,7 @@ on:
     paths:
       - ai-summaries.py
       - get-specs-data.py
+      - public-review.py
       - spec-activity.py
       - tests/**
       - .github/workflows/tests.yaml

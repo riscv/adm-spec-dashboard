@@ -898,7 +898,7 @@ def parse_public_review(sub):
     return {
         'key': sub.get('key') or "",
         'spec': parent.get('key') or "",
-        'summary': parent_fields.get('summary') or "",
+        'summary': (parent_fields.get('summary') or "").strip(),
         'spec_status': ((parent_fields.get('status') or {}).get('name') or ""),
         'status': status,
         'done': done,

@@ -104,6 +104,18 @@ jobs:
             "${GITHUB_RUN_ID}" \
             > web-ui/public/latest.csv.meta
 
+      # The public review page's data, RSS feed and calendar. A failure keeps
+      # the committed ones; it never blocks the dashboard data.
+      - name: Build the public review page data
+        if: steps.run_container.outcome == 'success' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        continue-on-error: true
+        env:
+          GHTOKEN: ${{ secrets.GHTOKEN }}
+        run: |
+          set -euo pipefail
+          pip install --quiet requests
+          python public-review.py
+
       - name: Pass the UI data to the next jobs
         if: steps.run_container.outcome == 'success' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -114,6 +126,9 @@ jobs:
             web-ui/public/latest.csv.meta
             web-ui/public/ratified.json
             web-ui/public/public-reviews.json
+            web-ui/public/public-review/data.json
+            web-ui/public/public-review/feed.xml
+            web-ui/public/public-review/reviews.ics
           retention-days: 1
 
   # A short summary per spec, written by a model on Amazon Bedrock from the
@@ -326,7 +341,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- web-ui/public/latest.csv web-ui/public/latest.csv.meta web-ui/public/summaries.json web-ui/public/changes.json web-ui/public/ratified.json web-ui/public/public-reviews.json web-ui/public/activity.json)" ]; then
+          if [ -z "$(git status --porcelain -- web-ui/public/latest.csv web-ui/public/latest.csv.meta web-ui/public/summaries.json web-ui/public/changes.json web-ui/public/ratified.json web-ui/public/public-reviews.json web-ui/public/public-review web-ui/public/activity.json)" ]; then
             echo "No changes."
             exit 0
           fi
@@ -335,6 +350,7 @@ jobs:
             --path web-ui/public/latest.csv.meta \
             $( [ -f web-ui/public/ratified.json ] && echo --path web-ui/public/ratified.json ) \
             $( [ -f web-ui/public/public-reviews.json ] && echo --path web-ui/public/public-reviews.json ) \
+            $( for f in data.json feed.xml reviews.ics; do [ -f web-ui/public/public-review/$f ] && echo --path web-ui/public/public-review/$f; done ) \
             $( [ -f web-ui/public/summaries.json ] && echo --path web-ui/public/summaries.json ) \
             $( [ -f web-ui/public/changes.json ] && echo --path web-ui/public/changes.json ) \
             $( [ -f web-ui/public/activity.json ] && echo --path web-ui/public/activity.json ) \
