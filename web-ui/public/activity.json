@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08",
- "since": "2026-09-09",
+ "generated": "2026-12-09",
+ "since": "2026-09-10",
  "specs": {
   "RVS-1017": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -28,7 +28,7 @@
    "text": {
     "confluence": "group space: 2 pages edited by members",
     "discussion": "0 messages from 0 people naming Smidctrl, Ssidctrl, Smeihv, Sseihv, Smnip, Ssnip, Smijt, Ssijt; the group's list had 7 messages from 1 person",
-    "github": "11 commits, 11 PRs by 2 people in riscv/riscv-fast-interrupt",
+    "github": "10 commits, 11 PRs by 2 people in riscv/riscv-fast-interrupt",
     "jira": "1 approval step closed (Develop Architectural Compatibility Tests); 1 comment from members",
     "tests": "3 PRs by 2 people (riscv-unified-db 3)"
    }
@@ -36,7 +36,7 @@
   "RVS-1135": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -51,16 +51,16 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "5 messages from 3 people naming \"Packed SIMD\" (tech-privileged 1, tech-unprivileged 4); the group's list had 45 messages from 13 people",
+    "discussion": "5 messages from 3 people naming \"Packed SIMD\" (tech-privileged 1, tech-unprivileged 4); the group's list had 41 messages from 12 people",
     "github": "22 commits, 21 PRs by 2 people in riscv/riscv-p-spec",
-    "jira": "6 approval steps closed (Internal Review (required); Governing Committee Chairs Confirmation (required); Project Committee Approval (required); ...); phase changed 1 time; 2 comments from members",
+    "jira": "6 approval steps closed (Internal Review (required); Governing Committee Chairs Confirmation (required); Project Committee Approval (required); ...); phase changed 1 time; 1 comment from members",
     "tests": "1 PR by 1 person (sail-riscv 1)"
    }
   },
   "RVS-1153": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -77,14 +77,14 @@
     "confluence": "group space: 0 pages edited by members",
     "discussion": "2 messages from 1 person naming \"Security Model\" (tech-privileged 1, tech-unprivileged 1); the group's list had 4 messages from 2 people",
     "github": "15 commits, 8 PRs by 2 people in riscv/riscv-security-model",
-    "jira": "9 approval steps closed (GitHub Structure; Governing Committee Approval (required); Ensure Compliance with RISC-V Specification Policies (requir; ...); 10 comments from members",
+    "jira": "3 approval steps closed (GitHub Structure; Governing Committee Approval (required); Ensure Compliance with RISC-V Specification Policies (requir); 4 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   },
   "RVS-1345": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 2,
@@ -115,7 +115,7 @@
   "RVS-1618": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -140,7 +140,7 @@
   "RVS-1790": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -163,7 +163,7 @@
   "RVS-1792": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -182,8 +182,8 @@
    ],
    "text": {
     "confluence": "group space: 0 pages edited by members",
-    "discussion": "1 message from 1 person naming Sdsec, Smtdeleg, Sstcfg, Sucsrind, Sutcfg (tech-arch-review 1); the group's list had 49 messages from 7 people",
-    "github": "26 commits, 5 PRs by 2 people in riscv-non-isa/riscv-external-debug-security",
+    "discussion": "1 message from 1 person naming Sdsec, Smtdeleg, Sstcfg, Sucsrind, Sutcfg (tech-arch-review 1); the group's list had 46 messages from 7 people",
+    "github": "22 commits, 5 PRs by 2 people in riscv-non-isa/riscv-external-debug-security",
     "jira": "2 approval steps closed (Governing Committee Chairs Confirmation (required); Project Committee Approval (required))",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -191,7 +191,7 @@
   "RVS-1906": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -216,7 +216,7 @@
   "RVS-1915": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -240,7 +240,7 @@
   "RVS-1930": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -267,7 +267,7 @@
   "RVS-1942": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -290,7 +290,7 @@
   "RVS-1971": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -314,7 +314,7 @@
   "RVS-2141": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 8 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 12 messages from 4 people",
-    "github": "91 commits, 123 PRs by 4 people in riscv/riscv-cheri",
+    "github": "89 commits, 122 PRs by 5 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -341,7 +341,7 @@
   "RVS-2360": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -356,8 +356,8 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 21 messages from 2 people",
-    "github": "16 commits, 6 PRs by 2 people in riscv/riscv-pqc",
+    "discussion": "1 message from 1 person naming Zvknhk (tech-arch-review 1); the group's list had 20 messages from 2 people",
+    "github": "14 commits, 6 PRs by 2 people in riscv/riscv-pqc",
     "jira": "10 approval steps closed (List Code & Contributions; Develop Proof of Concept; Add Support into the Sail Golden Model; ...); phase changed 1 time; 6 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -365,7 +365,7 @@
   "RVS-2362": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -388,14 +388,14 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 32 messages from 7 people",
-    "github": "560 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
+    "github": "550 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "2 approval steps closed (Project Committee Approval (required); Governing Committee Approval (required))"
    }
   },
   "RVS-2611": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -419,16 +419,16 @@
   "RVS-2706": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
-    "discussion": 0,
+    "discussion": 1,
     "github": 0,
     "jira": 0,
     "meetings": null,
     "tests": null
    },
-   "share": 8,
+   "share": 25,
    "terms": [
     "Zimt",
     "Svatag",
@@ -436,7 +436,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 1 edit by 1 member; group space: 1 page edited by members",
-    "discussion": "0 messages from 0 people naming Zimt, Svatag, Smvatag; the group's list had 2 messages from 1 person",
+    "discussion": "0 messages from 0 people naming Zimt, Svatag, Smvatag; the group's list had 5 messages from 3 people",
     "github": "0 commits by 0 people in riscv/riscv-memory-tagging",
     "jira": "no approval step closed, no phase change, no member comment"
    }
@@ -444,7 +444,7 @@
   "RVS-2770": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -471,7 +471,7 @@
   "RVS-2940": {
    "governing": "Security (HC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -499,7 +499,7 @@
   "RVS-2948": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -523,7 +523,7 @@
   "RVS-2977": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -547,7 +547,7 @@
   "RVS-3131": {
    "governing": "",
    "level": "Stalled",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -571,7 +571,7 @@
   "RVS-3312": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -585,7 +585,7 @@
     "\"RVM Profile\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 3 edits by 1 member; group space: 17 pages edited by members",
+    "confluence": "Ratification Plan: 3 edits by 1 member; group space: 18 pages edited by members",
     "discussion": "3 messages from 2 people naming \"RVM Profile\" (tech-arch-review 1, tech-privileged 1, tech-unprivileged 1); the group's list had 27 messages from 6 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "4 approval steps closed (Notify TSC and CSC; Governing Committee Approval (required); Governing Committee Plan Review (required); ...); phase changed 1 time"
@@ -594,7 +594,7 @@
   "RVS-3569": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -610,14 +610,14 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Timing Fences\"; the group's list had 0 messages from 0 people",
-    "github": "4 commits by 1 person in riscv-admin/timing-fences",
+    "github": "3 commits by 1 person in riscv-admin/timing-fences",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
   "RVS-3748": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -634,7 +634,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
     "discussion": "0 messages from 0 people naming Zvfbfa, Zvfofp8min",
-    "github": "1 commit by 1 person in riscv/riscv-isa-manual PR #2743",
+    "github": "1 commit by 2 people in riscv/riscv-isa-manual PR #2743",
     "jira": "3 approval steps closed (ARC Review (required); Governing Committee Approval (required); Governing Committee Plan Review (required))",
     "tests": "1 PR by 1 person (sail-riscv 1)"
    }
@@ -642,7 +642,7 @@
   "RVS-3896": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -666,7 +666,7 @@
   "RVS-3923": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -681,7 +681,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
-    "discussion": "1 message from 1 person naming Zvt (tech-arch-review 1); the group's list had 28 messages from 8 people",
+    "discussion": "1 message from 1 person naming Zvt (tech-arch-review 1); the group's list had 27 messages from 7 people",
     "github": "11 commits by 4 people in riscv/riscv-isa-manual PR #2997",
     "jira": "3 approval steps closed (Technical Project Specification Stabilization Approval (requ; Internal Review (required); Governing Committee Chairs Confirmation (required)); phase changed 2 times; 1 comment from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
@@ -690,7 +690,7 @@
   "RVS-3925": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -721,7 +721,7 @@
   "RVS-3982": {
    "governing": "SOC Infrastructure (HC)",
    "level": "Stalled",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -744,7 +744,7 @@
   "RVS-4146": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -759,15 +759,15 @@
     "\"Platform Management Interface\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 2 pages edited by members",
-    "discussion": "0 messages from 0 people naming RPMI, \"Platform Management Interface\"; the group's list had 7 messages from 2 people",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 3 pages edited by members",
+    "discussion": "0 messages from 0 people naming RPMI, \"Platform Management Interface\"; the group's list had 8 messages from 2 people",
     "jira": "1 approval step closed (Governing Committee Plan Review (required))"
    }
   },
   "RVS-4161": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -791,7 +791,7 @@
   "RVS-4281": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -815,7 +815,7 @@
   "RVS-4335": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -842,7 +842,7 @@
   "RVS-4344": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 1,
@@ -867,7 +867,7 @@
   "RVS-4463": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -888,7 +888,7 @@
   "RVS-4572": {
    "governing": "Security (HC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -913,7 +913,7 @@
   "RVS-4646": {
    "governing": "Security (HC)",
    "level": "Stalled",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -934,7 +934,7 @@
   "RVS-4708": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -956,7 +956,7 @@
   "RVS-4752": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -979,7 +979,7 @@
   "RVS-4762": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -1002,7 +1002,7 @@
   "RVS-4802": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -1025,7 +1025,7 @@
   "RVS-4890": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -1049,7 +1049,7 @@
   "RVS-5054": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1072,7 +1072,7 @@
   "RVS-5064": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Stalled",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1095,7 +1095,7 @@
   "RVS-5068": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 0,
@@ -1119,7 +1119,7 @@
   "RVS-5078": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1142,7 +1142,7 @@
   "RVS-5082": {
    "governing": "SOC Infrastructure (HC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -1165,7 +1165,7 @@
   "RVS-5086": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -1188,7 +1188,7 @@
   "RVS-5139": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -1203,7 +1203,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 3 pages edited by members",
-    "discussion": "0 messages from 0 people naming \"Long Instruction\"; the group's list had 7 messages from 3 people",
+    "discussion": "0 messages from 0 people naming \"Long Instruction\"; the group's list had 6 messages from 2 people",
     "github": "12 commits by 1 person in riscv/riscv-long-instruction",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time",
     "tests": "16 PRs by 9 people (riscv-arch-test 6, riscv-unified-db 8, sail-riscv 2)"
@@ -1212,7 +1212,7 @@
   "RVS-5524": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -1236,7 +1236,7 @@
   "RVS-5564": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -1250,8 +1250,8 @@
     "Zvbec"
    ],
    "text": {
-    "confluence": "Ratification Plan: 4 edits by 1 member",
-    "discussion": "3 messages from 2 people naming Zvbec (tech-privileged 1, tech-unprivileged 2)",
+    "confluence": "Ratification Plan: 5 edits by 1 member",
+    "discussion": "4 messages from 2 people naming Zvbec (tech-arch-review 1, tech-privileged 1, tech-unprivileged 2)",
     "github": "1 commit by 1 person in riscv/riscv-zvbec",
     "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 2 comments from members"
    }
@@ -1259,7 +1259,7 @@
   "RVS-5620": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -1281,7 +1281,7 @@
   "RVS-5621": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": null,
     "discussion": 1,
@@ -1303,7 +1303,7 @@
   "RVS-793": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-08",
+   "measured": "2026-12-09",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -1321,7 +1321,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "7 messages from 2 people naming IOPMP, \"Input/Output Physical Memory Protection\" (tech-arch-review 1, tech-privileged 3, tech-unprivileged 3); the group's list had 15 messages from 4 people",
     "github": "121 commits, 45 PRs by 3 people in riscv-non-isa/riscv-iopmp",
-    "jira": "4 approval steps closed (ARC Review (required); Develop Tests; Develop Proof of Concept; ...); 16 comments from members",
+    "jira": "4 approval steps closed (ARC Review (required); Develop Tests; Develop Proof of Concept; ...); 18 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   }
