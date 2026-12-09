@@ -306,8 +306,9 @@
   "group": {
    "generated": "2026-12-09",
    "hash": "e54850b502eb70b6",
-   "source": "template",
-   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
+   "model": "qwen.qwen3-next-80b-a3b",
+   "source": "ai",
+   "summary": "The specification is developed by the RVM Profile TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days, or the repository was updated."
   },
   "hash": "82ce16de92470b72",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -478,7 +479,7 @@
   "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-12-07. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-07-08. In the last 90 days, riscv/riscv-isa-manual PR #3046 had no commits or PRs from members."
  },
  "RVS-4752": {
-  "generated": "2026-10-27",
+  "generated": "2026-12-09",
   "group": {
    "generated": "2026-12-09",
    "hash": "b7f0a88c667c3484",
@@ -486,10 +487,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Instrumentation Trace TG. Its activity level is Low. Low means at least 1 of its Confluence space, mailing list, or repository was updated within 60 days."
   },
-  "hash": "87eb090f1a5bcb68",
+  "hash": "f795e094f64812f4",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning. This phase started on 2026-06-04. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-10-05. In the last 90 days, riscv-non-isa/riscv-instrumentation-trace had no commits or PRs from members."
+  "summary": "The specification is in Planning and started on 2026-06-04. No projected ratification quarter is set yet. The projected dates were last set on 2026-11-19. The last GitHub contribution was on 2026-10-05. In the last 90 days, riscv-non-isa/riscv-instrumentation-trace had no commits or PRs from members."
  },
  "RVS-4762": {
   "generated": "2026-10-27",
@@ -567,7 +568,7 @@
   "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-10-23. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-01. In the last 90 days, GitHub had 1 commit by 1 person in riscv-non-isa/riscv-cbqri."
  },
  "RVS-5086": {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "group": {
    "generated": "2026-12-09",
    "hash": "dfac82ead79c5af1",
@@ -575,10 +576,10 @@
    "source": "ai",
    "summary": "The specification is developed by the psABI TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "7f4d537a2806e702",
+  "hash": "df68d0fe581bd857",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-03. In the last 90 days, GitHub had 42 commits and 51 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc."
+  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-09. In the last 90 days, GitHub had 42 commits, 52 PRs by 18 people in riscv-non-isa/riscv-elf-psabi-doc."
  },
  "RVS-5117": {
   "generated": "2026-12-09",
