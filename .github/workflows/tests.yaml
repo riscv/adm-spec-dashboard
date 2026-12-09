@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - ai-summaries.py
+      - get-specs-data.py
       - spec-activity.py
       - tests/**
       - .github/workflows/tests.yaml
@@ -11,6 +12,7 @@ on:
     branches: [main]
     paths:
       - ai-summaries.py
+      - get-specs-data.py
       - spec-activity.py
       - tests/**
       - .github/workflows/tests.yaml
@@ -21,7 +23,7 @@ permissions:
 
 jobs:
   pytest:
-    name: ai-summaries and spec-activity tests
+    name: ai-summaries, spec-activity and public review tests
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code

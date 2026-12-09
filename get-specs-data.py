@@ -877,6 +877,86 @@ def write_ratified_this_year(jira, path="ratified.json"):
     print(f"{len(specs)} specs ratified in {year} -> {path}")
 
 
+PUBLIC_REVIEW_FIELDS = f"summary,status,created,duedate,resolutiondate,parent,{COMPLETION_DATE_FIELD}"
+
+
+def parse_public_review(sub):
+    """One `[Ratification-Ready] - Public Review` subtask as a review record,
+    or None for any other subtask.
+
+    The review opens when the subtask is created, is due on its Due date, and
+    closed on its Completion Date (else the day it was resolved) once done.
+    """
+    fields = sub.get('fields', {}) or {}
+    if not PUBLIC_REVIEW_PATTERN.match(fields.get('summary') or ""):
+        return None
+    parent = fields.get('parent') or {}
+    parent_fields = parent.get('fields', {}) or {}
+    status = ((fields.get('status') or {}).get('name') or "").strip()
+    done = status.lower() in PUBLIC_REVIEW_DONE_STATES
+    closed = (fields.get(COMPLETION_DATE_FIELD) or fields.get('resolutiondate') or "")[:10] if done else ""
+    return {
+        'key': sub.get('key') or "",
+        'spec': parent.get('key') or "",
+        'summary': parent_fields.get('summary') or "",
+        'spec_status': ((parent_fields.get('status') or {}).get('name') or ""),
+        'status': status,
+        'done': done,
+        'opened': (fields.get('created') or "")[:10],
+        'due': (fields.get('duedate') or "")[:10],
+        'closed': closed,
+    }
+
+
+def latest_review_by_spec(reviews):
+    """{spec key: its most recently opened public review}."""
+    latest = {}
+    for review in reviews:
+        current = latest.get(review['spec'])
+        if current is None or review['opened'] > current['opened']:
+            latest[review['spec']] = review
+    return latest
+
+
+def get_public_reviews(jira):
+    """Every public review in RVS, ratified specs included, oldest first.
+
+    The CSV leaves ratified specs out, so the reviews are read from their
+    subtasks directly, and each spec's GitHub link is looked up separately.
+    """
+    jql = ('project = RVS AND issuetype in subTaskIssueTypes() AND '
+           'summary ~ "\\"Public Review\\"" ORDER BY created ASC')
+    reviews = []
+    next_page_token = None
+    while True:
+        response = jira.enhanced_jql(jql=jql, limit=100, nextPageToken=next_page_token,
+                                     fields=PUBLIC_REVIEW_FIELDS) or {}
+        for sub in response.get('issues', []):
+            review = parse_public_review(sub)
+            if review:
+                reviews.append(review)
+        next_page_token = response.get('nextPageToken')
+        if not next_page_token:
+            break
+
+    links = {}
+    keys = sorted({review['spec'] for review in reviews if review['spec']})
+    for start in range(0, len(keys), 50):
+        for issue in fetch_all_issues(jira, f'key in ({",".join(keys[start:start + 50])})'):
+            github = (issue.get('fields', {}) or {}).get('customfield_10043')
+            links[issue.get('key')] = str(github).strip() if github else ""
+    for review in reviews:
+        review['github'] = links.get(review['spec'], "")
+    return reviews
+
+
+def write_public_reviews(reviews, path="public-reviews.json"):
+    """Write every public review to public-reviews.json for the review hub."""
+    with open(path, 'w') as fh:
+        json.dump({'count': len(reviews), 'reviews': reviews}, fh, indent=1)
+    print(f"{len(reviews)} public reviews -> {path}")
+
+
 def get_data_from_jira(jira_token, jira_email):
     """
     Fetch data from JIRA with the given JIRA_TOKEN and JQL (JIRA Query Language)
@@ -908,6 +988,9 @@ def get_data_from_jira(jira_token, jira_email):
     parsed_issues = parse_issues(issues, github_session=github_session, jira=jira,
                                  groups=groups, signals=signals)
     write_ratified_this_year(jira)
+    public_reviews = get_public_reviews(jira)
+    write_public_reviews(public_reviews)
+    review_for = latest_review_by_spec(public_reviews)
 
     # Generating the CSV filename with current date and time
     print("Generating csv file...")
@@ -953,11 +1036,15 @@ def get_data_from_jira(jira_token, jira_email):
             'Group Activity Level',
             'Group Activity Signals',
             'Category',
-            'Ratification Plan'
+            'Ratification Plan',
+            'Public Review Opened',
+            'Public Review Due',
+            'Public Review Closed'
         ])
 
         # Writing each issue to the CSV file
         for issue in parsed_issues:
+            review = review_for.get(issue['URL'].rsplit('/', 1)[-1], {})
             writer.writerow([
                 issue['URL'],
                 issue['Summary'],
@@ -994,7 +1081,10 @@ def get_data_from_jira(jira_token, jira_email):
                 issue['Group Activity Level'],
                 issue['Group Activity Signals'],
                 issue['Category'],
-                issue['Ratification Plan']
+                issue['Ratification Plan'],
+                review.get('opened', ""),
+                review.get('due', ""),
+                review.get('closed', "")
             ])
 
     print(f"Data successfully written to {csv_filename}")
