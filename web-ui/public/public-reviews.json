@@ -4,7 +4,7 @@
   {
    "key": "RVS-462",
    "spec": "RVS-438",
-   "summary": "Advanced Interrupt Architecture (AIA) ",
+   "summary": "Advanced Interrupt Architecture (AIA)",
    "spec_status": "Specification Ratified",
    "status": "Done",
    "done": true,
@@ -292,7 +292,7 @@
   {
    "key": "RVS-2428",
    "spec": "RVS-1083",
-   "summary": "Resumable Non-maskable Interrupts ",
+   "summary": "Resumable Non-maskable Interrupts",
    "spec_status": "Specification Ratified",
    "status": "Public Review Done",
    "done": true,
