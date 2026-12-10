@@ -351,7 +351,7 @@
       "summary": "Vector Integer Absolute Difference (Zvabd)",
       "field": "next_approval_date",
       "from": "2026-12-31",
-      "to": "2027-02-14"
+      "to": "2026-12-10"
     },
     {
       "spec": "RVS-3925",
@@ -475,6 +475,13 @@
     {
       "spec": "RVS-5621",
       "summary": "Vector Floating-Point Complex Arithmetic (Zvfc)",
+      "field": "presence",
+      "from": "absent",
+      "to": "present"
+    },
+    {
+      "spec": "RVS-5828",
+      "summary": "Compressed Instruction Lookup Table (Zcmi)",
       "field": "presence",
       "from": "absent",
       "to": "present"

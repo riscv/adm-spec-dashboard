@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:13:27Z",
+ "updated": "2026-12-10T23:13:17Z",
  "reviews": [
   {
    "key": "RVS-462",
@@ -1504,6 +1504,15 @@
  ],
  "upcoming": [
   {
+   "spec": "RVS-3896",
+   "summary": "Vector Integer Absolute Difference (Zvabd)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2026-12-10",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3279",
+   "group": ""
+  },
+  {
    "spec": "RVS-4890",
    "summary": "RISC-V Indexed Integer Load (Zilx)",
    "status": "Specification in Freeze",
@@ -1618,15 +1627,6 @@
    "next": "Freeze approval",
    "date": "2027-02-14",
    "github": "https://github.com/riscv/riscv-isa-manual/pull/2743",
-   "group": ""
-  },
-  {
-   "spec": "RVS-3896",
-   "summary": "Vector Integer Absolute Difference (Zvabd)",
-   "status": "Specification in Freeze",
-   "next": "Freeze approval",
-   "date": "2027-02-14",
-   "github": "https://github.com/riscv/riscv-isa-manual/pull/3279",
    "group": ""
   },
   {
