@@ -60,7 +60,7 @@
   "summary": "The specification was cancelled."
  },
  "RVS-1345": {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "group": {
    "generated": "2026-12-10",
    "hash": "fa4e49bbd1f6253f",
@@ -68,10 +68,10 @@
    "source": "ai",
    "summary": "The specification is developed by the SmMTT (Supervisor Domain Isolation) TG. Its activity level is Very Active. Very Active means its Confluence space, mailing list, and repository were all updated within 15 days."
   },
-  "hash": "bd63a7519b696a18",
+  "hash": "1c257180a96bff5c",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-10. In the last 90 days, GitHub had 23 commits, 13 PRs by 4 people in riscv/riscv-smmtt."
+  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-11. In the last 90 days, GitHub had 38 commits, 13 PRs by 4 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
   "generated": "2026-12-10",
@@ -213,10 +213,10 @@
    "source": "ai",
    "summary": "The specification is developed by the High Assurance Cryptography (HAC) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "7eaf668991d2b6e8",
+  "hash": "183d515632550e1c",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Development. This phase started on 2026-03-04. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-10-16, the projection moved from 27Q1 to 27Q2. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-11. In the last 90 days, GitHub had 529 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography."
+  "summary": "The specification is in Development, which started on 2026-03-04. The projected ratification quarter is 27Q2, 2 quarters behind the baseline 26Q4. On 2026-10-16, the projection moved from 27Q1 to 27Q2. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-11, with 529 commits and 15 PRs by 3 people in riscv/riscv-high-assurance-cryptography in the last 90 days."
  },
  "RVS-2611": {
   "generated": "2026-11-18",
@@ -548,10 +548,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Boot and Runtime Services (BRS) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "1c04e779eee1c34e",
+  "hash": "1ca46a60006ba081",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-08-26. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-11. In the last 90 days, GitHub had 12 commits, 8 PRs by 3 people in riscv-non-isa/riscv-brs."
+  "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-08-26. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-11. In the last 90 days, GitHub had 12 commits, 9 PRs by 3 people in riscv-non-isa/riscv-brs."
  },
  "RVS-5078": {
   "generated": "2026-10-19",

@@ -107,7 +107,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 5 pages edited by members",
     "discussion": "1 message from 1 person naming Smsd, Smmpt34, Smmpt43, Smmpt52, Smmpt64, Smsdia, Smgeien, Ssgeien (tech-arch-review 1); the group's list had 17 messages from 4 people",
-    "github": "23 commits, 13 PRs by 4 people in riscv/riscv-smmtt",
+    "github": "38 commits, 13 PRs by 4 people in riscv/riscv-smmtt",
     "jira": "1 approval step closed (ARC Review (required))",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -388,7 +388,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 32 messages from 7 people",
-    "github": "529 commits, 17 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
+    "github": "529 commits, 15 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "2 approval steps closed (Project Committee Approval (required); Governing Committee Approval (required))"
    }
   },
@@ -1112,7 +1112,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 1 page edited by members",
     "discussion": "0 messages from 0 people naming BRS, \"Boot & Runtime Services v1.1\"; the group's list had 1 message from 1 person",
-    "github": "12 commits, 8 PRs by 3 people in riscv-non-isa/riscv-brs",
+    "github": "12 commits, 9 PRs by 3 people in riscv-non-isa/riscv-brs",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -1342,7 +1342,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "7 messages from 2 people naming IOPMP, \"Input/Output Physical Memory Protection\" (tech-arch-review 1, tech-privileged 3, tech-unprivileged 3); the group's list had 14 messages from 4 people",
     "github": "116 commits, 36 PRs by 3 people in riscv-non-isa/riscv-iopmp",
-    "jira": "4 approval steps closed (ARC Review (required); Develop Tests; Develop Proof of Concept; ...); 19 comments from members",
+    "jira": "5 approval steps closed (ARC Review (required); List Code & Contributions; Develop Tests; ...); 21 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   }
