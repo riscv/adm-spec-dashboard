@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11",
- "since": "2026-09-12",
+ "generated": "2026-12-12",
+ "since": "2026-09-13",
  "specs": {
   "RVS-1017": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -36,7 +36,7 @@
   "RVS-1135": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -52,7 +52,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "5 messages from 3 people naming \"Packed SIMD\" (tech-privileged 1, tech-unprivileged 4); the group's list had 40 messages from 12 people",
-    "github": "24 commits, 27 PRs by 3 people in riscv/riscv-p-spec",
+    "github": "24 commits, 29 PRs by 3 people in riscv/riscv-p-spec",
     "jira": "6 approval steps closed (Internal Review (required); Governing Committee Chairs Confirmation (required); Project Committee Approval (required); ...); phase changed 1 time",
     "tests": "1 PR by 1 person (sail-riscv 1)"
    }
@@ -60,7 +60,7 @@
   "RVS-1153": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -84,7 +84,7 @@
   "RVS-1345": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -115,7 +115,7 @@
   "RVS-1618": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -140,7 +140,7 @@
   "RVS-1790": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -163,7 +163,7 @@
   "RVS-1792": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -191,7 +191,7 @@
   "RVS-1906": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -216,7 +216,7 @@
   "RVS-1915": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -240,7 +240,7 @@
   "RVS-1930": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -258,7 +258,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 9 pages edited by members",
-    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 76 messages from 14 people",
+    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 75 messages from 14 people",
     "github": "230 commits, 29 PRs by 4 people in riscv/integrated-matrix-extension",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
@@ -267,7 +267,7 @@
   "RVS-1942": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -290,7 +290,7 @@
   "RVS-1971": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -314,7 +314,7 @@
   "RVS-2141": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 8 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 12 messages from 4 people",
-    "github": "81 commits, 116 PRs by 6 people in riscv/riscv-cheri",
+    "github": "81 commits, 115 PRs by 6 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -341,7 +341,7 @@
   "RVS-2360": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -365,7 +365,7 @@
   "RVS-2362": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -388,14 +388,14 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Zlv, Zlio, Zlaes128p, Zlaes192p, Zlaes256p, Zlsm4p, Zlctrm, Zlxctrm; the group's list had 32 messages from 7 people",
-    "github": "529 commits, 15 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
+    "github": "521 commits, 15 PRs by 3 people in riscv/riscv-high-assurance-cryptography",
     "jira": "2 approval steps closed (Project Committee Approval (required); Governing Committee Approval (required))"
    }
   },
   "RVS-2611": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -419,7 +419,7 @@
   "RVS-2706": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -444,7 +444,7 @@
   "RVS-2770": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -471,7 +471,7 @@
   "RVS-2940": {
    "governing": "Security (HC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -499,7 +499,7 @@
   "RVS-2948": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -523,7 +523,7 @@
   "RVS-2977": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -547,7 +547,7 @@
   "RVS-3131": {
    "governing": "",
    "level": "Stalled",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -571,7 +571,7 @@
   "RVS-3312": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -594,7 +594,7 @@
   "RVS-3569": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -617,7 +617,7 @@
   "RVS-3748": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -642,7 +642,7 @@
   "RVS-3896": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -666,7 +666,7 @@
   "RVS-3923": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -690,7 +690,7 @@
   "RVS-3925": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -721,7 +721,7 @@
   "RVS-3982": {
    "governing": "SOC Infrastructure (HC)",
    "level": "Stalled",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -744,7 +744,7 @@
   "RVS-4146": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -767,7 +767,7 @@
   "RVS-4161": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -791,7 +791,7 @@
   "RVS-4281": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -815,7 +815,7 @@
   "RVS-4335": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -842,7 +842,7 @@
   "RVS-4344": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 1,
@@ -867,7 +867,7 @@
   "RVS-4463": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -888,7 +888,7 @@
   "RVS-4572": {
    "governing": "Security (HC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -913,7 +913,7 @@
   "RVS-4646": {
    "governing": "Security (HC)",
    "level": "Stalled",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -934,7 +934,7 @@
   "RVS-4708": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -956,7 +956,7 @@
   "RVS-4752": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -979,7 +979,7 @@
   "RVS-4762": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -1002,7 +1002,7 @@
   "RVS-4802": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -1025,7 +1025,7 @@
   "RVS-4890": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 2,
@@ -1049,7 +1049,7 @@
   "RVS-5054": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1072,7 +1072,7 @@
   "RVS-5064": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Stalled",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1095,7 +1095,7 @@
   "RVS-5068": {
    "governing": "",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 0,
@@ -1119,7 +1119,7 @@
   "RVS-5078": {
    "governing": "Privileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 0,
@@ -1142,7 +1142,7 @@
   "RVS-5082": {
    "governing": "SOC Infrastructure (HC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -1165,7 +1165,7 @@
   "RVS-5086": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
@@ -1188,7 +1188,7 @@
   "RVS-5139": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 1,
     "discussion": 1,
@@ -1212,7 +1212,7 @@
   "RVS-5524": {
    "governing": "",
    "level": "Very Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 1,
@@ -1236,7 +1236,7 @@
   "RVS-5564": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Very Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 2,
     "discussion": 2,
@@ -1259,7 +1259,7 @@
   "RVS-5620": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Low",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 0,
@@ -1281,7 +1281,7 @@
   "RVS-5621": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 1,
@@ -1303,7 +1303,7 @@
   "RVS-5828": {
    "governing": "Unprivileged ISA Committee (IC)",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": null,
     "discussion": 2,
@@ -1324,7 +1324,7 @@
   "RVS-793": {
    "governing": "",
    "level": "Active",
-   "measured": "2026-12-11",
+   "measured": "2026-12-12",
    "points": {
     "confluence": 0,
     "discussion": 1,
