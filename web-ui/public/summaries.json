@@ -22,10 +22,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Packed Single Instruction, Multiple Data (SIMD) - P TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "2f8141ab77ddfb33",
+  "hash": "dc12100ed2be4259",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Stabilization, which started on 2026-10-27. Development began on 2026-03-09. The projected ratification quarter is 27Q2, which is 2 quarters behind the baseline 26Q4. On 2026-10-19, the projection moved from 27Q1 to 27Q2. The next approval, Stabilization approval, is projected for 2027-01-08. The projected dates were last set on 2026-12-07. The last GitHub contribution was on 2026-12-12. In the last 90 days, GitHub had 24 commits and 29 PRs by 3 people in riscv/riscv-p-spec."
+  "summary": "The specification is in Stabilization. This phase started on 2026-10-27. Development started on 2026-03-09. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-10-19 the projection moved later, from 27Q1 to 27Q2. The next approval is Stabilization approval, projected for 2027-01-08. The projected dates were last set on 2026-12-07. The last GitHub contribution was on 2026-12-12. In the last 90 days, GitHub had 26 commits, 29 PRs by 3 people in riscv/riscv-p-spec."
  },
  "RVS-1145": {
   "generated": "2026-12-12",
