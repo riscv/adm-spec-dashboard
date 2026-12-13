@@ -60,7 +60,7 @@
   "summary": "The specification was cancelled."
  },
  "RVS-1345": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-13",
   "group": {
    "generated": "2026-12-10",
    "hash": "fa4e49bbd1f6253f",
@@ -68,10 +68,10 @@
    "source": "ai",
    "summary": "The specification is developed by the SmMTT (Supervisor Domain Isolation) TG. Its activity level is Very Active. Very Active means its Confluence space, mailing list, and repository were all updated within 15 days."
   },
-  "hash": "1c257180a96bff5c",
+  "hash": "a4bcb487148e4950",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-11. In the last 90 days, GitHub had 38 commits, 13 PRs by 4 people in riscv/riscv-smmtt."
+  "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-13. In the last 90 days, GitHub had 38 commits, 13 PRs by 4 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
   "generated": "2026-12-13",
