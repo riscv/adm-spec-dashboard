@@ -107,7 +107,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 5 pages edited by members",
     "discussion": "1 message from 1 person naming Smsd, Smmpt34, Smmpt43, Smmpt52, Smmpt64, Smsdia, Smgeien, Ssgeien (tech-arch-review 1); the group's list had 17 messages from 4 people",
-    "github": "38 commits, 13 PRs by 4 people in riscv/riscv-smmtt",
+    "github": "47 commits, 14 PRs by 4 people in riscv/riscv-smmtt",
     "jira": "1 approval step closed (ARC Review (required))",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -154,8 +154,8 @@
     "Ztt"
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 18 pages edited by members",
-    "discussion": "0 messages from 0 people naming Ztt; the group's list had 48 messages from 17 people",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 20 pages edited by members",
+    "discussion": "0 messages from 0 people naming Ztt; the group's list had 49 messages from 17 people",
     "github": "0 commits, 7 PRs by 4 people in riscv/riscv-attached-matrix-extension",
     "jira": "1 approval step closed (Governing Committee Review (required))"
    }
@@ -207,8 +207,8 @@
    ],
    "text": {
     "confluence": "group space: 4 pages edited by members",
-    "discussion": "1 message from 1 person naming CoVE, \"Confidential VM Extension\" (tech-arch-review 1); the group's list had 6 messages from 1 person",
-    "github": "1 commit, 8 PRs by 3 people in riscv-non-isa/riscv-ap-tee",
+    "discussion": "1 message from 1 person naming CoVE, \"Confidential VM Extension\" (tech-arch-review 1); the group's list had 7 messages from 2 people",
+    "github": "3 commits, 9 PRs by 4 people in riscv-non-isa/riscv-ap-tee",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -257,9 +257,9 @@
     "Zvvmttls"
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 9 pages edited by members",
-    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 77 messages from 14 people",
-    "github": "230 commits, 29 PRs by 4 people in riscv/integrated-matrix-extension",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 10 pages edited by members",
+    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 81 messages from 14 people",
+    "github": "230 commits, 30 PRs by 4 people in riscv/integrated-matrix-extension",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 8 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 11 messages from 4 people",
-    "github": "81 commits, 115 PRs by 6 people in riscv/riscv-cheri",
+    "github": "81 commits, 117 PRs by 6 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -610,7 +610,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Timing Fences\"; the group's list had 0 messages from 0 people",
-    "github": "5 commits by 1 person in riscv-admin/timing-fences",
+    "github": "6 commits by 1 person in riscv-admin/timing-fences",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -1206,7 +1206,7 @@
     "discussion": "0 messages from 0 people naming \"Long Instruction\"; the group's list had 6 messages from 2 people",
     "github": "12 commits by 1 person in riscv/riscv-long-instruction",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time",
-    "tests": "14 PRs by 8 people (riscv-arch-test 4, riscv-unified-db 8, sail-riscv 2)"
+    "tests": "13 PRs by 8 people (riscv-arch-test 4, riscv-unified-db 7, sail-riscv 2)"
    }
   },
   "RVS-5524": {
@@ -1342,7 +1342,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "7 messages from 2 people naming IOPMP, \"Input/Output Physical Memory Protection\" (tech-arch-review 1, tech-privileged 3, tech-unprivileged 3); the group's list had 14 messages from 4 people",
     "github": "116 commits, 37 PRs by 3 people in riscv-non-isa/riscv-iopmp",
-    "jira": "5 approval steps closed (ARC Review (required); List Code & Contributions; Develop Tests; ...); 21 comments from members",
+    "jira": "6 approval steps closed (Ensure Compliance with RISC-V Specification Policies (requir; ARC Review (required); List Code & Contributions; ...); 21 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
   }
