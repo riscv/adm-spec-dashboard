@@ -463,7 +463,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming Sspesa, Ssplcofi, Smpdis, Sspdis; the group's list had 10 messages from 3 people",
-    "github": "9 commits, 7 PRs by 4 people in riscv/riscv-performance-event-sampling",
+    "github": "12 commits, 7 PRs by 4 people in riscv/riscv-performance-event-sampling",
     "jira": "2 approval steps closed (Technical Project Specification Stabilization Approval (requ; Project Committee Approval (required)); phase changed 1 time",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
