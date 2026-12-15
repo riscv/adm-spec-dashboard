@@ -255,10 +255,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Performance Event Sampling TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "56c73e61035b0f82",
+  "hash": "4df8c138d2c27f8d",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2026-11-25. Development started on 2024-09-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-10-19 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Not Started. The last GitHub contribution was on 2026-12-15. In the last 90 days, GitHub had 9 commits, 7 PRs by 4 people in riscv/riscv-performance-event-sampling."
+  "summary": "The specification is in Freeze. This phase started on 2026-11-25. Development started on 2024-09-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-10-19 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Not Started. The last GitHub contribution was on 2026-12-15. In the last 90 days, GitHub had 12 commits, 7 PRs by 4 people in riscv/riscv-performance-event-sampling."
  },
  "RVS-2940": {
   "generated": "2026-12-10",
