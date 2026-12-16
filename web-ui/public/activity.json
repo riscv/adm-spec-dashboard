@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 7 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 11 messages from 4 people",
-    "github": "78 commits, 116 PRs by 6 people in riscv/riscv-cheri",
+    "github": "78 commits, 117 PRs by 6 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -585,7 +585,7 @@
     "\"RVM Profile\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 17 pages edited by members",
+    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 18 pages edited by members",
     "discussion": "4 messages from 2 people naming \"RVM Profile\" (tech-arch-review 2, tech-privileged 1, tech-unprivileged 1); the group's list had 28 messages from 7 people",
     "github": "0 commits, 1 PR by 1 person in riscv/riscv-rvm-profile",
     "jira": "4 approval steps closed (Notify TSC and CSC; Governing Committee Approval (required); Governing Committee Plan Review (required); ...); phase changed 1 time"
@@ -1228,7 +1228,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 7 edits by 1 member; group space: 7 pages edited by members",
-    "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"; the group's list had 36 messages from 4 people",
+    "discussion": "0 messages from 0 people naming RSDP, \"RISC-V Serial Debug Protocol\"; the group's list had 37 messages from 4 people",
     "github": "58 commits, 6 PRs by 3 people in riscv-non-isa/riscv-serial-debug-protocol",
     "jira": "1 approval step closed (Initial Infrastructure Setup); phase changed 1 time"
    }
@@ -1253,7 +1253,7 @@
     "confluence": "Ratification Plan: 5 edits by 1 member",
     "discussion": "7 messages from 3 people naming Zvbec (tech-arch-review 4, tech-privileged 1, tech-unprivileged 2)",
     "github": "2 commits by 1 person in riscv/riscv-zvbec",
-    "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 2 comments from members"
+    "jira": "4 approval steps closed (Ratification Plan Date Review Before Voting Begins; Develop Specification Plan; Notify TSC of Fast-Track Approval; ...); phase changed 1 time; 3 comments from members"
    }
   },
   "RVS-5620": {
