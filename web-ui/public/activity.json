@@ -30,7 +30,7 @@
     "discussion": "0 messages from 0 people naming Smidctrl, Ssidctrl, Smeihv, Sseihv, Smnip, Ssnip, Smijt, Ssijt; the group's list had 7 messages from 2 people",
     "github": "10 commits, 12 PRs by 2 people in riscv/riscv-fast-interrupt",
     "jira": "1 approval step closed (Develop Architectural Compatibility Tests); 1 comment from members",
-    "tests": "3 PRs by 2 people (riscv-unified-db 3)"
+    "tests": "4 PRs by 2 people (riscv-unified-db 4)"
    }
   },
   "RVS-1135": {
@@ -52,7 +52,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "5 messages from 3 people naming \"Packed SIMD\" (tech-privileged 1, tech-unprivileged 4); the group's list had 41 messages from 13 people",
-    "github": "22 commits, 26 PRs by 3 people in riscv/riscv-p-spec",
+    "github": "23 commits, 26 PRs by 3 people in riscv/riscv-p-spec",
     "jira": "6 approval steps closed (Internal Review (required); Governing Committee Chairs Confirmation (required); Project Committee Approval (required); ...); phase changed 1 time",
     "tests": "1 PR by 1 person (sail-riscv 1)"
    }
@@ -258,8 +258,8 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 10 pages edited by members",
-    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 81 messages from 14 people",
-    "github": "230 commits, 30 PRs by 4 people in riscv/integrated-matrix-extension",
+    "discussion": "0 messages from 0 people naming Zvvmm, Zvvfmm, Zvvmtls, Zvvmttls; the group's list had 82 messages from 14 people",
+    "github": "233 commits, 31 PRs by 4 people in riscv/integrated-matrix-extension",
     "jira": "no approval step closed, no phase change, no member comment",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 7 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 11 messages from 4 people",
-    "github": "78 commits, 117 PRs by 6 people in riscv/riscv-cheri",
+    "github": "78 commits, 118 PRs by 6 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -1110,9 +1110,9 @@
     "\"Boot & Runtime Services v1.1\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 0 edits by 0 members; group space: 1 page edited by members",
-    "discussion": "0 messages from 0 people naming BRS, \"Boot & Runtime Services v1.1\"; the group's list had 1 message from 1 person",
-    "github": "12 commits, 9 PRs by 3 people in riscv-non-isa/riscv-brs",
+    "confluence": "Ratification Plan: 1 edit by 1 member; group space: 2 pages edited by members",
+    "discussion": "0 messages from 0 people naming BRS, \"Boot & Runtime Services v1.1\"; the group's list had 2 messages from 1 person",
+    "github": "13 commits, 9 PRs by 3 people in riscv-non-isa/riscv-brs",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
