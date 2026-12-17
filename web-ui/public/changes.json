@@ -1,21 +1,6 @@
 {
-  "generated": "2026-12-16",
-  "from": "2026-12-09",
-  "to": "2026-12-16",
-  "changes": [
-    {
-      "spec": "RVS-3896",
-      "summary": "Vector Integer Absolute Difference (Zvabd)",
-      "field": "next_approval_date",
-      "from": "2027-02-14",
-      "to": "2026-12-10"
-    },
-    {
-      "spec": "RVS-5828",
-      "summary": "Compressed Instruction Lookup Table (Zcmi)",
-      "field": "presence",
-      "from": "absent",
-      "to": "present"
-    }
-  ]
+  "generated": "2026-12-17",
+  "from": "2026-12-10",
+  "to": "2026-12-17",
+  "changes": []
 }
