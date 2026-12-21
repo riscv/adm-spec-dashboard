@@ -155,7 +155,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 20 pages edited by members",
-    "discussion": "0 messages from 0 people naming Ztt; the group's list had 42 messages from 15 people",
+    "discussion": "0 messages from 0 people naming Ztt; the group's list had 43 messages from 15 people",
     "github": "0 commits, 5 PRs by 3 people in riscv/riscv-attached-matrix-extension",
     "jira": "1 approval step closed (Governing Committee Review (required))"
    }
@@ -333,7 +333,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 7 pages edited by members",
     "discussion": "0 messages from 0 people naming Zcheripurecap, Zcherihybrid, Zish4add, Zabhlrsc; the group's list had 11 messages from 4 people",
-    "github": "82 commits, 121 PRs by 7 people in riscv/riscv-cheri",
+    "github": "82 commits, 300 PRs by 4 people in riscv/riscv-cheri",
     "jira": "2 approval steps closed (List Code & Contributions; Technical Committee Specification Stabilization Approval (Re)",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
@@ -598,19 +598,19 @@
    "points": {
     "confluence": 0,
     "discussion": 0,
-    "github": 1,
+    "github": 2,
     "jira": 0,
     "meetings": null,
     "tests": null
    },
-   "share": 17,
+   "share": 33,
    "terms": [
     "\"Timing Fences\""
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "0 messages from 0 people naming \"Timing Fences\"; the group's list had 0 messages from 0 people",
-    "github": "8 commits by 1 person in riscv-admin/timing-fences",
+    "github": "11 commits by 2 people in riscv-admin/timing-fences",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },
@@ -1043,7 +1043,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members",
     "discussion": "8 messages from 4 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 6)",
     "github": "12 commits by 1 person in riscv/riscv-zilx",
-    "jira": "13 approval steps closed (ARC Review (required); List Code & Contributions; Develop Proof of Concept; ...); phase changed 2 times; 13 comments from members",
+    "jira": "12 approval steps closed (ARC Review (required); List Code & Contributions; Add Support into the Sail Golden Model; ...); phase changed 2 times; 13 comments from members",
     "tests": "2 PRs by 2 people (riscv-arch-test 2)"
    }
   },
@@ -1111,7 +1111,7 @@
     "\"Boot & Runtime Services v1.1\""
    ],
    "text": {
-    "confluence": "Ratification Plan: 1 edit by 1 member; group space: 2 pages edited by members",
+    "confluence": "Ratification Plan: 2 edits by 1 member; group space: 2 pages edited by members",
     "discussion": "0 messages from 0 people naming BRS, \"Boot & Runtime Services v1.1\"; the group's list had 2 messages from 1 person",
     "github": "13 commits, 9 PRs by 3 people in riscv-non-isa/riscv-brs",
     "jira": "no approval step closed, no phase change, no member comment"
@@ -1182,7 +1182,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "1 message from 1 person naming \"psABI\" (tech-arch-review 1); the group's list had 7 messages from 2 people",
-    "github": "46 commits, 56 PRs by 19 people in riscv-non-isa/riscv-elf-psabi-doc",
+    "github": "46 commits, 57 PRs by 19 people in riscv-non-isa/riscv-elf-psabi-doc",
     "jira": "no approval step closed, no phase change, no member comment"
    }
   },

@@ -1,6 +1,6 @@
 {
  "RVS-1017": {
-  "generated": "2026-12-17",
+  "generated": "2026-12-21",
   "group": {
    "generated": "2026-12-09",
    "hash": "c76f169341f43fb9",
@@ -8,10 +8,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Fast Interrupts (CLIC) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "f8cf2f8921190401",
+  "hash": "5a8ea92802ab8e16",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2026-07-08. Development started on 2024-03-08. The projected ratification quarter is 27Q2. It is 10 quarters behind the baseline 24Q4. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-17. In the last 90 days, GitHub had 10 commits and 12 PRs by 2 people in riscv/riscv-fast-interrupt."
+  "summary": "The specification is in Freeze. This phase started on 2026-07-08. Development started on 2024-03-08. The projected ratification quarter is 27Q2. It is 10 quarters behind the baseline 24Q4. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 10 commits and 12 PRs by 2 people in riscv/riscv-fast-interrupt."
  },
  "RVS-1135": {
   "generated": "2026-12-21",
@@ -74,7 +74,7 @@
   "summary": "The specification is in Freeze. This phase started on 2025-02-28. Development started on 2023-08-23. The projected ratification quarter is 27Q2. It is 8 quarters behind the baseline 25Q2. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 47 commits, 14 PRs by 4 people in riscv/riscv-smmtt."
  },
  "RVS-1618": {
-  "generated": "2026-12-17",
+  "generated": "2026-12-21",
   "group": {
    "generated": "2026-12-09",
    "hash": "2433f58949075b4d",
@@ -82,10 +82,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Application-Processor Trusted Execution Environment I/O (CoVE-IO) TG. Its activity level is Stalled. Stalled means none of its Confluence space, mailing list, and repository was updated within 60 days."
   },
-  "hash": "1601484a21c5a42c",
+  "hash": "8e1e3beff64a1252",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-07-23. Development started on 2023-10-11. The projected ratification quarter is 27Q2. It is 11 quarters behind the baseline 24Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Not Started. The last GitHub contribution was on 2026-12-17. In the last 90 days, riscv-non-isa/riscv-ap-tee-io had no commits or PRs from members."
+  "summary": "The specification is in Freeze. This phase started on 2025-07-23. Development started on 2023-10-11. The projected ratification quarter is 27Q2. It is 11 quarters behind the baseline 24Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Not Started. The last GitHub contribution was on 2026-12-21. In the last 90 days, riscv-non-isa/riscv-ap-tee-io had no commits or PRs from members."
  },
  "RVS-1790": {
   "generated": "2026-12-21",
@@ -96,10 +96,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Attached Matrix Extension (AME) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "246cc051368cb428",
+  "hash": "3b5fc086022e5233",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Development, which started on 2026-08-10. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-14, with 0 commits and 5 PRs by 3 people in riscv/riscv-attached-matrix-extension in the last 90 days."
+  "summary": "The specification is in Development, starting on 2026-08-10. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-21, with 0 commits and 5 PRs by 3 people in riscv/riscv-attached-matrix-extension in the last 90 days."
  },
  "RVS-1792": {
   "generated": "2026-12-21",
@@ -185,10 +185,10 @@
    "source": "ai",
    "summary": "The specification is developed by the CHERI TG. Its activity level is Very Active. Very Active means its Confluence space, mailing list, and repository were all updated within 15 days."
   },
-  "hash": "dc68e051a4e4c523",
+  "hash": "6df2dc5c158303cf",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-03-04. Development started on 2024-12-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 82 commits, 121 PRs by 7 people in riscv/riscv-cheri."
+  "summary": "The specification is in Freeze. This phase started on 2025-03-04. Development started on 2024-12-11. The projected ratification quarter is 27Q2. It is 7 quarters behind the baseline 25Q3. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 82 commits, 300 PRs by 4 people in riscv/riscv-cheri."
  },
  "RVS-2360": {
   "generated": "2026-12-21",
@@ -316,7 +316,7 @@
   "summary": "The specification is in Development. This phase started on 2026-11-18. The projected ratification quarter is 27Q3. It is 1 quarter behind the baseline 27Q2. The projection has not changed in the last 90 days. The next approval is Development complete, projected for 2027-01-24. The projected dates were last set on 2026-11-18. The last GitHub contribution was on 2026-11-20. In the last 90 days, GitHub had 0 commits and 1 PR by 1 person in riscv/riscv-rvm-profile."
  },
  "RVS-3569": {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "group": {
    "generated": "2026-12-09",
    "hash": "ecb762d8e9e2b12f",
@@ -324,10 +324,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Timing Fences TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "c84a4209fcf5a902",
+  "hash": "ed073c64a0e83f6b",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Development, which started on 2026-08-04. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-18, with 8 commits by 1 person in riscv-admin/timing-fences in the last 90 days."
+  "summary": "The specification is in Development, which started on 2026-08-04. The projected ratification quarter is 27Q2, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2026-12-29. The projected dates were last set on 2026-10-23. The last GitHub contribution was on 2026-12-21, with 11 commits by 2 people in riscv-admin/timing-fences in the last 90 days."
  },
  "RVS-3623": {
   "generated": "2026-12-21",
@@ -417,7 +417,7 @@
   "summary": "The specification is in Freeze, following the fast-track process. This phase started on 2026-10-16. Development started on 2025-11-26. The projected ratification quarter is 27Q2. It is 2 quarters behind the baseline 26Q4. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Not Started. The last GitHub contribution was on 2026-09-30. In the last 90 days, GitHub had 2 commits by 3 people in riscv/riscv-isa-manual PR #3233."
  },
  "RVS-4281": {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "group": {
    "generated": "2026-12-09",
    "hash": "2596fc4bc6d085b3",
@@ -425,10 +425,10 @@
    "source": "ai",
    "summary": "The specification is developed by the Event Trace TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "a8dc0e188dd5cabb",
+  "hash": "a48595178f64f6d0",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Development, which started on 2026-11-20. The projected ratification quarter is 27Q3, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2027-01-26. The projected dates were last set on 2026-11-20. In the last 90 days, GitHub had 54 commits and 4 PRs by 2 people in riscv-non-isa/riscv-event-trace, with the last contribution on 2026-12-17."
+  "summary": "The specification is in Development, which started on 2026-11-20. The projected ratification quarter is 27Q3, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2027-01-26. The projected dates were last set on 2026-11-20. In the last 90 days, GitHub had 54 commits and 4 PRs by 2 people in riscv-non-isa/riscv-event-trace, with the last contribution on 2026-12-21."
  },
  "RVS-4335": {
   "generated": "2026-12-08",
@@ -576,10 +576,10 @@
    "source": "ai",
    "summary": "The specification is developed by the psABI TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days. The repository is the main signal for this type of group."
   },
-  "hash": "8f4eccc95dc6199c",
+  "hash": "954c45d10fa86f4f",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 46 commits, 56 PRs by 19 people in riscv-non-isa/riscv-elf-psabi-doc."
+  "summary": "The specification is in Planning. This phase started on 2026-08-31. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-21. In the last 90 days, GitHub had 46 commits, 57 PRs by 19 people in riscv-non-isa/riscv-elf-psabi-doc."
  },
  "RVS-5117": {
   "generated": "2026-12-21",
