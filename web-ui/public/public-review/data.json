@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:10:03Z",
+ "updated": "2026-12-22T23:09:32Z",
  "reviews": [
   {
    "key": "RVS-462",
@@ -1648,6 +1648,15 @@
    "group": ""
   },
   {
+   "spec": "RVS-4335",
+   "summary": "Shadow Stacks for M-mode, M+U & SPMP",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-15",
+   "github": "https://github.com/riscv/riscv-isa-manual/pull/3428",
+   "group": ""
+  },
+  {
    "spec": "RVS-1017",
    "summary": "Fast Interrupts (CLIC)",
    "status": "Specification in Freeze",
@@ -1682,15 +1691,6 @@
    "date": "2027-02-15",
    "github": "https://github.com/riscv/riscv-cheri",
    "group": "CHERI TG"
-  },
-  {
-   "spec": "RVS-4335",
-   "summary": "Shadow Stacks for M-mode, M+U & SPMP",
-   "status": "Specification in Freeze",
-   "next": "Freeze approval",
-   "date": "2027-02-15",
-   "github": "https://github.com/riscv/riscv-isa-manual/pull/3428",
-   "group": ""
   },
   {
    "spec": "RVS-4572",
