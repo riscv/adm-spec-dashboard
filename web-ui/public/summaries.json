@@ -431,11 +431,11 @@
   "summary": "The specification is in Development, which started on 2026-11-20. The projected ratification quarter is 27Q3, matching the baseline. The projection has not changed in the last 90 days. The next approval, Development complete, is projected for 2027-01-26. The projected dates were last set on 2026-11-20. In the last 90 days, GitHub had 52 commits and 4 PRs by 2 people in riscv-non-isa/riscv-event-trace, with the last contribution on 2026-12-21."
  },
  "RVS-4335": {
-  "generated": "2026-12-08",
-  "hash": "cca720a9051ac171",
+  "generated": "2026-12-22",
+  "hash": "6a68b442afde2c21",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze, following the fast-track process. This phase started on 2026-10-16. Development started on 2026-01-19. The projected ratification quarter is 27Q2, which is 3 quarters behind the baseline 26Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2, and the projected dates were last set on that date. The next approval is Freeze approval, projected for 2027-02-15. ARC review: Approval In Progress. The last GitHub contribution was on 2026-12-04. In the last 90 days, GitHub had 5 commits by 3 people in riscv/riscv-isa-manual PR #3428."
+  "summary": "The specification is in Freeze, following the fast-track process. This phase started on 2026-10-16. Development started on 2026-01-19. The projected ratification quarter is 27Q2. It is 3 quarters behind the baseline 26Q3. On 2026-12-07, the projection moved from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-15. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-04. In the last 90 days, GitHub had 5 commits by 3 people in riscv/riscv-isa-manual PR #3428."
  },
  "RVS-4344": {
   "generated": "2026-12-01",

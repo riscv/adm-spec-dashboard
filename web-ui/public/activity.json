@@ -835,7 +835,7 @@
     "confluence": "Ratification Plan: 0 edits by 0 members",
     "discussion": "14 messages from 4 people naming Smcfiss, Smucfiss, Sspmpss, Smpmpind (tech-arch-review 2, tech-privileged 11, tech-unprivileged 1)",
     "github": "5 commits by 3 people in riscv/riscv-isa-manual PR #3428",
-    "jira": "5 approval steps closed (Complete Documentation of New Instructions, State Changes, a; Technical Project Specification Stabilization Approval (requ; Internal Review (required); ...); phase changed 1 time; 5 comments from members",
+    "jira": "6 approval steps closed (ARC Review (required); Complete Documentation of New Instructions, State Changes, a; Technical Project Specification Stabilization Approval (requ; ...); phase changed 1 time; 5 comments from members",
     "tests": "1 PR by 1 person (riscv-unified-db 1)"
    }
   },
