@@ -1342,7 +1342,7 @@
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members; group space: 0 pages edited by members",
     "discussion": "7 messages from 2 people naming IOPMP, \"Input/Output Physical Memory Protection\" (tech-arch-review 1, tech-privileged 3, tech-unprivileged 3); the group's list had 8 messages from 4 people",
-    "github": "175 commits, 37 PRs by 3 people in riscv-non-isa/riscv-iopmp",
+    "github": "176 commits, 37 PRs by 3 people in riscv-non-isa/riscv-iopmp",
     "jira": "6 approval steps closed (Ensure Compliance with RISC-V Specification Policies (requir; ARC Review (required); List Code & Contributions; ...); 21 comments from members",
     "tests": "no PRs in riscv-arch-test, sail-riscv or riscv-unified-db"
    }
