@@ -193,11 +193,11 @@
  "RVS-2360": {
   "generated": "2026-12-21",
   "group": {
-   "generated": "2026-12-18",
-   "hash": "f4a3178e67505a64",
+   "generated": "2026-12-24",
+   "hash": "712d9533d7640843",
    "model": "qwen.qwen3-next-80b-a3b",
    "source": "ai",
-   "summary": "The specification is developed by the Post-Quantum Cryptography (PQC) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list and repository were updated within 45 days. The repository is the main signal for this type of group."
+   "summary": "The specification is developed by the Post-Quantum Cryptography (PQC) TG. Its activity level is Very Active. Very Active means its Confluence space, mailing list, and repository were all updated within 15 days."
   },
   "hash": "50999d82ba8d573a",
   "model": "qwen.qwen3-next-80b-a3b",
@@ -675,10 +675,10 @@
    "source": "ai",
    "summary": "The specification is developed by the I/O Physical Memory Protection Unit (IOPMP) TG. Its activity level is Active. Active means at least 2 of its Confluence space, mailing list, and repository were updated within 45 days, or the repository, the main signal for this type of group, was."
   },
-  "hash": "8c393ba0ded44e66",
+  "hash": "dcae42a53dee860f",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Freeze. This phase started on 2025-07-16. Development started on 2023-06-21. The projected ratification quarter is 27Q2. It is 6 quarters behind the baseline 25Q4. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-24. In the last 90 days, GitHub had 175 commits, 37 PRs by 3 people in riscv-non-isa/riscv-iopmp."
+  "summary": "The specification is in Freeze. This phase started on 2025-07-16. Development started on 2023-06-21. The projected ratification quarter is 27Q2. It is 6 quarters behind the baseline 25Q4. On 2026-12-07 the projection moved later, from 27Q1 to 27Q2. The next approval is Freeze approval, projected for 2027-02-14. The projected dates were last set on 2026-12-07. ARC review: Approved. The last GitHub contribution was on 2026-12-24. In the last 90 days, GitHub had 176 commits, 37 PRs by 3 people in riscv-non-isa/riscv-iopmp."
  },
  "RVS-913": {
   "generated": "2026-12-24",
