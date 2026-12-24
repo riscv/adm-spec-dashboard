@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:10:14Z",
+ "updated": "2026-12-24T11:10:05Z",
  "reviews": [
   {
    "key": "RVS-462",
@@ -1540,15 +1540,6 @@
    "group": "Post-Quantum Cryptography (PQC) TG"
   },
   {
-   "spec": "RVS-793",
-   "summary": "Input/Output Physical Memory Protection (IOPMP)",
-   "status": "Specification in Freeze",
-   "next": "Freeze approval",
-   "date": "2027-02-14",
-   "github": "https://github.com/riscv-non-isa/riscv-iopmp",
-   "group": "I/O Physical Memory Protection Unit (IOPMP) TG"
-  },
-  {
    "spec": "RVS-1345",
    "summary": "Supervisor Domains Access Protection (Smsd, Smmpt)",
    "status": "Specification in Freeze",
@@ -1556,6 +1547,15 @@
    "date": "2027-02-14",
    "github": "https://github.com/riscv/riscv-smmtt",
    "group": "SmMTT (Supervisor Domain Isolation) TG"
+  },
+  {
+   "spec": "RVS-793",
+   "summary": "Input/Output Physical Memory Protection (IOPMP)",
+   "status": "Specification in Freeze",
+   "next": "Freeze approval",
+   "date": "2027-02-14",
+   "github": "https://github.com/riscv-non-isa/riscv-iopmp",
+   "group": "I/O Physical Memory Protection Unit (IOPMP) TG"
   },
   {
    "spec": "RVS-1618",
