@@ -223,9 +223,9 @@
     "github": 0,
     "jira": 1,
     "meetings": null,
-    "tests": 1
+    "tests": 2
    },
-   "share": 17,
+   "share": 25,
    "terms": [
     "Zvkgs",
     "Zvbc32e"
@@ -234,7 +234,7 @@
     "discussion": "0 messages from 0 people naming Zvkgs, Zvbc32e",
     "github": "0 commits by 0 people in riscv/riscv-isa-manual PR #2369",
     "jira": "1 approval step closed (ARC Review (required))",
-    "tests": "2 PRs by 2 people (riscv-unified-db 1, sail-riscv 1)"
+    "tests": "3 PRs by 3 people (riscv-unified-db 2, sail-riscv 1)"
    }
   },
   "RVS-1930": {
@@ -308,7 +308,7 @@
     "discussion": "3 messages from 2 people naming Zvdot4a8i (tech-unprivileged 3)",
     "github": "5 commits by 2 people in riscv/riscv-isa-manual PR #2576",
     "jira": "3 approval steps closed (Internal Review (required); Governing Committee Chairs Confirmation (required); Governing Committee Plan Review (required)); 2 comments from members",
-    "tests": "4 PRs by 4 people (riscv-arch-test 2, riscv-unified-db 1, sail-riscv 1)"
+    "tests": "5 PRs by 5 people (riscv-arch-test 2, riscv-unified-db 2, sail-riscv 1)"
    }
   },
   "RVS-2141": {
@@ -1033,9 +1033,9 @@
     "github": 1,
     "jira": 2,
     "meetings": null,
-    "tests": 1
+    "tests": 2
    },
-   "share": 64,
+   "share": 71,
    "terms": [
     "Zilx"
    ],
@@ -1044,7 +1044,7 @@
     "discussion": "9 messages from 4 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 7)",
     "github": "12 commits by 1 person in riscv/riscv-zilx",
     "jira": "12 approval steps closed (ARC Review (required); List Code & Contributions; Add Support into the Sail Golden Model; ...); phase changed 2 times; 18 comments from members",
-    "tests": "2 PRs by 2 people (riscv-arch-test 2)"
+    "tests": "3 PRs by 3 people (riscv-arch-test 2, riscv-unified-db 1)"
    }
   },
   "RVS-5054": {
@@ -1207,7 +1207,7 @@
     "discussion": "0 messages from 0 people naming \"Long Instruction\"; the group's list had 6 messages from 2 people",
     "github": "12 commits by 1 person in riscv/riscv-long-instruction",
     "jira": "phase changed 1 time",
-    "tests": "15 PRs by 10 people (riscv-arch-test 5, riscv-unified-db 8, sail-riscv 2)"
+    "tests": "16 PRs by 11 people (riscv-arch-test 5, riscv-unified-db 9, sail-riscv 2)"
    }
   },
   "RVS-5524": {
@@ -1267,16 +1267,17 @@
     "github": 1,
     "jira": 2,
     "meetings": null,
-    "tests": null
+    "tests": 1
    },
-   "share": 40,
+   "share": 42,
    "terms": [
     "Ziteb"
    ],
    "text": {
     "discussion": "0 messages from 0 people naming Ziteb",
     "github": "3 commits by 2 people in riscv/riscv-isa-manual PR #3352",
-    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval); phase changed 1 time"
+    "jira": "1 approval step closed (Notify TSC of Fast-Track Approval); phase changed 1 time",
+    "tests": "1 PR by 1 person (riscv-unified-db 1)"
    }
   },
   "RVS-5621": {
