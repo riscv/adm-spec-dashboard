@@ -1041,7 +1041,7 @@
    ],
    "text": {
     "confluence": "Ratification Plan: 0 edits by 0 members",
-    "discussion": "9 messages from 4 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 7)",
+    "discussion": "10 messages from 5 people naming Zilx (tech-arch-review 1, tech-privileged 1, tech-unprivileged 8)",
     "github": "12 commits by 1 person in riscv/riscv-zilx",
     "jira": "12 approval steps closed (ARC Review (required); List Code & Contributions; Add Support into the Sail Golden Model; ...); phase changed 2 times; 18 comments from members",
     "tests": "4 PRs by 3 people (riscv-arch-test 3, riscv-unified-db 1)"
