@@ -561,11 +561,11 @@
   "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-10-11. No projected ratification quarter is set yet."
  },
  "RVS-5082": {
-  "generated": "2026-12-01",
-  "hash": "fd4537cd47d7b02e",
+  "generated": "2027-01-01",
+  "hash": "218d0815571062ad",
   "model": "qwen.qwen3-next-80b-a3b",
   "source": "ai",
-  "summary": "The specification is in Planning, following the fast-track process. This phase started on 2026-10-23. No projected ratification quarter is set yet. The last GitHub contribution was on 2026-12-01. In the last 90 days, GitHub had 1 commit by 1 person in riscv-non-isa/riscv-cbqri."
+  "summary": "The specification is in Planning under the fast-track process. This phase started on 2026-10-23. No projected ratification quarter is set yet. The last GitHub contribution was on 2027-01-01. In the last 90 days, GitHub had 1 commit by 1 person in riscv-non-isa/riscv-cbqri."
  },
  "RVS-5086": {
   "generated": "2026-12-24",
